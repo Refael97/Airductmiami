@@ -1,0 +1,68 @@
+---
+/**
+ * Call and text consent for every lead form (A2P 10DLC, 29 Nov 2026).
+ *
+ * Unchecked and optional on purpose. Carrier rules for 10DLC registration
+ * (CTIA, enforced by Twilio and The Campaign Registry) reject a campaign
+ * whose opt in box is ticked in advance, and the TCPA needs the visitor's
+ * own action for automated or AI assisted calls and texts. Submitting the
+ * form never depends on it: "consent is not a condition of purchase".
+ *
+ * Netlify only keeps fields that exist in the static HTML, so the box is
+ * rendered here, never injected by script. A box left unticked is simply
+ * absent from the submission; a ticked one arrives as sms_consent=yes.
+ */
+interface Props {
+  lang?: 'en' | 'es';
+  /** 'dark' for forms on a dark or gradient card, such as the popup. */
+  tone?: 'light' | 'dark';
+}
+const { lang = 'en', tone = 'light' } = Astro.props;
+const es = lang === 'es';
+const privacy = es ? '/es/privacidad/#sms' : '/privacy/#sms';
+---
+<label class:list={['sms-consent', tone === 'dark' && 'sms-consent--dark']}>
+  <input type="checkbox" name="sms_consent" value="yes" />
+  <span>
+    {es ? (
+      <>
+        <strong>Sí, pueden escribirme por mensaje de texto.</strong> Florida Breeze Air Duct puede llamarme o enviarme
+        textos a este número sobre mi cotización y mi cita, incluidos mensajes automáticos o asistidos por IA. No es
+        necesario para contratar. Frecuencia variable; pueden aplicar tarifas de mensajes y datos. Responda STOP para
+        cancelar o HELP para ayuda. <a href={privacy}>Privacidad y términos de SMS</a>.
+      </>
+    ) : (
+      <>
+        <strong>Yes, you can text me.</strong> Florida Breeze Air Duct may call or text this number about my quote and
+        appointment, including automated or AI assisted messages. Not required to book. Msg frequency varies; msg and
+        data rates may apply. Reply STOP to opt out, HELP for help. <a href={privacy}>Privacy and SMS terms</a>.
+      </>
+    )}
+  </span>
+</label>
+
+<style>
+  .sms-consent {
+    display: flex;
+    gap: 0.55rem;
+    align-items: flex-start;
+    margin: 0.35rem 0 0.75rem;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    font-weight: 400;
+    color: var(--c-muted, #4b5563);
+    text-align: left;
+    cursor: pointer;
+  }
+  .sms-consent input {
+    flex: 0 0 auto;
+    width: 1.05rem;
+    height: 1.05rem;
+    margin: 0.1rem 0 0;
+    accent-color: var(--c-primary, #0e7490);
+  }
+  .sms-consent strong { color: var(--c-text, #111827); font-weight: 600; }
+  .sms-consent a { color: inherit; text-decoration: underline; }
+  .sms-consent--dark,
+  .sms-consent--dark strong { color: rgba(255, 255, 255, 0.85); }
+</style>

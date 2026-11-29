@@ -25,6 +25,7 @@
 import { business } from '../data/business';
 import { promoAsideImages, promoAsideImage, hasImage } from '../data/pageImages';
 import LeadMeta from './LeadMeta.astro';
+import SmsConsent from './SmsConsent.astro';
 import type { Locale } from '../data/ui';
 
 interface Props {
@@ -279,6 +280,7 @@ const asideSrc = hasImage(aside) ? `/images/${aside.file}` : null;
           <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
           <input type="text" name="zip" placeholder={OFFER.zip} required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" />
         </label>
+        <SmsConsent lang={isEs ? 'es' : 'en'} />
         <button type="submit" class="promo-cta">
           {OFFER.cta}
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>

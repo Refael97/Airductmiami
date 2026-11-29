@@ -11,7 +11,7 @@ const description = `Privacy policy for ${business.name}. How we collect, use, a
   <section class="section">
     <div class="container container-narrow prose">
       <h1>Privacy Policy</h1>
-      <p><em>Last updated: 2025. This is a general template, have it reviewed by a professional before launch.</em></p>
+      <p><em>Last updated: 29 November 2026.</em></p>
 
       <p>{business.legalName} ("we," "us," or "our") respects your privacy. This policy explains what information we collect through {business.name} and how we use it.</p>
 
@@ -28,6 +28,15 @@ const description = `Privacy policy for ${business.name}. How we collect, use, a
 
       <h2>Sharing your information</h2>
       <p>We do not sell your personal information. We share it only with service providers who help us operate our business (such as scheduling or communication tools) and when required by law.</p>
+
+      <h2 id="sms">Text messages and calls</h2>
+      <p>If you tick the box on one of our forms, {business.name} may call or text the number you gave us about your request: to confirm it, to schedule air duct or dryer vent cleaning, and to send appointment updates. Some of these calls and messages may be automated or AI assisted. Ticking the box is optional and is not a condition of buying anything from us.</p>
+      <ul>
+        <li>Message frequency varies with your request. Message and data rates may apply.</li>
+        <li>Reply <strong>STOP</strong> to any message to stop receiving texts, and <strong>HELP</strong> for help, or call <a href={`tel:${business.phoneHref}`}>{business.phone}</a>.</li>
+        <li>Carriers are not liable for delayed or undelivered messages.</li>
+        <li>Mobile information and SMS opt in consent are not shared with or sold to third parties or affiliates for marketing or promotional purposes.</li>
+      </ul>
 
       <h2>Your choices</h2>
       <p>You may opt out of marketing communications at any time by contacting us. You may also request access to, correction of, or deletion of your personal information.</p>

@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import LeadMeta from '../components/LeadMeta.astro';
+import SmsConsent from '../components/SmsConsent.astro';
 import { business } from '../data/business';
 
 const title = 'Contact Us | Free Air Duct Quote Anywhere in Florida';
@@ -83,6 +84,7 @@ const description = `Contact ${business.name} for a free air duct or dryer vent 
             </select>
           </label>
           <label>Message<textarea name="message" rows="4"></textarea></label>
+          <SmsConsent lang="en" />
           <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center;">Request Free Quote</button>
         </form>
       </div>
