@@ -204,14 +204,16 @@ export const services: Service[] = [
   },
   {
     slug: 'condo-and-apartment-dryer-vents',
-    name: 'Condo & Apartment Dryer Vents',
+    /* 29 Nov 2026: "condo dryer vent cleaning" 119 and "condominium dryer
+       vent cleaning" 104 impressions at 55; neither phrase was on the page. */
+    name: 'Condo Dryer Vent Cleaning',
     shortName: 'Condos & Buildings',
     icon: 'building',
-    metaTitle: 'Condo & Apartment Dryer Vent Cleaning in Florida',
+    metaTitle: 'Condo Dryer Vent Cleaning in Florida | Condominium Buildings',
     metaDescription:
       'Dryer vent cleaning for Florida condos, apartments and associations: unit owners and whole buildings, priced per unit and quoted per building before booking.',
     answer:
-      'Condo and apartment dryer vents are short runs in the unit that often join a shared duct or riser serving other units. We clean individual units at $100 to $200 and quote whole buildings per unit for associations and managers, and we tell you clearly which part is yours and which belongs to the building.',
+      'Condo dryer vent cleaning, for condominium and apartment units, deals with short runs in the unit that often join a shared duct or riser serving other units. We clean individual units at $100 to $200 and quote whole buildings per unit for associations and managers, and we tell you clearly which part is yours and which belongs to the building.',
     intro: [
       'In a low rise building the dryer usually vents a short distance to an exterior wall. In a mid or high rise it often connects to a vertical riser that carries exhaust from several units to the roof, sometimes with a booster fan at the top. The unit owner owns the part from the dryer to the wall or ceiling connection; the riser is the association\'s.',
       'That line is where problems sit unowned for years. A unit owner cleans their six feet, the dryer is still slow, and the cause is lint packed in a shared riser that nobody has scheduled. We tell you which side of the line the restriction is on before quoting.',
