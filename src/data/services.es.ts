@@ -19,7 +19,10 @@ export interface ServiceEsContent {
 
 export const serviceEsContent: Record<string, ServiceEsContent> = {
  'air-duct-cleaning': {
- name: 'Limpieza de Conductos de Aire',
+ /* 29 Nov 2026: the page's queries are "limpieza de ductos de aire
+    acondicionado" 39 at 10.4 and "... precio" 22 at 8.5; the H1 said
+    "conductos de aire" without "acondicionado". */
+ name: 'Limpieza de Ductos de Aire Acondicionado',
  shortName: 'Limpieza de Conductos',
  /* "Aire acondicionado" and "precio" added 6 October 2026: over the 28 days
     to 5 October the three queries this page ranks for at positions 7 to 10,
