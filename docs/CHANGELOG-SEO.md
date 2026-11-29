@@ -4,6 +4,7 @@ One line per change: date, what, why, what to watch. Newest first.
 
 | Date | Change | Why | Watch |
 |---|---|---|---|
+| 2026-11-29 | Air duct ES duct cleaning service H1 says "ductos de aire acondicionado"; dryer condo service says "condo" and "condominium dryer vent cleaning" in title, H1 and answer. Consent box and SMS terms for A2P 10DLC | Vocabulary gaps: the pages' own top queries were not on them | ES precio queries by 20 Dec; condo queries by 27 Dec |
 | 2026-11-25 | Air duct: Shore Acres block on the St. Petersburg page; 10 ledger rows judged | "air duct cleaning shore acres" 83 impressions at 10.5, the neighborhood was named only in passing | shore acres query by 16 Dec |
 | 2026-11-22 | Air duct: inbound call number changed to (813) 492-5351 sitewide (owner) | Owner request | calls on the new line |
 | 2026-11-17 | Air duct: lead counting fixed (owner approved). The thank-you note is now left by any form with a hidden form-name input, not only by forms that still carry data-netlify | Netlify strips data-netlify on deploy, so on the live site no form except the popup reported generate_lead or the Google Ads conversion. Tested with the attribute stripped: before 0 events, after generate_lead + conversion | generate_lead count in GA4 from 18 Nov; compare with Netlify form submissions |
