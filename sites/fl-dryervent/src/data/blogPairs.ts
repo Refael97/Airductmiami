@@ -24,6 +24,7 @@ export const blogPairs: Record<string, string> = {
   'dryer-not-heating-thermal-fuse': 'secadora-no-calienta',
   'water-in-dryer-vent': 'agua-en-la-ventila-de-la-secadora',
   'gas-dryer-carbon-monoxide': 'secadora-de-gas-monoxido-de-carbono',
+  'who-installs-dryer-vents': 'quien-instala-la-ventila-de-la-secadora',
 };
 
 const reverse: Record<string, string> = Object.fromEntries(
