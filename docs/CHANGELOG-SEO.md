@@ -4,6 +4,7 @@ One line per change: date, what, why, what to watch. Newest first.
 
 | Date | Change | Why | Watch |
 |---|---|---|---|
+| 2026-11-30 | Air duct: inbound call number changed to (786) 788-0118 sitewide (owner) | Owner request | calls on the new line |
 | 2026-11-30 | New article pairs: air duct AC smells like vinegar and like fish (EN and ES); dryer vent who installs a dryer vent and what it costs (EN and ES) | Query gaps from 90 days of Search Console; Semrush had no API units left | the new pages' first impressions by 21 Dec |
 | 2026-11-29 | Air duct ES duct cleaning service H1 says "ductos de aire acondicionado"; dryer condo service says "condo" and "condominium dryer vent cleaning" in title, H1 and answer. Consent box and SMS terms for A2P 10DLC | Vocabulary gaps: the pages' own top queries were not on them | ES precio queries by 20 Dec; condo queries by 27 Dec |
 | 2026-11-25 | Air duct: Shore Acres block on the St. Petersburg page; 10 ledger rows judged | "air duct cleaning shore acres" 83 impressions at 10.5, the neighborhood was named only in passing | shore acres query by 16 Dec |

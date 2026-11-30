@@ -38,7 +38,7 @@ Sample 1: Hi {name}, this is Florida Breeze Air Duct. Thanks for your quote requ
 Sample 2: Florida Breeze Air Duct: your appointment is confirmed for {date} between {window}. Reply STOP to opt out.
 
 Opt-out keywords: STOP. Help keywords: HELP.
-Help reply: Florida Breeze Air Duct: for help call (813) 492-5351. Reply STOP to opt out.
+Help reply: Florida Breeze Air Duct: for help call (786) 788-0118. Reply STOP to opt out.
 Opt-out reply: Florida Breeze Air Duct: you are unsubscribed and will receive no more messages. Reply START to resubscribe.
 
 ## Open before submitting
