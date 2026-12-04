@@ -59,3 +59,5 @@ Sometimes a musty AC odor points beyond the coil. If the smell is strong, persis
 ## The bottom line
 
 A musty, dirty-sock smell from your AC is mold on the evaporator coil, a classic Florida problem driven by constant condensation. Clean the coil, sanitize the ducts, and install a UV-C light to stop it from coming back. Air fresheners only hide the problem. Tired of that smell every time the AC starts? [Contact our Florida team](/contact/) and we will clear it at the source.
+
+Not musty but sour, like vinegar? That is often the same wet coil and drain, covered in [AC smells like vinegar](/blog/ac-smells-like-vinegar/). A fishy smell is different and usually electrical: see [AC smells like fish](/blog/ac-smells-like-fish/) before running the system again.

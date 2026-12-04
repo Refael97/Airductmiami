@@ -65,3 +65,5 @@ Con el aire encendido casi todo el año, la prevención es clave. Mantenga la hu
 ## Cuándo pedir ayuda
 
 Si el olor no desaparece tras cambiar el filtro, si ve manchas en las ventilas o si alguien en casa tiene tos y congestión frecuentes, conviene una revisión profesional. Escríbanos por la página de [contacto](/es/contacto/) y le decimos qué está pasando. Ese olor es la manera en que su equipo le avisa que hay humedad y moho trabajando por dentro.
+
+Si en lugar de humedad huele agrio, como a vinagre, casi siempre es el mismo serpentín mojado o el drenaje: lo explicamos en [aire acondicionado huele a vinagre](/es/blog/aire-acondicionado-huele-a-vinagre/). Si huele a pescado, puede ser una pieza eléctrica que se calienta: lea [aire acondicionado huele a pescado](/es/blog/aire-acondicionado-huele-a-pescado/) antes de volver a prenderlo.

@@ -70,3 +70,5 @@ If the smell is more like hot plastic or burning wire, shut the system off and r
 ## The short version
 
 Rotten eggs from the vents: rule out gas first, and if in doubt, get out and call from outside. Then run the thirty minute test. If the smell lives in the system, it is usually the drain, a leaky return or something dead in a duct. [Contact us](/contact/) and we tell you what to check first, with a price before we book.
+
+Other smells point elsewhere: sour or vinegar is usually the coil and the drain ([AC smells like vinegar](/blog/ac-smells-like-vinegar/)), and fish is often an overheating part ([AC smells like fish](/blog/ac-smells-like-fish/)).

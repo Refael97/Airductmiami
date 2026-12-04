@@ -83,3 +83,5 @@ Lo que no hacemos es la parte eléctrica ni la refrigeración. Si el olor es a c
 ## Lo esencial
 
 Olor a polvo la primera vez que prende la calefacción, y que se va en una hora: normal. Olor a cable, a plástico o a metal caliente: apague desde el termostato y el breaker, y pida revisión antes de volver a prenderlo. Humo o llamas: 911. Si lo suyo es polvo que regresa cada año o un sistema que nunca se ha limpiado por dentro, [pida su cotización](/es/contacto/) y le damos el precio antes de agendar.
+
+Hay dos olores que se confunden con este. El olor a pescado muchas veces es una pieza que se recalienta, así que trátelo igual que el olor a quemado: [aire acondicionado huele a pescado](/es/blog/aire-acondicionado-huele-a-pescado/). El olor agrio, a vinagre, suele venir del serpentín o del drenaje y no es eléctrico: [aire acondicionado huele a vinagre](/es/blog/aire-acondicionado-huele-a-vinagre/).

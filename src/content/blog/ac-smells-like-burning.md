@@ -75,3 +75,5 @@ What we do not do is electrical or refrigerant work. If the smell is wiring or p
 ## The short version
 
 Dusty smell the first time the heat runs, gone within the hour: normal. Burning wires, hot plastic or hot metal: off at the thermostat and the breaker, and checked before it runs again. Smoke or flames: 911. If yours is dust that comes back every year or a system that has never been cleaned inside, [contact us](/contact/) and you get the price before we book.
+
+Two other smells get mistaken for this one. A fishy smell is often a component overheating, so treat it like a burning smell: [AC smells like fish](/blog/ac-smells-like-fish/). A sour, vinegar smell is usually the coil or the drain, not electrical: [AC smells like vinegar](/blog/ac-smells-like-vinegar/).

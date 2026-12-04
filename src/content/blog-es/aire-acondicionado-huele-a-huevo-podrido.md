@@ -72,3 +72,5 @@ Si el olor se parece más a cable o plástico quemado, apague el sistema y lea [
 ## Lo esencial
 
 Olor a huevo podrido: primero descarte el gas, y si hay duda, salga de la casa y llame desde afuera. Con el gas descartado, haga la prueba de apagar el aire. Si el olor está en el sistema, casi siempre es el drenaje, una fuga en el retorno o algo muerto en un ducto. [Pida su cotización](/es/contacto/) y le decimos qué revisar primero, con el precio antes de agendar.
+
+Otros olores apuntan a otro lado: agrio o a vinagre suele ser el serpentín y el drenaje ([aire acondicionado huele a vinagre](/es/blog/aire-acondicionado-huele-a-vinagre/)), y a pescado muchas veces es una pieza recalentada ([aire acondicionado huele a pescado](/es/blog/aire-acondicionado-huele-a-pescado/)).
