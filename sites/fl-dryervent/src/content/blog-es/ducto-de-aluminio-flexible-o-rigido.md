@@ -76,3 +76,5 @@ Si no sabe qué tipo de ducto tiene, mire detrás de la secadora y, si puede, en
 Un ducto rígido bien instalado deja salir el aire con menos esfuerzo, así que la ropa seca más rápido y la secadora trabaja menos caliente. También se ensucia más despacio, lo que alarga el tiempo entre limpiezas.
 
 Y reduce el riesgo de incendio. Según la US Fire Administration, no limpiar la secadora es la causa principal de los incendios de secadoras en los hogares, y un ducto que acumula menos pelusa es más fácil de mantener limpio. Para pedir una evaluación de su ducto, escríbanos desde la página de [contacto](/es/contacto/).
+
+¿Listo para cambiar el ducto flexible por uno rígido? En [quién instala la ventila de la secadora y cuánto cuesta](/es/blog/quien-instala-la-ventila-de-la-secadora/) explicamos quién lo hace bien y qué preguntar antes de contratar.

@@ -79,3 +79,5 @@ Then follow the run as far as you can. Look in the attic above the laundry room 
 Swapping concealed foil for rigid metal is one of the most common jobs we do. It is a [dryer vent installation or replacement](/services/dryer-vent-installation/), priced at $200 to $600 depending on how much duct is replaced, how many fittings the route needs and whether it runs through a wall, an attic or a roof. We measure airflow before we start, install rigid metal on the shortest safe path, seal every joint with foil tape, and measure again when we finish.
 
 Because foil hose is one of the conditions that raise fire risk, it is worth reading our article on [dryer vent fire risk](/blog/dryer-vent-fire-risk/) if you find it in your home.
+
+Ready to swap foil for rigid metal? [Who installs a dryer vent in Florida, and what it costs](/blog/who-installs-dryer-vents/) explains who does the job properly and what to ask before you hire.

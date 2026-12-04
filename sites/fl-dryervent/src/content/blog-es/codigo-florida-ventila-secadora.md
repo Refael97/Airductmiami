@@ -79,3 +79,5 @@ Además debe tener una aleta antirretorno que se abra con el aire de la secadora
 Muchas casas de Florida tienen ductos instalados antes de remodelaciones, o hechos con lo que había a mano. Si encontramos un ducto que no cumple, se lo mostramos y le explicamos qué parte falla.
 
 La [instalación o el reemplazo del ducto](/es/servicios/dryer-vent-installation/) cuesta entre $200 y $600. Usamos ducto de metal rígido por la ruta más corta y segura, uniones selladas con cinta de aluminio sin tornillos y una tapa con aleta que cierra. Puede pedir una evaluación en la página de [contacto](/es/contacto/).
+
+Si su ducto no cumple estas reglas y no sabe a quién llamar, lea [quién instala la ventila de la secadora y cuánto cuesta](/es/blog/quien-instala-la-ventila-de-la-secadora/): qué oficio hace bien este trabajo y qué preguntar antes de contratar.

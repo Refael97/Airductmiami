@@ -93,3 +93,5 @@ Anything that fails one of those checks is worth having looked at.
 ## Bringing a vent up to code
 
 Correcting a vent usually means replacing foil with rigid metal, rebuilding joints without screws, shortening the route, or replacing a termination that has a screen or no damper. A [dryer vent installation or replacement](/services/dryer-vent-installation/) with Dryer Vent Florida costs $200 to $600, depending on how much duct is replaced and the route. We use rigid metal on the shortest safe path, seal the joints with foil tape, and measure airflow before and after.
+
+If your run does not meet these rules and you are wondering who should fix it, [who installs a dryer vent in Florida, and what it costs](/blog/who-installs-dryer-vents/) goes through the trades and the questions to ask.
