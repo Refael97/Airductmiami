@@ -16,7 +16,7 @@ const isEs = lang === 'es';
 
 const path = Astro.url.pathname;
 // Same exclusions as the popup: pages whose own goal is the form.
-const excluded = ['/contact', '/es/contacto', '/thank-you', '/es/gracias', '/privacy', '/es/privacidad']
+const excluded = ['/contact', '/es/contacto', '/thank-you', '/es/gracias', '/privacy', '/es/privacidad', '/terms']
   .some((p) => path.startsWith(p));
 
 const label = isEs ? 'Cotización gratis en 30 segundos' : 'Get a free quote in 30 seconds';

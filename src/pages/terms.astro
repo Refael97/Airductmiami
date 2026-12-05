@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { business } from '../data/business';
+
+/* Terms & Conditions, with the SMS Terms section A2P 10DLC campaign vetting
+   asks for: titled "Terms & Conditions", an SMS Terms section, the "message
+   and data rates may apply" disclosure, and the registered brand name
+   (business.legalName, ADRT GROUP LTD). Keep the SMS wording in step with
+   SmsConsent.astro and the #sms section of the privacy pages. */
+const title = `Terms & Conditions | ${business.name}`;
+const description = `Terms & Conditions for ${business.name}, operated by ${business.legalName}, including SMS terms.`;
+---
+<BaseLayout title={title} description={description} noindex={true}>
+  <Breadcrumbs crumbs={[{ name: 'Home', href: '/' }, { name: 'Terms & Conditions', href: '/terms/' }]} />
+  <section class="section">
+    <div class="container container-narrow prose">
+      <h1>Terms &amp; Conditions</h1>
+      <p><em>Last updated: December 2026</em></p>
+
+      <p>These terms apply to your use of floridabreezeairduct.com and to the calls and text messages you receive from {business.name}. {business.name} is operated by {business.legalName} ("we," "us," or "our").</p>
+
+      <h2>Quotes and appointments</h2>
+      <p>Requesting a quote on this website does not commit you to anything. The technician gives you the exact price at your home before any work starts, and no work begins without your approval. Appointment times are arrival windows and may change; we will let you know if they do.</p>
+
+      <h2 id="sms">SMS Terms</h2>
+      <ul>
+        <li><strong>Program:</strong> {business.name} text messages, sent by {business.legalName}.</li>
+        <li><strong>What we send:</strong> replies to your quote request, appointment scheduling and confirmations, arrival updates and appointment reminders.</li>
+        <li><strong>How you sign up:</strong> by checking the optional, unchecked consent box on a quote form on this website. Consent is not a condition of purchase.</li>
+        <li><strong>Frequency:</strong> message frequency varies, usually a few messages per service request.</li>
+        <li><strong>Cost:</strong> message and data rates may apply.</li>
+        <li><strong>Stop:</strong> reply STOP to any message to stop receiving texts. You will receive one confirmation and no further messages.</li>
+        <li><strong>Help:</strong> reply HELP for help, or call <a href={`tel:${business.phoneHref}`}>{business.phone}</a> or email <a href={`mailto:${business.email}`}>{business.email}</a>.</li>
+        <li>Carriers are not liable for delayed or undelivered messages.</li>
+        <li>We do not sell or share your SMS opt-in data or personal information with third parties for marketing purposes. See our <a href="/privacy/">Privacy Policy</a>.</li>
+      </ul>
+
+      <h2>Contact us</h2>
+      <p>{business.legalName}, doing business as {business.name}. Call <a href={`tel:${business.phoneHref}`}>{business.phone}</a> or email <a href={`mailto:${business.email}`}>{business.email}</a>.</p>
+    </div>
+  </section>
+</BaseLayout>

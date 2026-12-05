@@ -46,3 +46,11 @@ Opt-out reply: Florida Breeze Air Duct: you are unsubscribed and will receive no
   The site names it as the operator ("Florida Breeze Air Duct, operated by ADRT GROUP LTD") in the
   footer and both privacy pages, so the campaign's brand matches the website.
 - Text only numbers whose form arrived with sms_consent=yes.
+
+## Campaign form requirements (Twilio, 5 Dec 2026)
+- Privacy policy (https://floridabreezeairduct.com/privacy/): titled "Privacy Policy", says what is collected
+  and how it is used, names the brand (ADRT GROUP LTD) and carries the exact sentence "We do not sell or
+  share your SMS opt-in data or personal information with third parties for marketing purposes".
+- Terms & Conditions (https://floridabreezeairduct.com/terms/): titled "Terms & Conditions", SMS Terms
+  section at #sms, "message and data rates may apply", names the brand.
+- Use case chosen: Low Volume Mixed ($1.50/month, $15 vetting per submission).
