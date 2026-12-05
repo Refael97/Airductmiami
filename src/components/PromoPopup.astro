@@ -250,6 +250,12 @@ const asideSrc = hasImage(aside) ? `/images/${aside.file}` : null;
           <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
           <input type="text" name="zip" placeholder={OFFER.zip} required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" />
         </label>
+        <label class="promo-consent">
+          <input type="checkbox" name="contact_consent" value="yes" />
+          <span>{isEs
+            ? <>Acepto que Florida Breeze Air Duct me llame y me envíe mensajes de texto a este número sobre mi cotización y mi cita, incluso con tecnología automatizada y voz artificial o pregrabada (IA). No es condición de compra. La frecuencia varía. Pueden aplicar tarifas de mensajes y datos. Responda STOP para cancelar, HELP para ayuda. <a href="/es/privacidad/">Privacidad</a>.</>
+            : <>I agree that Florida Breeze Air Duct may call and text me at this number about my quote and appointment, including with automated technology and artificial or prerecorded voice (AI). Not a condition of purchase. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. <a href="/privacy/">Privacy</a>.</>}</span>
+        </label>
         <button type="submit" class="promo-cta">
           {OFFER.cta}
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
@@ -402,6 +408,9 @@ const asideSrc = hasImage(aside) ? `/images/${aside.file}` : null;
     margin: 0.4rem 0 0; font-size: 0.76rem; color: var(--c-muted); text-align: center;
   }
   .promo-fine svg { flex-shrink: 0; }
+  .promo-consent { display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.7rem; line-height: 1.4; color: #5f6368; text-align: left; cursor: pointer; }
+  .promo-consent input { width: auto; margin-top: 0.15rem; flex: none; accent-color: #0E86CA; }
+  .promo-consent a { color: inherit; text-decoration: underline; }
 
   .promo-success { text-align: center; padding: 2rem 0.5rem; color: var(--c-ink); }
   .promo-success svg { stroke: var(--c-accent); margin-bottom: 0.6rem; }
