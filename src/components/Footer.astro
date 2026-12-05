@@ -94,7 +94,7 @@ const footerCities = cities.slice(0, 12);
 
   <div class="footer-bottom">
     <div class="container">
-      <p>© {year} {business.legalName}. {lang === 'es' ? 'Todos los derechos reservados.' : 'All rights reserved.'} · {t.servingFlorida}.</p>
+      <p>© {year} {business.name}, {lang === 'es' ? 'operado por' : 'operated by'} {business.legalName}. {lang === 'es' ? 'Todos los derechos reservados.' : 'All rights reserved.'} · {t.servingFlorida}.</p>
       {/* Not on landing pages. It is a link out, and paid traffic gets one
           exit: the phone number. The file itself stays reachable, and every
           other page still points at it. */}

@@ -41,7 +41,7 @@ site, and the `LocalBusiness` structured data, reads from here.
 |---|---|
 | `siteId` | `fl-airduct` |
 | Name | Florida Breeze Air Duct |
-| Legal name | Florida Breeze Air Duct LLC — **marked TODO, never confirmed** |
+| Legal name | ADRT GROUP LTD operates Florida Breeze (owner, 5 Dec 2026); shown in footer and privacy pages |
 | Service area | Florida, statewide |
 | Phone | (786) 788-0118 since 30 November 2026 (was (813) 492-5351 from 22 November, (813) 300-1379 from 15 October, and (561) 897-9930 before that) |
 | Email | info@floridabreezeairduct.com — **marked TODO, never confirmed** |

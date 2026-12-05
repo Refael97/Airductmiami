@@ -42,6 +42,7 @@ Help reply: Florida Breeze Air Duct: for help call (786) 788-0118. Reply STOP to
 Opt-out reply: Florida Breeze Air Duct: you are unsubscribed and will receive no more messages. Reply START to resubscribe.
 
 ## Open before submitting
-- Brand registration needs the exact legal name and EIN as on the IRS letter. The site's legalName,
-  "Florida Breeze Air Duct LLC", is still marked unconfirmed in `src/data/business.ts`.
+- Brand: ADRT GROUP LTD (Israeli company 517169736, DUNS 600406601), verified by Twilio on 4 Dec 2026.
+  The site names it as the operator ("Florida Breeze Air Duct, operated by ADRT GROUP LTD") in the
+  footer and both privacy pages, so the campaign's brand matches the website.
 - Text only numbers whose form arrived with sms_consent=yes.

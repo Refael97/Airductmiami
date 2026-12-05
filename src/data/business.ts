@@ -61,7 +61,7 @@ export const business: BusinessInfo = {
   serviceArea: 'Florida',
   timezone: 'America/New_York',
   name: 'Florida Breeze Air Duct',
-  legalName: 'Florida Breeze Air Duct LLC', // TODO: confirm legal entity name
+  legalName: 'ADRT GROUP LTD', // the company that operates Florida Breeze (also the Twilio A2P brand)
   tagline: "Florida's Trusted Air Duct & Dryer Vent Cleaning Experts",
   description:
     'Florida Breeze Air Duct provides professional air duct cleaning, dryer vent cleaning, and indoor air quality services across Florida. NADCA-standard equipment, insured technicians, and same-week appointments statewide.',
