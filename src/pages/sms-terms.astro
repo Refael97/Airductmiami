@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { business } from '../data/business';
+
+/* SMS program terms. A2P 10DLC campaign vetting looks for these on the
+   sender's website: program name and purpose, how to opt in, message
+   frequency, rates, STOP and HELP, and support contact. Keep it in step
+   with the consent text on the forms (contact pages and PromoPopup). */
+const title = `SMS Terms | ${business.name}`;
+const description = `Terms for text messages from ${business.name}: what we send, how often, and how to stop.`;
+---
+<BaseLayout title={title} description={description} noindex={true}>
+  <Breadcrumbs crumbs={[{ name: 'Home', href: '/' }, { name: 'SMS Terms', href: '/sms-terms/' }]} />
+  <section class="section">
+    <div class="container container-narrow prose">
+      <h1>SMS Terms</h1>
+      <p><em>Last updated: December 2026</em></p>
+
+      <h2>What we send</h2>
+      <p>{business.name} sends text messages about the service you asked for: replies to your quote request, appointment scheduling and confirmations, arrival updates, and appointment reminders.</p>
+
+      <h2>How you sign up</h2>
+      <p>You receive texts only if you check the consent box on a form on this website (the quote form or the offer form) or ask us to text you. The box is optional and unchecked. Consent is not a condition of purchase.</p>
+
+      <h2>Frequency and cost</h2>
+      <p>Message frequency varies, usually a few messages per service request. Message and data rates may apply, according to your mobile plan.</p>
+
+      <h2>How to stop or get help</h2>
+      <p>Reply <strong>STOP</strong> to any message to stop receiving texts. You will get one confirmation and no further messages. Reply <strong>HELP</strong> for help, or contact us at <a href={`tel:${business.phoneHref}`}>{business.phone}</a> or <a href={`mailto:${business.email}`}>{business.email}</a>.</p>
+
+      <h2>Privacy</h2>
+      <p>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging opt-in data and consent will not be shared with any third parties. See our <a href="/privacy/">Privacy Policy</a>.</p>
+
+      <p>Carriers are not liable for delayed or undelivered messages.</p>
+    </div>
+  </section>
+</BaseLayout>
