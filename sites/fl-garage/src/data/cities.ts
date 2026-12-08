@@ -13,6 +13,7 @@
 
 import type { City } from './types';
 import { miamiDadeCountyCities } from './cities/miami-dade-county';
+import { miamiDadeMoreACities } from './cities/miami-dade-more-a';
 import { miamiDadeMoreBCities } from './cities/miami-dade-more-b';
 import { browardCountyCities } from './cities/broward-county';
 import { palmBeachTreasureCoastCities } from './cities/palm-beach-treasure-coast';
@@ -25,6 +26,7 @@ export type { City } from './types';
 
 export const cities: City[] = [
   ...miamiDadeCountyCities,
+  ...miamiDadeMoreACities,
   ...miamiDadeMoreBCities,
   ...browardCountyCities,
   ...palmBeachTreasureCoastCities,

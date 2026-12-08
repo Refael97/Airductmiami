@@ -7,6 +7,7 @@
  */
 import type { CityEs } from './types';
 import { miamiDadeCountyCitiesEs } from './cities-es/miami-dade-county';
+import { miamiDadeMoreACitiesEs } from './cities-es/miami-dade-more-a';
 import { miamiDadeMoreBCitiesEs } from './cities-es/miami-dade-more-b';
 import { browardCountyCitiesEs } from './cities-es/broward-county';
 import { palmBeachTreasureCoastCitiesEs } from './cities-es/palm-beach-treasure-coast';
@@ -17,6 +18,7 @@ import { northFloridaCitiesEs } from './cities-es/north-florida';
 
 export const cityEs: Record<string, CityEs> = {
   ...miamiDadeCountyCitiesEs,
+  ...miamiDadeMoreACitiesEs,
   ...miamiDadeMoreBCitiesEs,
   ...browardCountyCitiesEs,
   ...palmBeachTreasureCoastCitiesEs,
