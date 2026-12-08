@@ -118,6 +118,12 @@ const formName = 'quote';
         <span class="wz-asap-title">{t.wizAsap}</span>
         <span class="wz-asap-note">{t.wizAsapNote}</span>
       </button>
+      {/* 8 Dec 2026: GA4 showed visitors stopping at this step; a time slot
+          was mandatory. "Call me to set a time" lets them finish now. */}
+      <button type="button" class="wz-asap wz-flex" data-slot="Flexible, call to schedule">
+        <span class="wz-asap-title">{t.wizFlex}</span>
+        <span class="wz-asap-note">{t.wizFlexNote}</span>
+      </button>
       <div class="wz-days"></div>
       <p class="wz-slots-none" hidden>{t.wizSlotsNone}</p>
       <p class="wz-note">{t.wizSlotsNote}</p>

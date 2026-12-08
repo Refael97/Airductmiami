@@ -384,6 +384,8 @@ export interface Strings {
   wizSlotsNone: string;
   wizAsap: string;
   wizAsapNote: string;
+  wizFlex: string;
+  wizFlexNote: string;
   wizToday: string;
   wizTomorrow: string;
   wizPickSlot: string;
@@ -783,6 +785,8 @@ export const ui: Record<Locale, Strings> = {
       'Nothing left today. Call us and we will find you the first opening.',
     wizAsap: 'As soon as possible',
     wizAsapNote: 'Car trapped, door stuck open, or a spring that just went',
+    wizFlex: 'I am flexible, call me to set a time',
+    wizFlexNote: 'Skip the calendar. We call you and agree the visit together',
     wizToday: 'Today',
     wizTomorrow: 'Tomorrow',
     wizPickSlot: 'Choose an arrival window to continue.',
@@ -1222,6 +1226,8 @@ export const ui: Record<Locale, Strings> = {
       'Hoy ya no queda nada. Llámenos y le buscamos el primer espacio disponible.',
     wizAsap: 'Lo antes posible',
     wizAsapNote: 'Carro atrapado, puerta trabada abierta o un resorte que acaba de romperse',
+    wizFlex: 'Tengo flexibilidad, llámenme para acordar la hora',
+    wizFlexNote: 'Sin elegir en el calendario. Le llamamos y acordamos la visita',
     wizToday: 'Hoy',
     wizTomorrow: 'Mañana',
     wizPickSlot: 'Elija una ventana de llegada para continuar.',

@@ -682,6 +682,10 @@ li { margin-bottom: 0.4em; }
 .wz-asap:hover { background: rgba(214, 40, 40, 0.1); }
 .wz-asap-title { display: block; font-weight: 800; font-size: 0.95rem; color: var(--c-accent-dark); }
 .wz-asap-note { display: block; font-size: 0.8rem; color: var(--c-body); margin-top: 0.1rem; }
+.wz-flex { margin-top: -0.8rem; background: transparent; border-color: var(--c-border, #d6dbe1); }
+.wz-flex:hover { background: rgba(0, 0, 0, 0.04); }
+.wz-flex .wz-asap-title { color: var(--c-heading, #111827); }
+.wz-asap.wz-flex.is-picked { color: inherit; }
 
 .wz-day-h {
   font-size: 0.9rem; font-weight: 800; color: var(--c-ink);
