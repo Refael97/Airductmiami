@@ -4,6 +4,7 @@ One line per change: date, what, why, what to watch. Newest first.
 
 | Date | Change | Why | Watch |
 |---|---|---|---|
+| 2026-12-08 | Garage Miami push: 35 Miami-Dade area pages and 15 Miami article pairs, EN and ES (100 pages); booking wizard flexible slot; cochera on ES Miami | Owner asked for a strong Miami focus. Spanish Miami-Dade pages already rank far better than English; Miami cost queries sit at 44 to 52 with no Miami page | new Miami pages' impressions and the wizard's completion by 29 Dec |
 | 2026-12-04 | Internal link pass: older smell articles (EN and ES) link to the new vinegar and fish articles; dryer code and duct articles link to who installs a dryer vent. Six 6 Nov rows judged, all better | First run of the month: link pass to the pages published 30 Nov | first impressions of the new pages by 25 Dec |
 | 2026-11-30 | Air duct: inbound call number changed to (786) 788-0118 sitewide (owner) | Owner request | calls on the new line |
 | 2026-11-30 | New article pairs: air duct AC smells like vinegar and like fish (EN and ES); dryer vent who installs a dryer vent and what it costs (EN and ES) | Query gaps from 90 days of Search Console; Semrush had no API units left | the new pages' first impressions by 21 Dec |
