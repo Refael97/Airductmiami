@@ -1,0 +1,107 @@
+---
+/**
+ * Short call-back form: name, phone, ZIP. Approved by the owner on
+ * 14 December 2026.
+ *
+ * Why: GA4 over 90 days to 7 Dec 2026 showed 19 visitors stepping through
+ * the four step booking wizard and 16 of them hitting a block at least once.
+ * A visitor who only wants a call should not have to pick a job type, a time
+ * slot and a symptom first. This form sits above the wizard and asks for the
+ * three things a call needs.
+ *
+ * Tracking: it carries LeadMeta (site_id), so the layout's submit listener
+ * leaves the thank-you note and new_lead fires on the thank-you page, exactly
+ * as for the wizard. Netlify registers it as its own form, "callback".
+ */
+import LeadMeta from './LeadMeta.astro';
+import type { Locale } from '../data/ui';
+
+interface Props {
+  lang: Locale;
+  thankYou: string;
+}
+const { lang, thankYou } = Astro.props;
+const es = lang === 'es';
+
+const formEndpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
+const usesNetlifyForms = formEndpoint === '';
+const formName = 'callback';
+
+const t = es
+  ? {
+      title: '¿Prefiere que le llamemos?',
+      note: 'Deje su nombre, teléfono y código postal. Le llamamos y le damos el precio por teléfono.',
+      name: 'Nombre',
+      phone: 'Teléfono',
+      zip: 'Código postal',
+      zipTitle: 'Cinco números, por ejemplo 33186',
+      send: 'Llámenme',
+      or: 'O si prefiere, elija el trabajo y la hora abajo.',
+      honeypot: 'No llene este campo',
+    }
+  : {
+      title: 'Rather we just call you?',
+      note: 'Leave your name, phone and ZIP. We call you back and give you the price on the phone.',
+      name: 'Name',
+      phone: 'Phone',
+      zip: 'ZIP code',
+      zipTitle: 'Five digits, for example 33186',
+      send: 'Call me back',
+      or: 'Or pick the job and a time below.',
+      honeypot: 'Leave this field empty',
+    };
+---
+<form
+  name={formName}
+  method="POST"
+  class="cb-form"
+  data-netlify={usesNetlifyForms ? 'true' : undefined}
+  netlify-honeypot={usesNetlifyForms ? 'bot-field' : undefined}
+  action={usesNetlifyForms ? thankYou : formEndpoint}
+>
+  {usesNetlifyForms && <input type="hidden" name="form-name" value={formName} />}
+  {!usesNetlifyForms && <input type="hidden" name="redirect_to" value={thankYou} />}
+  <p class="hp">
+    <label>{t.honeypot} <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+  </p>
+  <input type="hidden" name="job_type" value="Call back request" />
+  <LeadMeta source="contact_callback" lang={lang} />
+
+  <p class="cb-title">{t.title}</p>
+  <p class="cb-note">{t.note}</p>
+  <div class="cb-fields">
+    <label class="cb-field">
+      <span>{t.name}</span>
+      <input type="text" name="name" required autocomplete="name" />
+    </label>
+    <label class="cb-field">
+      <span>{t.phone}</span>
+      <input type="tel" name="phone" required autocomplete="tel" inputmode="tel" />
+    </label>
+    <label class="cb-field">
+      <span>{t.zip}</span>
+      <input type="text" name="zip" required inputmode="numeric" pattern="[0-9]{5}" maxlength="5" title={t.zipTitle} autocomplete="postal-code" />
+    </label>
+  </div>
+  <button type="submit" class="btn btn-accent cb-send">{t.send}</button>
+  <p class="cb-or">{t.or}</p>
+</form>
+
+<style>
+  .cb-form {
+    border: 2px solid var(--c-primary, #1d4ed8);
+    border-radius: var(--radius, 10px);
+    padding: 1rem 1.1rem 0.9rem;
+    margin: 1rem 0 1.6rem;
+    background: var(--c-primary-light, #eef2ff);
+  }
+  .cb-title { font-weight: 800; font-size: 1.05rem; margin: 0 0 0.2rem; color: var(--c-ink, #111827); }
+  .cb-note { font-size: 0.9rem; margin: 0 0 0.8rem; }
+  .cb-fields { display: grid; gap: 0.6rem; grid-template-columns: 1.2fr 1.2fr 0.8fr; }
+  .cb-field { display: grid; gap: 0.25rem; font-size: 0.82rem; font-weight: 600; }
+  .cb-field input { width: 100%; padding: 0.6rem 0.7rem; border: 1px solid var(--c-border, #d1d5db); border-radius: 8px; font: inherit; background: #fff; }
+  .cb-send { margin-top: 0.8rem; width: 100%; justify-content: center; }
+  .cb-or { font-size: 0.82rem; margin: 0.6rem 0 0; color: var(--c-body, #4b5563); }
+  .hp { position: absolute; left: -9999px; }
+  @media (max-width: 640px) { .cb-fields { grid-template-columns: 1fr; } }
+</style>

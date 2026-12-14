@@ -4,6 +4,7 @@ One line per change: date, what, why, what to watch. Newest first.
 
 | Date | Change | Why | Watch |
 |---|---|---|---|
+| 2026-12-14 | Garage: short call-back form on the contact pages (EN and ES), owner approved. Tested: submitting it fires new_lead on the thank-you page | Visitors stalled in the four step wizard | new_lead from /contact/ by 4 Jan; check Netlify notifications include the new "callback" form |
 | 2026-12-14 | Reverted the 15 Nov Spanish city title and H1; 11 ledger rows judged | ES city pages fell from 9.7 to 13.4 and lost half their clicks after the change; the rest of the November work was flat or better | ES city pages back near 9 to 10 by 11 Jan |
 | 2026-12-08 | Garage Miami push: 35 Miami-Dade area pages and 15 Miami article pairs, EN and ES (100 pages); booking wizard flexible slot; cochera on ES Miami | Owner asked for a strong Miami focus. Spanish Miami-Dade pages already rank far better than English; Miami cost queries sit at 44 to 52 with no Miami page | new Miami pages' impressions and the wizard's completion by 29 Dec |
 | 2026-12-04 | Internal link pass: older smell articles (EN and ES) link to the new vinegar and fish articles; dryer code and duct articles link to who installs a dryer vent. Six 6 Nov rows judged, all better | First run of the month: link pass to the pages published 30 Nov | first impressions of the new pages by 25 Dec |

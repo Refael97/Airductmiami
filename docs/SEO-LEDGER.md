@@ -14,6 +14,7 @@ Newest first.
 
 | Date | Site | Page | Change | Target query | Baseline (impr / clicks / pos) | Judge on | Result |
 |---|---|---|---|---|---|---|---|
+| 2026-12-14 | garage | /contact/ and /es/contacto/ | Short call-back form (name, phone, ZIP, Netlify form "callback") above the booking wizard, owner approved | new_lead from contact pages | GA4 90 days to 7 Dec: 19 users stepped the wizard, 16 hit a block; 15 form_submit users sitewide | 2027-01-04 | |
 | 2026-12-14 | airduct | every ES city page: title and H1 | Reverted to `Limpieza de Ductos en {city}, FL \| Desde $300` and "Limpieza de ductos en {city}, FL" | limpieza de ductos de aire acondicionado; ES city clicks | 12 / 1,232 / 13.4 in the 27 days after the 15 Nov change | 2027-01-11 | |
 | 2026-12-08 | garage | 35 new Miami-Dade area pages EN + ES (src/data/cities/miami-dade-more-a.ts, -b.ts) | New pages with local housing, storm, permit facts | garage door repair {place} / reparación de puertas de garaje {lugar} | new; Miami-Dade ES pages rank 1.5 to 20, EN 20 to 60 (90 days) | 2026-12-29 | |
 | 2026-12-08 | garage | 15 Miami article pairs: repair, replacement, installation, cable, spring, opener cost; hurricane impact; Miami-Dade permit; emergency; off track; keypad; tune-up; Genie; Clopay; weather stripping | New articles, answer-first for search and AI assistants | garage door repair cost miami fl 73 @44; replacement cost 45 @52; installation cost 29 @48; cable repair cost 37 @6; keypad 18 @46 | 90 days to 5 Dec | 2026-12-29 | |

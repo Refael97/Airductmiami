@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BookingForm from '../BookingForm.astro';
+import QuickCallbackForm from '../QuickCallbackForm.astro';
 import Breadcrumbs from '../Breadcrumbs.astro';
 import PriceDisclaimer from '../PriceDisclaimer.astro';
 import Icon from '../Icon.astro';
@@ -34,6 +35,7 @@ const crumbs = [
         <h1>{c.h1}</h1>
         <p class="lead">{c.lead}</p>
 
+        <QuickCallbackForm lang={lang} thankYou={p.thankYou} />
         <BookingForm lang={lang} idPrefix="pg" source="contact_form" thankYou={p.thankYou} />
       </div>
 
