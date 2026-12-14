@@ -185,12 +185,11 @@ export function cityMetaEs({ name, county }: CityMetaInput) {
      converting queries on the whole site are "limpieza de ductos de aire
      acondicionado cerca de mi" (6 clicks) and "... precio" (4 clicks), and
      "aire acondicionado" was in the description but not in the title. The
-     full phrase leads; the price stays in the description when it does not fit. */
-  const title = firstFit([
-    `Limpieza de Ductos de Aire Acondicionado en ${name}, FL`,
-    `Limpieza de Ductos de Aire Acondicionado en ${name}`,
-    `Limpieza de Ductos en ${name}, FL | Desde $${PRICES.ductLow}`,
-  ]);
+     full phrase leads; the price stays in the description when it does not fit.
+     14 December 2026: reverted. 27 days each side, the Spanish city pages went
+     23 / 1,346 / 9.7 to 12 / 1,232 / 13.4, and "limpieza de ductos de aire
+     acondicionado" fell from 7.1 to 18.9. The price-first title is back. */
+  const title = fit(`Limpieza de Ductos en ${name}, FL | Desde $${PRICES.ductLow}`, LIMITS.title);
   const description = fit(
     `Limpieza de ductos de aire acondicionado en ${name}: precio desde $${PRICES.ductLow}, ventila de secadora desde $${PRICES.ventLow}. ` +
       `Precio antes de agendar. Norma NADCA.`,
