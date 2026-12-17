@@ -30,12 +30,15 @@ export function localBusinessSchema(siteUrl: string): Json {
     foundingDate: String(business.foundingYear),
     image: `${base}/og-image.png`,
     logo: `${base}/og-image.png`,
+    /* 17 Dec 2026: the street and ZIP in business.ts are placeholders
+       (marked TODO) and were published on every page. A service-area
+       business may give only the city, which is also what Google Business
+       Profile shows when the address is hidden, so the two now agree. Add
+       the street back only once it is the real one on the profile. */
     address: {
       '@type': 'PostalAddress',
-      streetAddress: business.address.street,
       addressLocality: business.address.city,
       addressRegion: business.address.region,
-      postalCode: business.address.postalCode,
       addressCountry: business.address.country,
     },
     geo: {
