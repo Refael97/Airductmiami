@@ -66,9 +66,21 @@ export function localBusinessSchema(siteUrl: string): Json {
 /** Service node for a service page. */
 export function serviceSchema(
   siteUrl: string,
-  opts: { name: string; description: string; url: string; slug: string }
+  opts: {
+    name: string;
+    description: string;
+    url: string;
+    slug: string;
+    /** Published price range in USD, so answer engines can quote it. */
+    price?: { low: number; high: number };
+    /** The city the page is about; otherwise the service covers Florida. */
+    city?: string;
+  }
 ): Json {
   const base = siteUrl.replace(/\/$/, '');
+  /* 17 Dec 2026, GEO: AI answers to "how much does X cost in {city}" are
+     built from pages that state a price and a place in machine-readable
+     form. Every price here is a published one, passed in by the page. */
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -77,7 +89,24 @@ export function serviceSchema(
     url: opts.url,
     serviceType: opts.name,
     provider: { '@id': orgId(siteUrl) },
-    areaServed: { '@type': 'State', name: 'Florida' },
+    areaServed: opts.city
+      ? { '@type': 'City', name: `${opts.city}, FL`, containedInPlace: { '@type': 'State', name: 'Florida' } }
+      : { '@type': 'State', name: 'Florida' },
+    ...(opts.price
+      ? {
+          offers: {
+            '@type': 'Offer',
+            priceCurrency: 'USD',
+            availability: 'https://schema.org/InStock',
+            priceSpecification: {
+              '@type': 'PriceSpecification',
+              priceCurrency: 'USD',
+              minPrice: opts.price.low,
+              maxPrice: opts.price.high,
+            },
+          },
+        }
+      : {}),
     image: `${base}/og-image.png`,
   };
 }

@@ -1,4 +1,5 @@
 ---
+import { PRICES as GEO_PRICES } from '../../lib/meta';
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { guidesForCity } from '../../lib/relatedContent';
@@ -33,6 +34,8 @@ const schema = serviceSchema(site, {
   description: metaDescription,
   url: pageUrl,
   slug: city.slug,
+  city: city.name,
+  price: { low: GEO_PRICES.ductLow, high: GEO_PRICES.ductHigh },
 });
 
 const cityFaq = [

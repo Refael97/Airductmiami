@@ -1,4 +1,5 @@
 ---
+import { PRICE as GEO_PRICE } from '../../../data/services';
 import type { GetStaticPaths } from 'astro';
 import PageHero from '../../../components/PageHero.astro';
 import { cityPhoto } from '../../../data/images';
@@ -25,6 +26,8 @@ const schema = serviceSchema(site, {
   description,
   url: `${site}/es/areas-de-servicio/${city.slug}/`,
   slug: 'dryer-vent-cleaning',
+  city: city.name,
+  price: { low: GEO_PRICE.cleanLow, high: GEO_PRICE.cleanHigh },
 });
 
 const faq = [

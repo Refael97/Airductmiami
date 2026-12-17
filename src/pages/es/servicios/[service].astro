@@ -1,4 +1,5 @@
 ---
+import { PRICES as GEO_PRICES } from '../../../lib/meta';
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { guidesForServiceEs } from '../../../lib/relatedContent';
@@ -34,6 +35,7 @@ const schema = serviceSchema(site, {
  description: es.metaDescription,
  url: pageUrl,
  slug: base.slug,
+ price: ({ 'air-duct-cleaning': { low: GEO_PRICES.ductLow, high: GEO_PRICES.ductHigh }, 'dryer-vent-cleaning': { low: GEO_PRICES.ventLow, high: GEO_PRICES.ventHigh } } as Record<string, { low: number; high: number }>)[base.slug],
 });
 
 const related = base.related

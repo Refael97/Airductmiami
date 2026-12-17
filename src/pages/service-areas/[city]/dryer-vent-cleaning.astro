@@ -1,4 +1,5 @@
 ---
+import { PRICES as GEO_PRICES } from '../../../lib/meta';
 /**
  * Dedicated dryer vent cleaning page per city.
  *
@@ -51,6 +52,8 @@ const schema = serviceSchema(site, {
   description: metaDescription,
   url: pageUrl,
   slug: 'dryer-vent-cleaning',
+  city: city.name,
+  price: { low: GEO_PRICES.ventLow, high: GEO_PRICES.ventHigh },
 });
 
 const faq = [

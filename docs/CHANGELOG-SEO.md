@@ -4,6 +4,7 @@ One line per change: date, what, why, what to watch. Newest first.
 
 | Date | Change | Why | Watch |
 |---|---|---|---|
+| 2026-12-17 | GEO: price and city in the Service JSON-LD of every city and service page (air duct, dryer vent); IndexNow set up on all three sites; air duct schema no longer publishes the placeholder street | AI assistants and Bing read structured price and place; ChatGPT already sends the garage site its best leads | AI Assistant sessions and leads by 14 Jan |
 | 2026-12-17 | Click-through tests on 17 air duct and 16 dryer city pages (same week, range, phone in the snippet), with the other city pages as control; indexing of the new pages checked in Search Console (all sampled pages indexed, one ES article discovered, not yet indexed) | On phones these pages sit at 5 to 15 with zero clicks on hundreds of impressions | test vs control CTR on mobile by 14 Jan |
 | 2026-12-14 | Garage: short call-back form on the contact pages (EN and ES), owner approved. Tested: submitting it fires new_lead on the thank-you page | Visitors stalled in the four step wizard | new_lead from /contact/ by 4 Jan; check Netlify notifications include the new "callback" form |
 | 2026-12-14 | Reverted the 15 Nov Spanish city title and H1; 11 ledger rows judged | ES city pages fell from 9.7 to 13.4 and lost half their clicks after the change; the rest of the November work was flat or better | ES city pages back near 9 to 10 by 11 Jan |
