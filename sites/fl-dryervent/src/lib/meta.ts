@@ -4,6 +4,7 @@
  * almost all "call for a free estimate", and a number is the difference.
  */
 import { PRICE } from '../data/services';
+import { business } from '../data/business';
 
 export const LIMITS = { title: 60, description: 155 } as const;
 
@@ -29,7 +30,36 @@ function titled(bases: string | string[], price: string): string {
   return fit(list.find((b) => b.length <= LIMITS.title) ?? list[list.length - 1], LIMITS.title);
 }
 
+/*
+ * 17 December 2026, click-through test. On phones, over the 28 days to
+ * 14 December, these city pages sat at positions 6 to 15 for "dryer vent
+ * cleaning near me", "dryer vent installation near me" and similar, on 66 to
+ * 587 impressions each, with no clicks. The other city pages keep the old
+ * title and description as the control. "Same week service" is the site's
+ * own published claim.
+ */
+const CTR_TEST = new Set([
+  'Fort Lauderdale', 'Boynton Beach', 'West Palm Beach', 'Boca Raton', 'Greenacres', 'Lake Worth Beach',
+  'Coral Springs', 'Naples', 'Wellington', 'Hollywood', 'Bonita Springs', 'Coconut Creek', 'Sunrise',
+  'Miami', 'Pompano Beach', 'Weston',
+]);
+
 export function cityMeta(name: string) {
+  if (CTR_TEST.has(name)) {
+    const options = [
+      `Dryer Vent Cleaning ${name}, FL | Same Week, $${PRICE.cleanLow} to $${PRICE.cleanHigh}`,
+      `Dryer Vent Cleaning ${name} | Same Week, $${PRICE.cleanLow} to $${PRICE.cleanHigh}`,
+      `Dryer Vent Cleaning ${name}, FL | Same Week Service`,
+    ];
+    return {
+      title: fit(options.find((o) => o.length <= LIMITS.title) ?? options[options.length - 1], LIMITS.title),
+      description: fit(
+        `Dryer vent cleaning in ${name}: $${PRICE.cleanLow} to $${PRICE.cleanHigh}, same week. Repair, new vent or duct ` +
+          `$${PRICE.workLow} to $${PRICE.workHigh}. Price before we book. Call ${business.phone}.`,
+        LIMITS.description,
+      ),
+    };
+  }
   return {
     title: titled(`Dryer Vent Cleaning in ${name}, FL`, `$${PRICE.cleanLow} to $${PRICE.cleanHigh}`),
     description: fit(
