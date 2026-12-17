@@ -25,6 +25,8 @@
  * committing to it.
  */
 
+import { business } from '../data/business';
+
 /** Published Florida pricing. Single source, so a change lands everywhere. */
 export const PRICES = {
   ductLow: 300,
@@ -161,8 +163,39 @@ function dryerLedTitle(name: string): string {
   return priced.length <= LIMITS.title ? priced : base;
 }
 
+/*
+ * 17 December 2026, click-through test. On phones, over the 28 days to
+ * 14 December, these city pages sat at positions 5 to 14 on hundreds of
+ * impressions each with no clicks at all (Bradenton 1,178 at 9.4, West Palm
+ * Beach 921 at 13.8, Hollywood 581 at 9.5, Coral Gables 118 at 5.0). The
+ * other English city pages keep the old title and description as the
+ * control. The test copy adds what a searcher choosing between results
+ * wants to know: the range, that the visit is this week, and the number.
+ * "Same-week" is already the site's own claim (popup trust line, business
+ * description).
+ */
+const CTR_TEST = new Set([
+  'Bradenton', 'West Palm Beach', 'Boynton Beach', 'Hollywood', 'Delray Beach', 'Sarasota',
+  'Coral Springs', 'Palm Beach Gardens', 'Fort Lauderdale', 'Miami', 'Pompano Beach', 'Sanford',
+  'Pembroke Pines', 'Lakeland', 'Coral Gables', 'Sunrise', 'Wellington',
+]);
+
 export function cityMeta({ name, county, hasDryerPage = false }: CityMetaInput) {
   const dryerElsewhere = hasDryerPage && !DRYER_LED.has(name);
+  if (CTR_TEST.has(name) && !CITY_TITLE[name] && !DRYER_LED.has(name)) {
+    return {
+      title: firstFit([
+        `Air Duct Cleaning ${name}, FL | Same Week, From $${PRICES.ductLow}`,
+        `Air Duct Cleaning ${name} | Same Week, From $${PRICES.ductLow}`,
+        `Air Duct Cleaning in ${name}, FL | From $${PRICES.ductLow}`,
+      ]),
+      description: fit(
+        `Air duct and AC vent cleaning in ${name}: $${PRICES.ductLow} to $${PRICES.ductHigh} per system, ` +
+          `same-week visits, price confirmed before booking. Call ${business.phone}.`,
+        LIMITS.description,
+      ),
+    };
+  }
   const title = fit(
     CITY_TITLE[name] ??
       (DRYER_LED.has(name) ? dryerLedTitle(name) : `Air Duct Cleaning in ${name}, FL | From $${PRICES.ductLow}`),
