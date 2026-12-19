@@ -1,11 +1,23 @@
 ---
 /**
- * Mobile-only sticky quote bar. The business currently prefers form leads
- * over phone calls, so the bar opens the promo popup's lead form instead of
- * dialing. Appears after 300px of scroll so it never covers the hero on
- * landing. Clicking dispatches 'fb:open-promo', which PromoPopup listens
- * for.
+ * Mobile-only sticky bar.
+ *
+ * Normally it is one button that opens the promo popup's lead form, shown
+ * after 300px of scroll so it never covers the hero.
+ *
+ * During the New Year promotion (src/data/season.ts) the owner wants calls
+ * first: the bar shows from the first pixel, its main button dials the
+ * number ("answered 24/7" only if ANSWERED_24_7 is on), with snow inside it,
+ * and the quote form becomes the small button beside it. The dial button is
+ * a plain tel: anchor with id "call-bar", so BaseLayout's click listener
+ * reports phone_call with placement "sticky_call_bar" without any wiring
+ * here.
+ *
+ * The wrapper keeps id "quote-bar" because HelpChat measures it to lift the
+ * chat bubble above it.
  */
+import { business } from '../data/business';
+import { newYearActive, ANSWERED_24_7 } from '../data/season';
 import type { Locale } from '../data/ui';
 
 interface Props {
@@ -13,6 +25,7 @@ interface Props {
 }
 const { lang = 'en' } = Astro.props;
 const isEs = lang === 'es';
+const festive = newYearActive();
 
 const path = Astro.url.pathname;
 // Same exclusions as the popup: pages whose own goal is the form.
@@ -20,18 +33,38 @@ const excluded = ['/contact', '/es/contacto', '/thank-you', '/es/gracias', '/pri
   .some((p) => path.startsWith(p));
 
 const label = isEs ? 'Precio de su ventila' : 'Get the price for your vent';
+const callTop = isEs ? 'Llame ahora' : 'Call now';
+const callSub = ANSWERED_24_7
+  ? (isEs ? 'Atendemos 24/7' : 'Answered 24/7')
+  : (isEs ? 'Toque para llamar' : 'Tap to call');
+const quoteShort = isEs ? 'Precio' : 'Price';
 ---
 {!excluded && (
-<button type="button" class="quote-bar" id="quote-bar" hidden>
-  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H8l-4 4V6a1 1 0 0 1 1-1Z"/>
-    <path d="M8 9.5h8M8 12.5h5"/>
-  </svg>
-  <span class="quote-bar-text">{label}</span>
-  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M5 12h13M12 6l6 6-6 6"/>
-  </svg>
-</button>
+<div class:list={['quote-bar', { festive }]} id="quote-bar" hidden data-festive={festive ? '1' : undefined}>
+  {festive && (
+    <a href={`tel:${business.phoneHref}`} class="qb-call ny-call" id="call-bar" aria-label={`${callTop} ${business.phone}, ${callSub}`}>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3A19.5 19.5 0 0 1 5.2 13 19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/>
+      </svg>
+      <span class="qb-call-text">
+        <strong>{callTop} · {business.phone}</strong>
+        <small>{callSub}</small>
+      </span>
+    </a>
+  )}
+  <button type="button" class="qb-quote" id="quote-bar-btn" aria-label={label}>
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H8l-4 4V6a1 1 0 0 1 1-1Z"/>
+      <path d="M8 9.5h8M8 12.5h5"/>
+    </svg>
+    <span class="quote-bar-text">{festive ? quoteShort : label}</span>
+    {!festive && (
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12h13M12 6l6 6-6 6"/>
+      </svg>
+    )}
+  </button>
+</div>
 )}
 
 <style>
@@ -41,17 +74,43 @@ const label = isEs ? 'Precio de su ventila' : 'Get the price for your vent';
     bottom: calc(0.7rem + env(safe-area-inset-bottom, 0px));
     z-index: 900;
     display: none;
-    align-items: center; justify-content: center; gap: 0.55rem;
-    padding: 0.9rem 1rem;
-    background: var(--grad-cta);
-    color: #fff;
-    border: none; cursor: pointer;
-    font: inherit; font-weight: 800; font-size: 1rem;
-    border-radius: 14px;
-    box-shadow: 0 10px 28px rgba(11, 39, 64, 0.35);
+    gap: 0.5rem;
     animation: quote-bar-in 0.3s ease;
   }
+  .qb-quote, .qb-call {
+    display: flex; align-items: center; justify-content: center; gap: 0.55rem;
+    border: none; cursor: pointer;
+    font: inherit; font-weight: 800; font-size: 1rem;
+    color: #fff; text-decoration: none;
+    border-radius: 14px;
+    box-shadow: 0 10px 28px rgba(11, 39, 64, 0.35);
+  }
+  .qb-quote {
+    flex: 1;
+    padding: 0.9rem 1rem;
+    background: var(--grad-cta);
+  }
   .quote-bar-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* Festive layout: a wide dial button and a narrow quote button. */
+  .festive .qb-call {
+    flex: 1 1 auto;
+    min-height: 58px;
+    padding: 0.6rem 0.9rem;
+    background: linear-gradient(135deg, #0a1a30 0%, #16304f 55%, #f26a21 140%);
+  }
+  .qb-call-text { display: flex; flex-direction: column; line-height: 1.15; text-align: left; }
+  .qb-call-text strong { font-size: 1rem; white-space: nowrap; }
+  .qb-call-text small { font-size: 0.74rem; font-weight: 700; opacity: 0.92; letter-spacing: 0.02em; }
+  .festive .qb-quote {
+    flex: 0 0 auto;
+    padding: 0.6rem 0.85rem;
+    font-size: 0.86rem;
+    background: rgba(255, 255, 255, 0.96);
+    color: var(--c-primary, #0f2340);
+    border: 1px solid rgba(11, 39, 64, 0.12);
+  }
+
   @keyframes quote-bar-in {
     from { opacity: 0; transform: translateY(12px); }
     to { opacity: 1; transform: none; }
@@ -62,24 +121,29 @@ const label = isEs ? 'Precio de su ventila' : 'Get the price for your vent';
 
   @media (max-width: 760px) {
     .quote-bar:not([hidden]) { display: flex; }
+    /* While the festive bar shows from the top of the page, keep the end of
+       the page clear of it. */
+    :global(body:has(.quote-bar.festive:not([hidden]))) { padding-bottom: 5rem; }
   }
 </style>
 
 <script>
   const bar = document.getElementById('quote-bar');
   if (bar) {
+    const festive = bar.dataset.festive === '1';
     const reveal = () => {
-      if (scrollY > 300) {
+      if (festive || scrollY > 300) {
         bar.hidden = false;
         removeEventListener('scroll', reveal);
+        // HelpChat lifts its bubble above the bar on resize; tell it the bar is up.
+        setTimeout(() => dispatchEvent(new Event('resize')), 50);
+        setTimeout(() => dispatchEvent(new Event('resize')), 600);
       }
     };
     addEventListener('scroll', reveal, { passive: true });
     reveal();
 
-    bar.addEventListener('click', () => {
-      const w = window as unknown as { openBookingModal?: () => void };
-      if (typeof w.openBookingModal === 'function') { w.openBookingModal(); return; }
+    document.getElementById('quote-bar-btn')?.addEventListener('click', () => {
       window.dispatchEvent(new CustomEvent('fb:open-promo', { detail: { trigger: 'quote_bar' } }));
     });
   }

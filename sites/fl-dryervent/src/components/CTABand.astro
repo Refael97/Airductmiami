@@ -1,6 +1,7 @@
 ---
 import { business } from '../data/business';
 import { ui, type Locale } from '../data/ui';
+import { newYearActive, ANSWERED_24_7 } from '../data/season';
 
 interface Props {
   heading?: string;
@@ -11,11 +12,16 @@ const { lang = 'en', heading, text } = Astro.props;
 const t = ui[lang];
 const h = heading ?? t.ctaHeading;
 const body = text ?? t.ctaText;
+const festive = newYearActive();
+const festiveLine = lang === 'es'
+  ? `Feliz Año Nuevo · ${ANSWERED_24_7 ? 'Atendemos llamadas 24/7' : 'Citas esta semana, 7 días'}`
+  : `Happy New Year · ${ANSWERED_24_7 ? 'Calls answered 24/7' : 'Same-week visits, 7 days a week'}`;
 const callLabel = lang === 'es' ? `Llame al ${business.phone}` : `Call ${business.phone}`;
 ---
 <section class="cta-band">
   <div class="container cta-inner">
     <div>
+      {festive && <span class="cta-ny">🎆 {festiveLine}</span>}
       <h2>{h}</h2>
       <p>{body}</p>
     </div>
@@ -30,6 +36,12 @@ const callLabel = lang === 'es' ? `Llame al ${business.phone}` : `Call ${busines
 </section>
 
 <style>
+  .cta-ny {
+    display: inline-block; margin-bottom: 0.6rem;
+    padding: 0.3rem 0.8rem; border-radius: 999px;
+    background: rgba(255, 214, 102, 0.16); color: #ffd666;
+    font-size: 0.85rem; font-weight: 800; letter-spacing: 0.01em;
+  }
   .cta-band {
     background: linear-gradient(135deg, var(--c-primary-dark), var(--c-primary));
     color: #fff;

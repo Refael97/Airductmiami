@@ -1,0 +1,161 @@
+---
+/**
+ * New Year promotion layer for Dryer Vent Florida (switch: src/data/season.ts).
+ *
+ * 1. A slim festive strip above the header with the published price and a
+ *    call button. This site makes no discount offer (see PromoPopup: a
+ *    "limited time" deal on a $100 job reads like the bait ads), so the strip
+ *    wishes a happy new year and states the price, nothing more.
+ * 2. Snow falling inside every call button, added by script, aria-hidden,
+ *    still for visitors who ask for reduced motion, gone after the end date.
+ *    The mobile call bar lives in StickyQuoteBar.
+ *
+ * It says "answered 24/7" only if ANSWERED_24_7 is switched on: the FAQ says
+ * the business is not open 24 hours.
+ */
+import { business } from '../data/business';
+import { NEW_YEAR, newYearActive, ANSWERED_24_7 } from '../data/season';
+import type { Locale } from '../data/ui';
+
+interface Props {
+  lang?: Locale;
+  landing?: boolean;
+}
+const { lang = 'en', landing = false } = Astro.props;
+const isEs = lang === 'es';
+const active = newYearActive();
+
+const offer = isEs
+  ? 'limpieza de ventila de secadora de $100 a $200'
+  : 'dryer vent cleaning $100 to $200';
+
+const t = isEs
+  ? { tag: 'Feliz Año Nuevo', line: ANSWERED_24_7 ? 'Atendemos llamadas 24/7' : 'Citas esta semana, 7 días', call: ANSWERED_24_7 ? 'Llame 24/7' : 'Llame ahora' }
+  : { tag: 'Happy New Year', line: ANSWERED_24_7 ? 'Calls answered 24/7' : 'Same-week visits, 7 days a week', call: ANSWERED_24_7 ? 'Call 24/7' : 'Call now' };
+---
+{active && (
+  <>
+    {!landing && (
+      <div class="ny-strip" id="ny-strip" data-until={NEW_YEAR.until}>
+        <div class="container ny-inner">
+          <span class="ny-spark" aria-hidden="true">🎆</span>
+          <p class="ny-text">
+            <strong>{t.tag}:</strong>{' '}{offer}
+            <span class="ny-sep" aria-hidden="true">·</span>
+            <span class="ny-line">{t.line}</span>
+          </p>
+          <a href={`tel:${business.phoneHref}`} class="ny-btn ny-call" aria-label={`${t.call}: ${business.phone}`}>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3A19.5 19.5 0 0 1 5.2 13 19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
+            <span>{t.call}</span>
+          </a>
+        </div>
+      </div>
+    )}
+
+
+    <script is:inline define:vars={{ until: NEW_YEAR.until }}>
+      (function () {
+        var end = new Date(until + 'T00:00:00-05:00');
+        if (new Date() >= end) {
+          var s = document.getElementById('ny-strip');
+          if (s) s.remove();
+          return;
+        }
+        var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function snow(el) {
+          if (el.querySelector(':scope > .ny-snow')) return;
+          el.classList.add('ny-snowy');
+          var box = document.createElement('span');
+          box.className = 'ny-snow';
+          box.setAttribute('aria-hidden', 'true');
+          var n = el.offsetWidth > 220 ? 16 : 11;
+          for (var i = 0; i < n; i++) {
+            var f = document.createElement('i');
+            var size = 2 + Math.random() * 3.5;
+            f.style.left = (Math.random() * 100).toFixed(1) + '%';
+            f.style.width = f.style.height = size.toFixed(1) + 'px';
+            f.style.opacity = (0.55 + Math.random() * 0.45).toFixed(2);
+            if (still) {
+              f.style.top = (Math.random() * 90).toFixed(1) + '%';
+            } else {
+              f.style.animationDuration = (2.6 + Math.random() * 3).toFixed(2) + 's';
+              f.style.animationDelay = (-Math.random() * 5).toFixed(2) + 's';
+              f.style.setProperty('--drift', ((Math.random() - 0.5) * 18).toFixed(1) + 'px');
+            }
+            box.appendChild(f);
+          }
+          el.insertBefore(box, el.firstChild);
+        }
+        function run() {
+          document.querySelectorAll('a.btn[href^="tel:"], .ny-call, .hdr-phone').forEach(snow);
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+        else run();
+      })();
+    </script>
+  </>
+)}
+
+<style is:global>
+  .ny-snowy { position: relative; overflow: hidden; isolation: isolate; }
+  .ny-snowy > :not(.ny-snow) { position: relative; z-index: 1; }
+  .ny-snow {
+    position: absolute; inset: 0; z-index: 0;
+    pointer-events: none; overflow: hidden; border-radius: inherit;
+  }
+  .ny-snow i {
+    position: absolute; top: -8px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 3px rgba(255, 255, 255, 0.9);
+    animation: ny-fall linear infinite;
+  }
+  @keyframes ny-fall {
+    0%   { transform: translate(0, -8px); }
+    50%  { transform: translate(var(--drift, 0px), 30px); }
+    100% { transform: translate(0, 70px); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ny-snow i { animation: none; }
+  }
+</style>
+
+<style>
+  .ny-strip {
+    position: relative;
+    background:
+      radial-gradient(circle at 12% 40%, rgba(255, 214, 102, 0.28), transparent 40%),
+      radial-gradient(circle at 88% 60%, rgba(255, 255, 255, 0.10), transparent 42%),
+      linear-gradient(90deg, #071a30 0%, #0b2a4a 50%, #071a30 100%);
+    color: #fff;
+    font-size: 0.92rem;
+  }
+  .ny-inner {
+    display: flex; align-items: center; justify-content: center;
+    gap: 0.75rem; padding-block: 0.5rem;
+  }
+  .ny-spark { font-size: 1.1rem; }
+  .ny-text { margin: 0; line-height: 1.35; }
+  .ny-text strong { color: #ffd666; letter-spacing: 0.01em; }
+  .ny-sep { margin-inline: 0.35rem; opacity: 0.6; }
+  .ny-line { font-weight: 700; }
+  .ny-btn {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    flex: 0 0 auto;
+    padding: 0.42rem 0.95rem;
+    border-radius: 999px;
+    background: var(--c-cta);
+    color: #fff; font-weight: 800; font-size: 0.9rem;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  }
+  .ny-btn:hover { color: #fff; filter: brightness(1.08); }
+
+  @media (max-width: 760px) {
+    .ny-strip { font-size: 0.8rem; }
+    .ny-inner { gap: 0.5rem; padding-block: 0.4rem; justify-content: space-between; }
+    .ny-spark, .ny-sep { display: none; }
+    .ny-line { display: block; font-size: 0.76rem; font-weight: 600; opacity: 0.9; }
+    .ny-btn { padding: 0.4rem 0.8rem; font-size: 0.82rem; }
+  }
+</style>

@@ -33,6 +33,7 @@
  */
 import { business } from '../data/business';
 import LeadMeta from './LeadMeta.astro';
+import { newYearActive } from '../data/season';
 import { ui, paths, type Locale } from '../data/ui';
 
 interface Props { lang?: Locale }
@@ -171,7 +172,10 @@ const OFFERS: Record<OfferKey, Record<Locale, {
   },
 };
 
-const O = OFFERS[offerKey][lang];
+/* New Year promotion (src/data/season.ts): same discounts, festive badge. */
+const O = newYearActive()
+  ? { ...OFFERS[offerKey][lang], badgeTop: lang === 'es' ? 'Especial de Año Nuevo' : 'New Year special' }
+  : OFFERS[offerKey][lang];
 
 const TRUST: Record<Locale, string[]> = {
   en: ['Free estimate', 'Same-week service', 'Licensed & insured', 'Price before we start'],

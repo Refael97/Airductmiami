@@ -9,6 +9,7 @@ import PromoPopup from '../components/PromoPopup.astro';
 import BookingModal from '../components/BookingModal.astro';
 import BookingScript from '../components/BookingScript.astro';
 import HelpChat from '../components/HelpChat.astro';
+import NewYearPromo from '../components/NewYearPromo.astro';
 import JsonLd from '../components/JsonLd.astro';
 import Reveal from '../components/Reveal.astro';
 import { localBusinessSchema, websiteSchema } from '../lib/schema';
@@ -175,6 +176,10 @@ const siteSchema = [localBusinessSchema(site, lang), websiteSchema(site, lang)];
            the site is failing to answer a question. */
         function placementOf(a) {
           if (a.closest('[data-help-chat]')) return 'help_widget';
+          /* New Year promotion (NewYearPromo.astro): the mobile call bar and
+             the festive strip, counted on their own. */
+          if (a.closest('#call-bar')) return 'sticky_call_bar';
+          if (a.closest('#ny-strip')) return 'promo_strip';
           if (a.closest('header')) return 'header';
           if (a.closest('footer')) return 'footer';
           if (a.closest('.promo-card')) return 'promo_popup';
@@ -323,6 +328,7 @@ const siteSchema = [localBusinessSchema(site, lang), websiteSchema(site, lang)];
   </head>
   <body>
     <a href="#main" class="visually-hidden">{t.skipToContent}</a>
+    <NewYearPromo lang={lang} />
     <Header lang={lang} switchHref={switchHref} />
     <main id="main">
       <slot />
