@@ -25,6 +25,7 @@
 import { business } from '../data/business';
 import { promoAsideImages, promoAsideImage, hasImage } from '../data/pageImages';
 import LeadMeta from './LeadMeta.astro';
+import { newYearActive } from '../data/season';
 import SmsConsent from './SmsConsent.astro';
 import type { Locale } from '../data/ui';
 
@@ -196,6 +197,8 @@ const SHARED = {
 }[lang];
 
 const OFFER = { ...SHARED, ...OFFERS };
+/* New Year promotion (src/data/season.ts): same discounts, festive badge. */
+if (newYearActive()) OFFER.badgeTop = isEs ? 'Especial de Año Nuevo' : 'New Year special';
 
 // Skip pages where a popup would compete with the page's own goal.
 const excluded = ['/contact', '/es/contacto', '/thank-you', '/es/gracias', '/privacy', '/es/privacidad', '/terms']
