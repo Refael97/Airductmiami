@@ -25,6 +25,7 @@ export const blogPairs: Record<string, string> = {
   'water-in-dryer-vent': 'agua-en-la-ventila-de-la-secadora',
   'gas-dryer-carbon-monoxide': 'secadora-de-gas-monoxido-de-carbono',
   'who-installs-dryer-vents': 'quien-instala-la-ventila-de-la-secadora',
+  'dryer-vent-installation-cost': 'costo-instalacion-ventila-secadora',
 };
 
 const reverse: Record<string, string> = Object.fromEntries(

@@ -64,7 +64,7 @@ A veces la pelusa es el síntoma y no el problema. Si el ducto está mal instala
 * El ducto se soltó y está soltando pelusa caliente dentro del ático o de la pared.
 * El recorrido es más largo de lo que permite el código para la cantidad de codos que tiene.
 
-En esos casos el trabajo cae en el rango de $200 a $600. Usamos ducto de metal rígido por la ruta más corta y segura, con las uniones selladas con cinta de aluminio y sin tornillos hacia adentro.
+En esos casos el trabajo cae en el rango de $200 a $600. Usamos ducto de metal rígido por la ruta más corta y segura, con las uniones selladas con cinta de aluminio y sin tornillos hacia adentro. Si quiere ver en qué parte de ese rango cae su caso, lea nuestra guía sobre el [costo de instalar la ventila de la secadora](/es/blog/costo-instalacion-ventila-secadora/).
 
 ## Por qué en Florida conviene no dejarlo para después
 

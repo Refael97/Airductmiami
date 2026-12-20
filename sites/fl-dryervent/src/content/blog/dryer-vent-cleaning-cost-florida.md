@@ -66,7 +66,7 @@ Cleaning restores airflow in a duct that is sound. It does nothing for a duct th
 | Run longer than the code allows | The dryer cannot push air that far | Reroute on a shorter path |
 | Cap with a screen, or no damper | Screens clog, an open cap lets pests in | Replace the termination |
 
-Repair, replacement and new installation run $200 to $600. The spread reflects how much duct is replaced, how many fittings are involved and whether the new route passes through a wall, an attic or a roof. The details of that work are on our [dryer vent repair](/services/dryer-vent-repair/) page.
+Repair, replacement and new installation run $200 to $600. The spread reflects how much duct is replaced, how many fittings are involved and whether the new route passes through a wall, an attic or a roof. The details of that work are on our [dryer vent repair](/services/dryer-vent-repair/) page, and our guide to [dryer vent installation cost](/blog/dryer-vent-installation-cost/) shows where a new or replacement run lands in that range.
 
 ## Condos and apartment buildings
 
