@@ -1,8 +1,9 @@
 ---
-title: "Qué es la limpieza de ductos y cómo se hace bien"
-description: "En qué consiste una limpieza real con equipo de presión negativa, cuánto dura, qué debe incluir y cómo se ve un trabajo mal hecho."
+title: "Limpieza de ductos o conductos: qué es y cómo se hace bien"
+description: "Qué es la limpieza de ductos o conductos de aire, cómo trabaja la presión negativa, cuánto dura y qué incluye. En Florida, de $300 a $600 por sistema."
 answer: "La limpieza de ductos es el proceso de extraer polvo, moho y residuos del sistema de conductos usando una aspiradora de presión negativa que sella el sistema y arrastra la suciedad hacia un contenedor sellado."
 pubDate: 2024-10-14
+updatedDate: 2026-12-20
 category: "Limpieza de Ductos"
 tags: ["ductos", "presion negativa", "florida", "aire acondicionado"]
 featured: false
@@ -22,6 +23,10 @@ Cuando alguien le habla de "limpieza de ductos", muchas veces imagina a una pers
 La limpieza de ductos es sacar todo lo que se acumula dentro de la red de conductos que lleva el aire frío por toda su casa. Con los años ahí se junta polvo, pelusa, polen, esporas de moho y hasta pelo de mascota. En Florida el problema se agrava porque el aire acondicionado trabaja casi todo el año y la humedad ayuda a que el moho encuentre un hogar cómodo dentro de esos conductos oscuros.
 
 El objetivo no es solo que "se vea limpio". Es devolverle al aire que usted respira la calidad que debería tener. Puede leer más sobre nuestro proceso completo en la página de [limpieza de ductos de aire](/es/servicios/air-duct-cleaning/).
+
+## ¿Ductos o conductos? Es el mismo trabajo
+
+Según de dónde venga usted, le dirá ductos, conductos o tuberías del aire. Las tres palabras nombran la misma red de lámina o de tubo flexible que sale del manejador de aire y reparte el aire frío a cada cuarto. Por eso la limpieza de ductos y la limpieza de conductos de aire acondicionado son un solo servicio: se sella el sistema, la suciedad se despega con cepillos y aire, y la presión negativa se la lleva. Otra cosa muy distinta es el conducto de extracción de la cocina, el de la campana, que junta grasa en lugar de polvo. De ese hablamos aparte en [ductos de la campana de cocina](/es/blog/limpieza-ductos-ventilacion-cocina/).
 
 ## Cómo funciona la presión negativa
 
@@ -51,6 +56,16 @@ Buena pregunta. La succión sola arrastra el polvo suelto, pero mucha mugre se q
 | Caja de retorno (plenum) | Se aspira y se revisa por moho |
 
 Si durante la inspección aparece moho visible, eso ya no es solo limpieza. Ahí conviene hablar de [remediación de moho](/es/servicios/mold-remediation/), que es un tratamiento distinto y más profundo.
+
+## Cuánto cuesta y cuánto dura
+
+| En una casa típica de Florida | Lo normal |
+|---|---|
+| Precio | De $300 a $600 por sistema |
+| Duración de la visita | De 2 a 4 horas |
+| Cada cuánto conviene | Cada 3 a 5 años |
+
+El precio depende sobre todo de cuántos sistemas tenga la casa, porque dos aires acondicionados son prácticamente dos trabajos, y de cuántas rejillas lleva cada uno. Si al revisar aparece moho, el precio ya es otro y se lo decimos antes de empezar. El desglose completo está en [cuánto cuesta la limpieza de ductos en Florida](/es/blog/costo-limpieza-ductos-florida/), y lo que incluye nuestra visita en la página de [limpieza de ductos de aire acondicionado](/es/servicios/air-duct-cleaning/).
 
 ## ¿Vale la pena en Florida?
 

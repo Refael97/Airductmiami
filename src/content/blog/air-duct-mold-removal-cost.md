@@ -1,13 +1,15 @@
 ---
 title: "Air Duct Mold Removal Cost in Florida: $500 to $3,000"
-description: "Surface growth on the coil runs $500 to $900, a fully contaminated system $1,200 to $3,000. What moves the number and how to spot an inflated quote."
+description: "Air duct and HVAC mold removal in Florida: $500 to $900 for coil growth, $1,200 to $3,000 for a contaminated system. What moves the price, and fair quotes."
 answer: "Air duct mold removal in Florida typically costs $500 to $3,000, depending on how far the mold has spread. Light surface growth on the coil runs $500 to $900, a full system with contaminated ductwork runs $1,200 to $3,000, and severe cases needing duct replacement go higher."
 pubDate: 2026-07-31
-updatedDate: 2026-11-06
+updatedDate: 2026-12-20
 category: "Costs & Buying Guides"
 tags: ["mold removal", "cost", "remediation", "florida", "pricing"]
 featured: false
 faq:
+  - question: "What does HVAC mold removal cost?"
+    answer: "$500 to $900 when the growth is still on the evaporator coil and drain pan, $900 to $1,500 when it has reached the plenum and the first duct runs, and $1,200 to $3,000 for the whole system from the coil to the registers. A dirty coil with no visible growth is an HVAC cleaning at $200 to $450 per system, not mold removal."
   - question: "How much does it cost to remove mold from air ducts?"
     answer: "In Florida, $500 to $3,000 for most homes. Light coil growth sits at the low end, a whole contaminated system at the high end. Anything above that usually means duct replacement rather than cleaning."
   - question: "Is mold removal more expensive than regular duct cleaning?"
@@ -38,6 +40,20 @@ Air duct mold removal in Florida costs **$500 to $3,000** for most homes. The nu
 | Porous duct board, heavy growth | $3,000+ | Sections replaced, because contaminated duct board cannot be fully cleaned |
 
 For comparison, a **standard air duct cleaning is $300 to $600**. Mold work costs more because it adds inspection, containment, EPA-registered antimicrobial treatment, and usually coil and drain line work.
+
+## HVAC mold removal cost, part by part
+
+People search for HVAC mold removal and air duct mold removal as if they were two services. They are one job priced by how much of the system is involved, so it helps to see the cost of each part on its own.
+
+| Part of the HVAC system | Typical cost | When it applies |
+| --- | --- | --- |
+| Evaporator coil and drain pan | $500 to $900 | Growth caught at the air handler before it travels |
+| Coil, plenum and the first duct runs | $900 to $1,500 | Growth that has started into the supply side |
+| Whole system, coil to registers | $1,200 to $3,000 | Growth through the supply and return ductwork |
+| Dirty coil, no visible growth | $200 to $450 per system | An HVAC cleaning, not mold removal |
+| UV-C lamp on the coil afterwards | $300 to $700 installed | Slows new growth on the coil, never a substitute |
+
+Before you accept a quote for mold removal from air ducts, ask which of these rows it covers. A coil job and a whole system job differ by more than a thousand dollars, and the quote should say which one you are paying for.
 
 ## What actually moves the number
 
