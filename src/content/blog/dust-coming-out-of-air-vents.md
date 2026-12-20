@@ -66,6 +66,7 @@ A proper cleaning connects a negative air machine to the plenum, seals every reg
 ## What fixes it
 
 - **Filter fit:** you, for a few dollars.
+- **Dusty or spotted registers:** wash them yourself between cleanings. Our [AC vent cleaning](/services/air-vent-cleaning/) page shows how, and why the registers are cleaned together with the ducts behind them rather than on their own.
 - **Return leaks and loose ducts:** [air duct repair](/services/air-duct-repair/). A pressure test measures how much air the system loses, the price follows from that, from $250 to $2,000 and up depending on scope, and the test runs again when the work is done.
 - **Built up dirt:** [air duct cleaning](/services/air-duct-cleaning/), every supply and return under negative air plus the blower wheel and coil face, $300 to $600 per system.
 

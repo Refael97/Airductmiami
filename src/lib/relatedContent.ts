@@ -31,6 +31,7 @@ const SERVICE_CATEGORIES: Record<string, string[]> = {
   'air-duct-repair': ['HVAC Efficiency', 'Costs & Buying Guides'],
   'mold-remediation': ['Mold & Humidity', 'Indoor Air Quality'],
   'air-duct-sanitizing': ['Mold & Humidity', 'Indoor Air Quality'],
+  'air-vent-cleaning': ['Air Duct Cleaning', 'Mold & Humidity'],
   'commercial-air-duct-cleaning': ['Air Duct Cleaning', 'Indoor Air Quality'],
   'uv-light-installation': ['Indoor Air Quality', 'Mold & Humidity'],
   'indoor-air-quality-testing': ['Indoor Air Quality', 'Mold & Humidity'],
@@ -45,6 +46,7 @@ const SERVICE_CATEGORIES_ES: Record<string, string[]> = {
   'air-duct-repair': ['Eficiencia del Aire Acondicionado', 'Costos y Guías'],
   'mold-remediation': ['Moho y Humedad', 'Calidad del Aire Interior'],
   'air-duct-sanitizing': ['Moho y Humedad', 'Calidad del Aire Interior'],
+  'air-vent-cleaning': ['Limpieza de Ductos', 'Moho y Humedad'],
   'commercial-air-duct-cleaning': ['Limpieza de Ductos', 'Calidad del Aire Interior'],
   'uv-light-installation': ['Calidad del Aire Interior', 'Moho y Humedad'],
   'indoor-air-quality-testing': ['Calidad del Aire Interior', 'Moho y Humedad'],
@@ -61,18 +63,42 @@ const liveEs = async (): Promise<PostEs[]> =>
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
 
+/**
+ * Articles a service page lists first, ahead of the newest in its
+ * categories. Only where a page has articles written about exactly its
+ * subject, so the "newest first" rule does not bury them.
+ */
+const SERVICE_PINNED: Record<string, string[]> = {
+  'air-vent-cleaning': ['dust-coming-out-of-air-vents', 'black-mold-air-vents', 'condensation-air-ducts-florida', 'mold-in-air-ducts'],
+};
+
+const SERVICE_PINNED_ES: Record<string, string[]> = {
+  'air-vent-cleaning': ['sale-polvo-por-las-rejillas-del-aire', 'moho-negro-en-ventilas', 'condensacion-ductos-florida', 'cucarachas-salen-de-las-rejillas-del-aire'],
+};
+
+/** Pinned articles first (when they exist), then the category list, no repeats. */
+function withPins<T extends { id: string }>(all: T[], inCats: T[], pins: string[], limit: number): T[] {
+  const key = (e: T) => e.id.replace(/\.md$/, '');
+  const bySlug = new Map(all.map((e) => [key(e), e]));
+  const pinned = pins.map((s) => bySlug.get(s)).filter((e): e is T => Boolean(e));
+  const seen = new Set(pinned.map(key));
+  return [...pinned, ...inCats.filter((e) => !seen.has(key(e)))].slice(0, limit);
+}
+
 export async function guidesForService(slug: string, limit = 6): Promise<Post[]> {
   const cats = SERVICE_CATEGORIES[slug] ?? [];
   if (cats.length === 0) return [];
   const posts = await liveEn();
-  return posts.filter((p) => cats.includes(p.data.category)).slice(0, limit);
+  const inCats = posts.filter((p) => cats.includes(p.data.category));
+  return withPins(posts, inCats, SERVICE_PINNED[slug] ?? [], limit);
 }
 
 export async function guidesForServiceEs(slug: string, limit = 6): Promise<PostEs[]> {
   const cats = SERVICE_CATEGORIES_ES[slug] ?? [];
   if (cats.length === 0) return [];
   const posts = await liveEs();
-  return posts.filter((p) => cats.includes(p.data.category)).slice(0, limit);
+  const inCats = posts.filter((p) => cats.includes(p.data.category));
+  return withPins(posts, inCats, SERVICE_PINNED_ES[slug] ?? [], limit);
 }
 
 /**

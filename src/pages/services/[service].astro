@@ -28,7 +28,7 @@ const schema = serviceSchema(site, {
   description: service.metaDescription,
   url: pageUrl,
   slug: service.slug,
-  price: ({ 'air-duct-cleaning': { low: GEO_PRICES.ductLow, high: GEO_PRICES.ductHigh }, 'dryer-vent-cleaning': { low: GEO_PRICES.ventLow, high: GEO_PRICES.ventHigh } } as Record<string, { low: number; high: number }>)[service.slug],
+  price: ({ 'air-duct-cleaning': { low: GEO_PRICES.ductLow, high: GEO_PRICES.ductHigh }, 'air-vent-cleaning': { low: GEO_PRICES.ductLow, high: GEO_PRICES.ductHigh }, 'dryer-vent-cleaning': { low: GEO_PRICES.ventLow, high: GEO_PRICES.ventHigh } } as Record<string, { low: number; high: number }>)[service.slug],
 });
 
 const related = service.related

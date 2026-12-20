@@ -73,7 +73,7 @@ Si la mancha encaja en el último caso, trátela como moho. Nadie puede saber la
 4. Séquela por completo antes de volver a ponerla. Una rejilla que se monta húmeda es una invitación a que el moho regrese.
 5. Con un paño, agua y detergente, limpie el borde del techo o la pared alrededor del hueco.
 
-No mezcle cloro con amoníaco ni con otros limpiadores, y no pinte encima de la mancha: la pintura tapa el moho, no lo elimina. Si al quitar la rejilla ve moho dentro de la caja metálica donde se monta o más adentro del ducto, la limpieza de la rejilla no alcanza.
+No mezcle cloro con amoníaco ni con otros limpiadores, y no pinte encima de la mancha: la pintura tapa el moho, no lo elimina. Si al quitar la rejilla ve moho dentro de la caja metálica donde se monta o más adentro del ducto, la limpieza de la rejilla no alcanza. En la página de [limpieza de rejillas y ventilas del aire acondicionado](/es/servicios/air-vent-cleaning/) contamos cómo se limpian la rejilla, la caja y el ducto en una sola visita, y qué hacer cuando la rejilla suda.
 
 ## Cuándo llamar a un profesional
 

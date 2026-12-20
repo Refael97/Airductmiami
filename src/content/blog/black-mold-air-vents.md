@@ -77,7 +77,7 @@ If it matches the last one, treat it as mold. Nobody can name the species by loo
 4. Dry it completely before it goes back. A register put back damp is the next place mold grows.
 5. Wipe the ceiling or wall around the opening with detergent and water.
 
-Do not mix bleach with ammonia or other cleaners, and do not paint over it. If you see growth inside the boot (the metal box the register screws into) or further down the duct, the cover was never the problem.
+Do not mix bleach with ammonia or other cleaners, and do not paint over it. If you see growth inside the boot (the metal box the register screws into) or further down the duct, the cover was never the problem. Our page on [AC vent cleaning](/services/air-vent-cleaning/) explains how registers, boots and ducts are cleaned on one visit, and what makes a register sweat.
 
 ## What it costs to fix
 

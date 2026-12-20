@@ -73,6 +73,7 @@ No abra los paneles de la manejadora. Adentro hay voltaje aunque el termostato e
 ## Qué lo resuelve, según la causa
 
 - **Si es el filtro:** lo arregla usted, con la medida correcta y bien asentado.
+- **Si las rejillas se ensucian rápido o tienen puntos negros:** lávelas usted mismo entre una limpieza y otra. En la página de [limpieza de rejillas del aire acondicionado](/es/servicios/air-vent-cleaning/) le explicamos cómo hacerlo y por qué las rejillas se limpian junto con los ductos y no por separado.
 - **Si es una fuga en el retorno o un ducto suelto:** eso es [reparación de ductos](/es/servicios/air-duct-repair/). Primero se hace una prueba de presión que muestra cuánto aire pierde el sistema, y el precio sale de esa prueba, de $250 a $2,000 o más según el alcance. La misma prueba se repite al terminar.
 - **Si es suciedad acumulada:** la [limpieza de conductos de aire](/es/servicios/air-duct-cleaning/) trabaja cada suministro y retorno con el sistema bajo presión negativa, más el ventilador y la cara del serpentín. Cuesta de $300 a $600 por sistema.
 - **Si es moho dentro del ducto o la manejadora:** se le enseña en foto y se cotiza aparte como eliminación de moho. Si el moho está en la pared o en la madera, es otro trabajo, con otra empresa.

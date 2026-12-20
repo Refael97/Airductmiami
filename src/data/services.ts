@@ -107,7 +107,7 @@ export const services: Service[] = [
       { question: 'Does anyone need duct cleaning every year?', answer: 'Almost nobody. Annual duct cleaning is an advertising schedule, not a technical one. The parts of the system that genuinely need yearly or more frequent attention are the filter, the condensate drain, and the coil in a house with pets. Duct interiors in a normal home do not reload that fast.' },
       { question: 'Do you cover my area, or do I need to bring anything to you?', answer: 'The equipment travels to the house and there is nothing for you to drop off. We work across Miami-Dade, Broward and Palm Beach counties, Central Florida and Orlando, the Tampa Bay area, Southwest Florida from Fort Myers to Naples, and Jacksonville. The city list further down this page shows where we are booking, and if your town is not on it, call and ask.' },
     ],
-    related: ['dryer-vent-cleaning', 'air-duct-sanitizing', 'hvac-cleaning'],
+    related: ['air-vent-cleaning', 'dryer-vent-cleaning', 'air-duct-sanitizing', 'hvac-cleaning'],
   },
   {
     slug: 'dryer-vent-cleaning',
@@ -481,7 +481,7 @@ export const services: Service[] = [
       { question: "Does sanitizing work on flex duct and duct board?", answer: "That depends on the label, and it is the first question to ask. The EPA notes that no product is registered as a biocide for fiberglass duct board or fiberglass-lined duct. We check what your system is made of during the walkthrough and treat only the surfaces the product is approved for." },
       { question: "How often should air ducts be sanitized?", answer: "There is no schedule for it. Sanitizing needs a reason each time, and the reason usually turns up at a cleaning, which most Florida homes need every 3 to 5 years. A company selling it every year as maintenance is selling a line item." },
     ],
-    related: ['air-duct-cleaning', 'mold-remediation', 'hvac-cleaning'],
+    related: ['air-duct-cleaning', 'air-vent-cleaning', 'mold-remediation', 'hvac-cleaning'],
   },
   {
     slug: 'commercial-air-duct-cleaning',
@@ -543,6 +543,81 @@ export const services: Service[] = [
       { question: "What standard do you clean to?", answer: "The source removal method described in the NADCA ACR standard: each section isolated under negative pressure, every run mechanically agitated, debris captured through HEPA filtration, and access openings properly closed when the work is done." },
     ],
     related: ['air-duct-cleaning', 'dryer-vent-cleaning', 'hvac-cleaning'],
+  },
+  {
+    /* Added 20 December 2026. Over the 90 days to 17 December the vent
+       cleaning query family ("vent cleaning near me", "ac vent cleaning",
+       "air vent cleaning", "air duct and vent cleaning services", "black
+       specks coming out of air vents" and their variants) drew about 7,500
+       impressions and 5 clicks, answered by city pages at positions 20 to
+       50 because no page was about the vents themselves. This page covers
+       the registers, grilles and boots and sends the full job to the air
+       duct cleaning page, so the two do not compete. No vent-only price is
+       published: vents are cleaned as part of the system cleaning. */
+    slug: 'air-vent-cleaning',
+    name: 'AC & Air Vent Cleaning',
+    shortName: 'AC Vent Cleaning',
+    icon: '🌀',
+    metaTitle: 'AC & Air Vent Cleaning in Florida | $300 to $600 per System',
+    metaDescription:
+      'AC and air vent cleaning in Florida: registers, grilles and the boots behind them, done with the ducts at $300 to $600 per system. Price before we book.',
+    answer:
+      'AC vent cleaning is the cleaning of the supply registers, the return grilles and the boots behind them, the sheet metal boxes each vent is screwed into. In Florida we do it as part of a full system cleaning, $300 to $600 per system, because the dust on a vent face comes from the duct behind it and is back within weeks if only the face is wiped.',
+    intro: [
+      'Most people call them vents, and a Florida house has two kinds doing opposite jobs. Supply registers, usually in the ceiling, are where the cooled air comes out, and they are the ones that turn gray or grow black spots. Return grilles are the larger openings, often in a hallway or on the door of the air handler closet, where house air is pulled back into the system, and many of them hold the filter. Behind every supply register is a boot: a sheet metal box set into the ceiling that joins the register to a branch duct, which runs back through the attic to a trunk line and the air handler.',
+      'That boot is the reason wiping the vents rarely lasts. The gray film on a register face is the visible end of dust that is travelling through the whole system. Clean the louvers, leave the branch, the trunk and the blower wheel as they were, and a few weeks of airflow lay the same film back down. A vent that looks clean on Saturday and dusty again by the end of the month is telling you where the dust lives, and it is not on the vent.',
+      'So we clean vents as part of a full system cleaning, and that is how the work is priced: $300 to $600 per system, with the number in your hands before we book. Every register and grille comes down, is washed and dried, and goes back up. Each boot is brushed and vacuumed by hand, the branch behind it is worked under negative air, and the trunk lines, the plenums, the blower wheel and the coil face are cleaned on the same visit. Our air duct cleaning page describes that method step by step. This page is about the vents themselves: what the marks on them mean, what you can safely do between cleanings, and when a dirty register is pointing at something bigger.',
+      'Black specks coming out of the air vents, or black dots on the ceiling around a register, have three usual sources in a Florida home. The first is ordinary dust held in place by moisture. A supply register carrying cold air sits below the dew point of a humid room, a thin film of condensation forms on the metal and the paint beside it, and dust sticks to the damp surface in dark spots. The second is debris blown out of the duct itself, which feels gritty between your fingers and shows up on a white paper towel taped loosely over the register for a day. The third is mold, which grows in clusters, smells musty for the first minutes after the system starts, and is back within weeks of being wiped off. Color does not tell them apart. Where the marks sit, whether they come off with a dry cloth, and whether they return is what does.',
+      'When it is mold, the register is rarely the whole story. Growth on the louvers usually means the boot behind it stays wet, and a camera often finds the same growth on the coil or in the supply plenum. Light growth on a register and its boot is cleaned off during the system cleaning. Growth that reaches into the ducts or the air handler is air duct mold removal, a separate job priced at $500 to $3,000 depending on how far it has spread, and you see the photos before you decide anything. We do not take samples or name the species, because in Florida identifying mold by sampling is work for a mold assessor who holds a state license. Mold in the drywall around the opening, rather than in the system, also goes to a separate trade.',
+      'A register that drips is the same physics made visible. A little fog on the louvers in the first minutes after startup on a muggy afternoon is normal. Water that beads, runs down the ceiling or leaves a brown ring is not, and it has a short list of causes: a gap between the boot and the drywall that lets hot attic air reach the back of the register, insulation missing or pulled away from the boot, indoor humidity above 60 percent, or a register closed most of the way so its face sits colder than the room around it. A cleaning cures none of these. We look for them while the registers are down, photograph what we find, and tell you whether the fix is sealing and insulation at the boot, which is duct repair work, or a humidity problem in the house that the air conditioner is not keeping up with.',
+      'Between professional cleanings, the vents are one of the few parts of the system you can look after yourself without risk. Switch the system off at the thermostat first. Unscrew the supply registers, wash them in warm water with dish detergent and a soft brush through the slots, and let them dry completely before they go back up, since a register refitted damp is where the next spots appear. With the register off, vacuum inside the boot as far as the hose reaches, without forcing it into the flex duct beyond, which is a thin liner over a wire and tears easily. Wipe the ceiling around the opening. Then deal with the filter: replace it if it is due, and check that it sits in its slot with no gap along any edge, because air that slips around a filter carries dust straight to the registers you just washed.',
+      'A few things are worth not doing. Bleach or scented sprays pushed into a boot do nothing for the dust upstream and leave a residue the next run of cold air blows into the room. Paint over black spots seals live growth under a fresh coat, and it bleeds back through. Closing the registers in rooms you do not use makes those registers colder and more likely to sweat, and it pushes the rest of the system harder. And the air handler panels stay shut, since parts behind them remain energized whether or not the thermostat is calling for cooling.',
+      'Vent sanitizing is the question that usually follows the black spots. It is a disinfectant applied after the cleaning and never in place of it: the washed registers are treated before they are refitted, and the product is fogged into the clean boots and ducts behind them. It is an optional add-on at $75 to $200, quoted on its own line so you can turn it down, and a system that was simply dusty does not need it. Our air duct sanitizing page sets out when it is worth paying for and what goes into the system.',
+      'The words cause one mix-up worth clearing. Vent cleaning is also what many people call cleaning the dryer vent, the duct that carries lint from the clothes dryer to the outside. That is a different duct and a fire safety job rather than an air quality one, priced on its own at $100 to $200. If that is the vent you meant, the dryer vent cleaning page is the one you want.',
+      'The work comes to your house, so there is nothing to drop off. We clean vents, and the ducts behind them, across Miami-Dade, Broward and Palm Beach counties, from Miami and Hialeah up through Fort Lauderdale and Deerfield Beach to West Palm Beach, as well as in Central Florida, the Tampa Bay area, Southwest Florida and Jacksonville. A single-system home usually has 8 to 14 registers, and the visit takes 2 to 4 hours with two technicians.',
+    ],
+    benefits: [
+      { title: 'The dust source, not just the vent face', text: 'Registers are washed and the boots and branches behind them are cleaned under negative air, so the gray film is not rebuilt from upstream within a few weeks of the visit.' },
+      { title: 'Black spots read for what they are', text: 'Dust held by condensation, debris from the duct, or mold. We tell you which, with photos of the register and the boot, before anything beyond the cleaning is quoted.' },
+      { title: 'Sweating registers traced to a cause', text: 'With the registers down we check for a gap at the drywall, missing insulation on the boot and a closed or blocked register, and photograph what we find for you.' },
+      { title: 'Every grille back up clean and dry', text: 'Each register and return grille is washed, dried and refitted. Ones that are rusted, bent or no longer sit flat against the ceiling are pointed out rather than quietly put back.' },
+      { title: 'One price for the whole system', text: '$300 to $600 per system covers every register, grille and boot along with the ducts, blower wheel and coil face. You have the number before we book.' },
+      { title: 'Sanitizing only with a reason', text: 'Disinfecting the vents is an optional add-on at $75 to $200, offered when there was growth or a smell, and left off the quote when there was not.' },
+    ],
+    process: [
+      { title: 'Count and look', text: 'We count every supply register and return grille, take a few down, and put a light and a camera into the boots and branches. You see the photos before the equipment comes in.' },
+      { title: 'Registers and grilles down', text: 'Every register and grille comes off and is set aside for washing, and the openings are sealed so the negative air machine can pull through one branch at a time.' },
+      { title: 'Boots cleaned by hand', text: 'Each boot is brushed and vacuumed, and the joint between the boot and the drywall and the insulation around it are checked while the opening is bare.' },
+      { title: 'Branches and trunk under negative air', text: 'One opening at a time, the branch behind it is agitated to the trunk with a brush or an air whip while the system is under suction, then the trunk lines and plenums are cleaned.' },
+      { title: 'Blower wheel and coil face', text: 'The parts that feed dust and moisture to every register are cleaned on the same visit, which is what stops the vents from loading up again quickly.' },
+      { title: 'Wash, dry and refit', text: 'Registers and grilles are washed in detergent, dried fully so nothing goes back damp, and refitted flat against the ceiling or wall.' },
+      { title: 'Restart and walkthrough', text: 'The system is restarted with us there and you get before and after photos of the same registers and boots, plus anything we found that needs other work.' },
+    ],
+    quickFacts: [
+      { label: 'Typical price', value: '$300 to $600 per system' },
+      { label: 'Priced as', value: 'Part of the full system cleaning' },
+      { label: 'Included', value: 'Every register, grille and boot' },
+      { label: 'Registers in a typical home', value: '8 to 14 per system' },
+      { label: 'Time on site', value: '2 to 4 hours' },
+      { label: 'Vent sanitizing', value: '$75 to $200 add-on, optional' },
+      { label: 'You can do between visits', value: 'Wash the grilles, change the filter' },
+      { label: 'Not the same as', value: 'Dryer vent cleaning' },
+    ],
+    faq: [
+      { question: 'How much does AC vent cleaning cost in Florida?', answer: 'We clean the vents as part of a full system cleaning at $300 to $600 per system. That covers every supply register, return grille and boot, plus the ducts, the blower wheel and the coil face behind them. The price moves with the number of registers and air handlers, and you have it before we book.' },
+      { question: 'Can you clean just the vents?', answer: 'Cleaning only the vent faces is something you can do yourself with a screwdriver and a sink, and it is worth doing. Paying someone to do it alone rarely is, because the dust on a register comes from the duct behind it and returns within weeks. That is why we clean the vents together with the system rather than on their own.' },
+      { question: 'Why are black specks coming out of my air vents?', answer: 'In a Florida home it is usually one of three things. Dust that sticks to a register wet with condensation, debris blown out of a dirty duct, or mold growing on a register or boot that stays damp. Dust wipes off dry and does not come back quickly. Mold clusters, smells musty at startup and returns within weeks. A white paper towel taped over the register for a day tells you whether the duct is shedding.' },
+      { question: 'Is the black stuff on my vents mold?', answer: 'Sometimes. Black spots that cluster, smell musty when the air comes on and return soon after cleaning are most likely mold, usually with water on the register. An even gray or black shadow on the ceiling around the grille is more often dust. Nobody can name the species by looking, and we do not sample, but a camera in the boot shows whether the growth stops at the register or carries on into the duct.' },
+      { question: 'What should I do about black mold on my AC vents?', answer: 'Turn the system off, wear gloves and a mask, take the register down and wash it in detergent and water, and dry it completely. Then look into the boot with a flashlight. If the growth is only on the register and does not return, the moisture was local. If it is inside the boot or comes back, the system needs cleaning and the moisture source found, and growth in the ducts or air handler is air duct mold removal, priced at $500 to $3,000 by how far it has spread.' },
+      { question: 'Why are my AC vents sweating or dripping?', answer: 'The register face has dropped below the dew point of the room. Common causes are a gap between the boot and the drywall letting hot attic air behind the register, missing insulation on the boot, indoor humidity above 60 percent, or a register closed most of the way. A brief fog at startup on a humid day is normal. Water that runs or stains the ceiling means one of those causes needs fixing.' },
+      { question: 'How do I clean air vents myself?', answer: 'Switch the system off at the thermostat. Unscrew the register, wash it in warm water and dish detergent with a soft brush, and let it dry completely. Vacuum inside the boot as far as the hose reaches without pushing into the flex duct. Wipe the ceiling around the opening, then replace or reseat the filter so no air goes around it. Skip bleach, scented sprays and paint.' },
+      { question: 'How often should air vents be cleaned?', answer: 'Wash the registers whenever they look dusty, which for many Florida homes lines up with a couple of filter changes. The system behind them is a different schedule: every 3 to 5 years for most houses, sooner after a renovation, with heavy shedding pets, or when dust and spots come back within weeks of washing.' },
+      { question: 'What is air vent sanitizing, and do I need it?', answer: 'It is an EPA-registered disinfectant applied after the vents and ducts are cleaned: the washed registers are treated and the product is fogged into the clean boots and ducts. It is an optional add-on at $75 to $200. It is worth adding after growth was cleaned off or when a smell survives the cleaning. A system that was only dusty does not need it.' },
+      { question: 'Is vent cleaning the same as dryer vent cleaning?', answer: 'No. AC vent cleaning deals with the registers and the air conditioning ducts. Dryer vent cleaning clears lint from the duct that runs from the clothes dryer to the outside, which is a fire safety job, priced separately at $100 to $200. If you are not sure which one you need, tell us what you are seeing when you call.' },
+      { question: 'Is air duct and vent cleaning one service or two?', answer: 'One. The vents are the ends of the duct system, so a proper cleaning takes down and washes every register and grille, cleans the boots, and works the ducts, trunk, blower and coil face behind them on the same visit. A quote for vents with no mention of the ducts, or ducts with no mention of the vents, is describing half a job.' },
+      { question: 'Do you clean vents near me?', answer: 'We come to the house across Miami-Dade, Broward and Palm Beach counties, including Miami, Fort Lauderdale and Deerfield Beach, and in Central Florida, the Tampa Bay area, Southwest Florida and Jacksonville. Call with your register count and the number of air handlers and you get a price before we book.' },
+    ],
+    related: ['air-duct-cleaning', 'air-duct-sanitizing', 'mold-remediation'],
   },
   {
     slug: 'uv-light-installation',
