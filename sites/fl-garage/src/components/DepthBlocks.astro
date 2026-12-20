@@ -1,0 +1,45 @@
+---
+/**
+ * Headed depth sections for a service or city page (types.ts DepthBlock).
+ * Each block is an H2 phrased the way people search, answer first, with an
+ * optional list, price table and one service link in the page's language.
+ */
+import type { DepthBlock } from '../data/types';
+import { getService } from '../data/services';
+import { serviceHref, type Locale } from '../data/ui';
+
+interface Props { blocks?: DepthBlock[]; lang: Locale }
+const { blocks = [], lang } = Astro.props;
+---
+{blocks.map((b) => (
+  <section class="depth-block">
+    <h2>{b.heading}</h2>
+    {b.paragraphs.map((para) => <p>{para}</p>)}
+    {b.list && (
+      <ul class="check-list">
+        {b.list.map((li) => <li>{li}</li>)}
+      </ul>
+    )}
+    {b.table && (
+      <table>
+        <thead>
+          <tr><th scope="col">{b.table.head[0]}</th><th scope="col">{b.table.head[1]}</th></tr>
+        </thead>
+        <tbody>
+          {b.table.rows.map(([k, v]) => (
+            <tr><th scope="row">{k}</th><td>{v}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    )}
+    {b.link && getService(b.link.service) && (
+      <p class="depth-link"><a href={serviceHref(lang, b.link.service)}>{b.link.text}</a></p>
+    )}
+  </section>
+))}
+
+<style>
+  .depth-block { margin-top: 2.2rem; }
+  .depth-link { font-weight: 700; }
+  .depth-link a::after { content: ' →'; }
+</style>

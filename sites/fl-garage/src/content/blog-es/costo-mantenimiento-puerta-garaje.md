@@ -145,7 +145,7 @@ decide si lo agenda o no. La
 [guía de costos de reparación en Florida](/es/blog/costo-reparacion-puerta-garaje-florida/)
 tiene el precio de cada reparación que podríamos encontrar.
 
-Damos mantenimiento en el
+Hacemos el [mantenimiento de puertas de garaje](/es/servicios/garage-door-tune-up/) en el
 [Suroeste de Florida](/es/areas-de-servicio/southwest-florida/), el
 [Condado de Broward](/es/areas-de-servicio/broward-county/),
 [Florida Central](/es/areas-de-servicio/central-florida/) y todas las

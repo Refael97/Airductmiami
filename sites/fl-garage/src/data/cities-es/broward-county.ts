@@ -118,15 +118,12 @@ export const browardCountyCitiesEs: Record<string, CityEs> = {
   'pembroke-pines': {
     metaTitle: 'Puertas de Garaje en Pembroke Pines | Desde $150',
     metaDescription:
-      'Reparación de puertas de garaje en Pembroke Pines, FL. Resortes desde $150, reparación de cable desde $95 y motor instalado desde $275. Mismo día.',
+      'Reparación e instalación de puertas de garaje en Pembroke Pines, FL: resortes desde $150, motor desde $95 y puertas con NOA de Miami-Dade desde $1,800.',
     answer:
-      'La reparación de puertas de garaje en Pembroke Pines comienza en $150 por resorte, $95 por reparación de cable y $275 por un motor de puerta de garaje nuevo instalado. Casi todo el oeste de Pembroke Pines se construyó en una sola ola en los años noventa, así que las puertas de Silver Lakes, Chapel Trail y Pembroke Falls están llegando juntas a la falla de resorte y de motor. Pembroke Pines está en la zona HVHZ, así que una puerta de reemplazo necesita NOA de Miami-Dade y permiso de construcción.',
+      'La reparación de puertas de garaje en Pembroke Pines, FL empieza en $150 por resorte, $95 por un cable o por una reparación del motor, $140 por una puerta salida del riel y $85 por el mantenimiento, y un motor nuevo se instala desde $275. La instalación de una puerta de garaje en Pembroke Pines empieza en $1,800 por una puerta certificada para huracanes, porque la ciudad está en el condado de Broward, dentro de la zona HVHZ: la puerta de reemplazo necesita NOA de Miami-Dade y permiso de la ciudad, y las reparaciones no necesitan ninguno de los dos. Casi todo el oeste de Pembroke Pines se construyó en una sola ola en los años noventa, así que las puertas de Silver Lakes, Chapel Trail y Pembroke Falls están llegando juntas a la falla de resorte y de motor.',
     intro: [
       'Pembroke Pines tiene dos parques de vivienda. Al este de University Drive, los barrios pegados a Hollywood son ranchos de bloque de los años sesenta y setenta, con puerta sencilla y la poca altura libre propia de esa época. Al oeste de Flamingo Road, Silver Lakes, Chapel Trail, Pembroke Falls y las comunidades cerradas hacia la I-75 se levantaron en un solo auge de los noventa, casi todas con puerta doble de 16 pies sobre garaje de dos carros, y en las secciones más nuevas con garaje de tres carros, una doble y una sencilla. Century Village es una comunidad de condominios para mayores de 55 años, así que las llamadas de esa zona vienen de las calles de casas alrededor y no de los edificios.',
       'Cuando miles de puertas se instalan en los mismos cinco años, fallan en los mismos cinco años. Un resorte de torsión rinde unos 10,000 ciclos, y un garaje familiar de Pembroke Pines que abre de cuatro a seis veces al día quemó ese número hace rato. Lo que nos llaman a atender en las comunidades del oeste es un resorte de torsión roto en una puerta doble, un motor de cadena de 1996 con el engranaje barrido, y paneles pandeados por treinta veranos de calor. Casi todas estas urbanizaciones tienen reglas de HOA sobre color y estilo, así que un reemplazo tiene que combinar con la cuadra además de llevar el NOA de Miami-Dade que exige el permiso.',
-      'En Pembroke Pines, la reparación de puertas de garaje es sobre todo trabajo de resortes. Las puertas dobles de 16 pies de las comunidades del oeste cuelgan de dos resortes de torsión, y cuando uno se rompe el otro tiene la misma edad y no tarda en seguirlo, por eso le cotizamos el par. Muchas de esas puertas ya se cambiaron por modelos aislados o reforzados contra el viento, con travesaños de acero a lo ancho de las secciones, y pesan bastante más que la que puso el constructor. Si no se cambiaron los resortes al mismo tiempo, se gastan años antes de lo normal y el motor termina cargando un peso que no le toca. Si se le rompió un resorte, no use el motor: al forzarlo se salen los cables de los tambores y se puede doblar la sección de arriba, y lo que era un cambio de resorte de $150 a $350 termina siendo también un trabajo de cables y secciones.',
-      'La reparación de motores en Pembroke Pines tiene que ver con el calor y con el peso. Aquí, lejos de la costa, la sal no se come la herrajería como en las ciudades de playa, pero un garaje cerrado que da al oeste en una tarde de julio recalienta la tarjeta electrónica y reseca la grasa del mecanismo, y las tormentas eléctricas del verano mandan picos de corriente por la línea. Si además la puerta es aislada, pesada y está un poco desbalanceada, el motor trabaja forzado en cada ciclo hasta que se barre el engranaje o se quema la tarjeta. Una puerta que se regresa sin nada en el camino, un motor que zumba y no la mueve, o una puerta que se queda a medio camino ya son trabajo para nosotros, y la mayoría de esas reparaciones aquí cuestan entre $95 y $300.',
-      'Antes de pedir una puerta nueva en Pembroke Pines tienen que estar listas tres aprobaciones. Broward está en la zona HVHZ, así que la puerta necesita NOA de Miami-Dade; el permiso de la ciudad tiene que llevar esa aprobación; y en la mayoría de las comunidades planificadas la asociación aprueba el color, el diseño de los paneles y las ventanas, si las lleva. Las hileras de townhouses son las más estrictas, porque una puerta que no combina se nota en toda la fila de garajes de un carro. Medimos el vano, la altura libre y el espacio a los lados, y le damos por escrito un solo precio que incluye la puerta, resortes nuevos calculados para su peso, el permiso y el retiro de la puerta vieja. Las puertas certificadas empiezan en $1,800 instaladas; la puerta de un carro de un townhouse queda en la parte baja del rango y una doble aislada de 16 pies en la parte alta.',
     ],
     localNotes: [
       'Puertas dobles de los años noventa en Silver Lakes, Chapel Trail y Pembroke Falls, envejeciendo al mismo tiempo',
@@ -135,6 +132,73 @@ export const browardCountyCitiesEs: Record<string, CityEs> = {
       'Hileras de townhouses con garaje de un carro, donde muchas veces la asociación decide qué puerta se instala',
       'Puertas dobles aisladas y reforzadas contra el viento, más pesadas, que acaban antes con los resortes y con los motores viejos',
       'La puerta de reemplazo necesita NOA de Miami-Dade y permiso de construcción; las reparaciones no',
+    ],
+    depth: [
+      {
+        heading: 'Reparación de resortes de puerta de garaje en Pembroke Pines',
+        paragraphs: [
+          'En Pembroke Pines, la reparación de puertas de garaje es sobre todo trabajo de resortes. Las puertas dobles de 16 pies de las comunidades del oeste cuelgan de dos resortes de torsión, y cuando uno se rompe el otro tiene la misma edad y no tarda en seguirlo, por eso le cotizamos el par. Muchas de esas puertas ya se cambiaron por modelos aislados o reforzados contra el viento, con travesaños de acero a lo ancho de las secciones, y pesan bastante más que la que puso el constructor. Si no se cambiaron los resortes al mismo tiempo, se gastan años antes de lo normal y el motor termina cargando un peso que no le toca. Si se le rompió un resorte, no use el motor: al forzarlo se salen los cables de los tambores y se puede doblar la sección de arriba, y lo que era un cambio de resorte de $150 a $350 termina siendo también un trabajo de cables y secciones.',
+          'Cuando vamos por un resorte, empezamos por la puerta y no por el resorte. Revisamos cuánto pesa la puerta hoy, después de cualquier cambio a un modelo aislado o reforzado, y calculamos el par nuevo para ese peso y no para la etiqueta de los viejos. Luego ajustamos el balance a mano, revisamos los dos cables y los tambores por el golpe que recibieron cuando el resorte se soltó, y volvemos a ajustar la fuerza del motor para la puerta ya corregida. En una puerta de un carro de townhouse con un solo resorte es la misma visita, más corta.',
+        ],
+        table: {
+          head: ['Trabajo de resortes en Pembroke Pines', 'Precio publicado'],
+          rows: [
+            ['Un resorte de torsión cambiado', '$150 a $350'],
+            ['Segundo resorte en la misma visita', 'Suma $120 a $250'],
+            ['Cable y tambor, si la rotura los dañó', '$225 a $400'],
+            ['Salida de emergencia o fuera de horario', '$150 a $300 adicionales'],
+          ],
+        },
+        link: { service: 'garage-door-spring-replacement', text: 'Cambio de resortes de puerta de garaje, qué incluye la visita' },
+      },
+      {
+        heading: 'Reparación de motores de puerta de garaje en Pembroke Pines',
+        paragraphs: [
+          'La reparación de motores en Pembroke Pines tiene que ver con el calor y con el peso. Aquí, lejos de la costa, la sal no se come la herrajería como en las ciudades de playa, pero un garaje cerrado que da al oeste en una tarde de julio recalienta la tarjeta electrónica y reseca la grasa del mecanismo, y las tormentas eléctricas del verano mandan picos de corriente por la línea. Si además la puerta es aislada, pesada y está un poco desbalanceada, el motor trabaja forzado en cada ciclo hasta que se barre el engranaje o se quema la tarjeta. Una puerta que se regresa sin nada en el camino, un motor que zumba y no la mueve, o una puerta que se queda a medio camino ya son trabajo para nosotros, y la mayoría de esas reparaciones aquí cuestan entre $95 y $300.',
+          'Antes de cambiar cualquier pieza del motor le hacemos a la puerta la prueba de balance, porque una puerta doble de 16 pies que se desbalanceó hace parecer dañado a un motor que está bien. Si de verdad la falla es del motor, la reparación casi siempre es una de cuatro: un kit de engranajes, una tarjeta electrónica, un par de sensores de seguridad desalineados o unos límites de recorrido que se corrieron hasta que la puerta ya no llega al piso.',
+        ],
+        link: { service: 'garage-door-opener-repair', text: 'Reparación de motor de puerta de garaje, desde $95' },
+      },
+      {
+        heading: 'Instalación de motor de puerta de garaje en Pembroke Pines',
+        paragraphs: [
+          'Un motor nuevo tiene sentido en Pembroke Pines cuando la unidad es uno de los motores de cadena originales de los noventa, cuando ya fallaron la tarjeta y el engranaje, o cuando la puerta se cambió por un modelo aislado más pesado y el motor viejo se quedó chico. Instalamos la unidad, el riel, los sensores de seguridad y el botón de pared, ajustamos la fuerza y los límites a su puerta, y nos llevamos el motor viejo.',
+          'Si el garaje es la entrada de todos los días a la casa, hay dos opciones que valen la pena: un motor de banda, mucho más silencioso que uno de cadena cuando hay un cuarto encima o al lado del garaje, y la batería de respaldo, que le deja sacar el carro cuando una tormenta de verano corta la luz.',
+        ],
+        table: {
+          head: ['Motor instalado en Pembroke Pines', 'Precio publicado'],
+          rows: [
+            ['Motor de cadena o de banda, riel estándar', '$275 a $600'],
+            ['Motor inteligente WiFi, con batería de respaldo y opción de cámara', '$350 a $750'],
+            ['Batería de respaldo agregada', '$60 a $150'],
+          ],
+        },
+        link: { service: 'garage-door-opener-installation', text: 'Instalación de motor de puerta de garaje, desde $275' },
+      },
+      {
+        heading: 'Instalación y reemplazo de puertas de garaje en Pembroke Pines',
+        paragraphs: [
+          'Antes de pedir una puerta nueva en Pembroke Pines tienen que estar listas tres aprobaciones. Broward está en la zona HVHZ, así que la puerta necesita NOA de Miami-Dade; el permiso de la ciudad tiene que llevar esa aprobación; y en la mayoría de las comunidades planificadas la asociación aprueba el color, el diseño de los paneles y las ventanas, si las lleva. Las hileras de townhouses son las más estrictas, porque una puerta que no combina se nota en toda la fila de garajes de un carro. Medimos el vano, la altura libre y el espacio a los lados, y le damos por escrito un solo precio que incluye la puerta, resortes nuevos calculados para su peso, el permiso y el retiro de la puerta vieja. Las puertas certificadas empiezan en $1,800 instaladas; la puerta de un carro de un townhouse queda en la parte baja del rango y una doble aislada de 16 pies en la parte alta.',
+          'Cambiar la puerta completa no siempre es la respuesta. Si una o dos secciones están golpeadas y el resto de la puerta está bien, una sección desde $250 casi siempre sale más barata, siempre que el perfil se siga fabricando y que el color no se haya desteñido tanto que ya no combine. Cuando la puerta ya no tiene arreglo, el precio depende del tipo de puerta certificada, como se ve abajo, y la cotización por escrito dice el NOA del modelo exacto. Una puerta de acero certificada de inventario suele llegar de 2 a 6 semanas después del pedido, así que la que se pide en marzo o abril queda instalada antes de que abra la temporada de huracanes el 1 de junio.',
+        ],
+        table: {
+          head: ['Puerta de garaje nueva instalada en Pembroke Pines', 'Precio publicado'],
+          rows: [
+            ['Puerta certificada para huracanes con NOA de Miami-Dade, permiso incluido', '$1,800 a $6,500'],
+            ['Puerta de acero resistente a impactos', '$2,400 a $5,000'],
+            ['Puerta con vidrio de impacto', 'Desde $8,000'],
+            ['Cambio de una sola sección dañada', '$250 a $800 por sección'],
+          ],
+        },
+        link: { service: 'hurricane-rated-garage-door-installation', text: 'Instalación de puertas de garaje para huracanes, desde $1,800' },
+      },
+      {
+        heading: 'Cómo elegir una compañía de puertas de garaje en Pembroke Pines',
+        paragraphs: [
+          'Llame a quien llame en Pembroke Pines, haga tres preguntas por teléfono: cuánto cuesta la reparación probable, si cobran por la visita, y si la puerta de reemplazo incluye el NOA y el permiso. Nuestras respuestas están en esta página. Los precios están publicados y el presupuesto por escrito llega antes de cualquier trabajo, no cobramos extra por ir un sábado o un domingo, y las piezas y la mano de obra tienen un año de garantía.',
+          'El teléfono se contesta las 24 horas. Las visitas el mismo día en Pembroke Pines son los siete días de la semana dentro de nuestro horario, y una llamada de noche fuera de ese horario lleva el recargo de emergencia de $150 a $300, que le decimos antes de mandar a alguien. Somos una compañía independiente: reparamos e instalamos puertas Clopay, Amarr, Wayne Dalton y las demás marcas del sitio, y motores LiftMaster, Chamberlain y Genie, sin ser distribuidores de ninguna.',
+        ],
+      },
     ],
     faq: [
       {
@@ -171,6 +235,26 @@ export const browardCountyCitiesEs: Record<string, CityEs> = {
         question: '¿Puedo quedarme con mi motor viejo cuando me instalen una puerta para huracanes en Pembroke Pines?',
         answer:
           'Muchas veces, sí. Una puerta doble certificada con sus travesaños de refuerzo pesa más, pero los resortes nuevos que le ponemos están calculados para ese peso, así que un motor en buen estado y con los sensores de seguridad funcionando se puede volver a conectar. Le recomendamos cambiarlo cuando la tarjeta o el engranaje ya están al final de su vida, cuando no tiene batería de respaldo y usted la quiere para los apagones de tormenta, o cuando la unidad se queda corta para la puerta. Un motor nuevo instalado cuesta de $275 a $600, y la batería de respaldo suma de $60 a $150.',
+      },
+      {
+        question: '¿Instalan puertas de garaje nuevas en Pembroke Pines?',
+        answer:
+          'Sí. La instalación de una puerta de garaje nueva en Pembroke Pines empieza midiendo el vano, la altura libre y el espacio a los lados, y luego le damos por escrito un precio por una puerta con NOA de Miami-Dade, resortes calculados para ella, el permiso de la ciudad y el retiro de la puerta vieja. Las puertas certificadas empiezan en $1,800 instaladas. Si su comunidad tiene HOA, le mandamos la hoja del fabricante y el color para la solicitud y pedimos la puerta solo cuando ya esté aprobada.',
+      },
+      {
+        question: '¿Necesito permiso para reparar mi puerta de garaje en Pembroke Pines?',
+        answer:
+          'No. El trabajo en resortes, cables, rodillos y bisagras es reparación y no lleva permiso, y cambiar solo el motor normalmente tampoco. Cambiar la puerta completa sí: el permiso lo da Pembroke Pines y, como la ciudad está en la zona HVHZ, la puerta que aparece en él tiene que llevar NOA de Miami-Dade. Ese permiso lo tramitamos nosotros dentro del precio de la instalación.',
+      },
+      {
+        question: '¿Trabajan con puertas de garaje Clopay en Pembroke Pines?',
+        answer:
+          'Sí, en casas. Reparamos puertas Clopay, cambiamos secciones sueltas desde $250 cuando el perfil se sigue fabricando, e instalamos puertas Clopay nuevas en las versiones con NOA de Miami-Dade que exige Broward, desde $1,800 por una puerta certificada. Somos una compañía independiente y no distribuidores de Clopay, y la cotización dice el NOA de la puerta exacta que usted va a recibir.',
+      },
+      {
+        question: '¿Qué motor de puerta de garaje conviene en una casa de Pembroke Pines?',
+        answer:
+          'Para la mayoría de las puertas dobles de 16 pies de las comunidades del oeste, un motor de banda con batería de respaldo: es silencioso, mueve bien una puerta aislada cuando los resortes están correctos y le abre la puerta en un apagón. Un motor estándar de cadena o de banda instalado cuesta de $275 a $600, uno inteligente con WiFi de $350 a $750, y la batería de respaldo sola suma de $60 a $150. Si la puerta está desbalanceada, arregle primero los resortes o el motor nuevo se va a gastar igual que el viejo.',
       },
     ],
   },

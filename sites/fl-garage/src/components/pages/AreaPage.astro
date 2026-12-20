@@ -12,6 +12,7 @@ import CtaBand from '../CtaBand.astro';
 import RelatedPages from '../RelatedPages.astro';
 import FAQ from '../FAQ.astro';
 import Icon from '../Icon.astro';
+import DepthBlocks from '../DepthBlocks.astro';
 import { getRegion } from '../../data/regions';
 import { getCity, citiesByRegion } from '../../data/cities';
 import { services, getService, priceTableOrder } from '../../data/services';
@@ -174,6 +175,8 @@ const localFaq = isRegion ? region.faq : city!.faq.concat(universal);
         <AnswerBox text={answer} lang={lang} />
 
         {intro.map((para) => <p>{para}</p>)}
+
+        {!isRegion && <DepthBlocks blocks={city!.depth} lang={lang} />}
 
         <h2>{notesHeading}</h2>
         <ul class="check-list">

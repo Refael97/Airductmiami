@@ -144,7 +144,7 @@ rate and you can book it or not. Our
 [maintenance checklist](/blog/garage-door-maintenance-checklist/) is the
 same list, for the months in between.
 
-We tune up doors across [Southwest Florida](/service-areas/southwest-florida/),
+We do the [garage door tune-up](/services/garage-door-tune-up/) across [Southwest Florida](/service-areas/southwest-florida/),
 [Broward County](/service-areas/broward-county/),
 [Central Florida](/service-areas/central-florida/) and every region on the
 site, with spring slots filling from March onward.

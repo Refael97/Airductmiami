@@ -114,7 +114,7 @@ numbers we charge and publish on [our price list](/prices/):
 | Opener repair | $95 to $300 |
 | New opener, installed | $275 to $600 |
 | Off-track correction | $140 to $600 |
-| Annual tune-up | $85 to $160 |
+| [Annual garage door tune-up](/services/garage-door-tune-up/) | $85 to $160 |
 
 If a quote for two standard springs on a standard single door lands at
 $1,200, that is not a different opinion about your door. That is a different

@@ -602,12 +602,14 @@ export const services: Service[] = [
     slug: 'garage-door-tune-up',
     name: 'Garage Door Tune-Up & Maintenance',
     shortName: 'Tune-Up',
-    /* Title leads with "maintenance" deliberately: "garage door maintenance
-       near me" carries one of the highest CPCs in the vertical, while almost
-       nobody searches "tune-up". See docs/KEYWORD-RESEARCH.md. */
-    metaTitle: 'Garage Door Tune Up & Maintenance in Florida | From $85',
+    /* Search Console, 90 days to 17 Dec 2026: "garage door tune up" and its
+       spellings (tune-up, tuneup, annual tune up, tune up cost) brought
+       1,792 impressions at position 80 to 92. The title leads with that
+       phrase and adds "annual" and the published range; "maintenance" stays
+       for the maintenance near me and Miami-Dade searches. */
+    metaTitle: 'Garage Door Tune Up & Annual Maintenance | $85 to $160',
     metaDescription:
-      'Garage door tune up and maintenance across Florida: balance, rollers, cables, rust check, sensors, bottom seal and manual release. $85 to $160, best done in April or May before the season.',
+      'Garage door tune up in Florida, $85 to $160: balance, springs, cables, rollers, sensors and an opener tune up. Once a year, ideally in April or May.',
     priceLow: 85,
     priceHigh: 160,
     priceNote: 'annual service, best in April or May before the season',
@@ -653,8 +655,104 @@ export const services: Service[] = [
       { question: "How much does a garage door tune up cost?", answer: "$85 to $160 in Florida. A single door in good condition sits at the low end. Double doors, three car garages with two doors, and doors that have gone years without service sit higher. Any worn or rusted part found during the visit is quoted separately before anything is replaced, so the price you agree to is the price of the tune up." },
       { question: "Is a $29 garage door tune up real?", answer: "Usually not as advertised. A $29 or $39 offer is normally a service call fee that gets someone into the garage, followed by a list of parts that suddenly need replacing. A real tune up takes 45 to 90 minutes of work and costs more than that. Ask for the full price of the visit in writing before anyone comes." },
       { question: "What garage door maintenance can I do myself?", answer: "Safely: keep the tracks clean, lubricate the rollers, hinges and springs with a garage door lubricant a couple of times a year, test the safety sensors with an object in the doorway, and check that the door holds at waist height when disconnected from the opener. Not safely: anything to do with the springs, the cables or the bottom brackets. Those hold the weight of the door under tension and are a job for a technician." },
+      { question: 'Is a garage door tune-up worth it?', answer: 'For a door that still works, yes. A year of tune-ups at $85 to $160 costs less than one frayed cable replaced at $95 to $300 or one spring at $150 to $350, and the tune-up is the visit that finds either one while it is still a planned job. A door that has already stopped working needs a repair first, not a tune-up.' },
+      { question: 'How long does a garage door tune up take?', answer: 'Plan on 45 to 90 minutes for one door. A second door in the same garage, heavy rust on the hardware, or a door that needs its balance and opener settings corrected from scratch adds time, and the technician tells you on arrival if the visit will run long.' },
+      { question: 'Does the garage door tune-up include the opener?', answer: 'Yes. The opener tune up is part of the same $85 to $160 visit: force and travel limits, the auto-reverse test, chain or belt tension, the safety sensors, the wall button, the keypad, the remotes and the battery backup. Only a failed part, such as a stripped gear or a dead logic board, is quoted as a separate opener repair.' },
+      { question: 'Do you do garage door maintenance in Miami-Dade County?', answer: 'Yes, at the same $85 to $160 as everywhere else we work. Miami-Dade and Broward are inside the High Velocity Hurricane Zone, so on a rated door there we spend extra time on the struts, the track fasteners and the lock that the rating depends on. Within a few miles of Biscayne Bay or the ocean, salt eats cables and bottom brackets fast enough that a visit every six months is the better schedule.' },
+      { question: 'Where do you do garage door tune-ups?', answer: 'Across Florida, from Miami-Dade and Broward up through Palm Beach County and the Treasure Coast, and on the west side from Southwest Florida to Tampa Bay, plus Central and North Florida. Every city we cover has its own page under Service areas, with the same published tune-up price of $85 to $160 and the local notes on what fails first in that town.' },
     ],
     related: ['garage-door-spring-replacement', 'garage-door-cable-repair', 'garage-door-opener-repair'],
+    depth: [
+      {
+        heading: 'What a garage door tune up includes, point by point',
+        paragraphs: [
+          'Our garage door tune up is a fixed checklist, worked in the same order on every door so nothing gets skipped on a busy day. It starts with the opener disconnected and the door moved by hand, because a door out of balance throws off every reading the opener gives later.',
+        ],
+        list: [
+          'Balance test: the door is raised by hand to about waist height and let go, and it should stay where it is',
+          'Springs: looked over for rust on the coils and wear at the ends, with the life left in them judged from their age and the balance test',
+          'Lift cables: checked strand by strand down to the bottom brackets, where rain and salt start the rust on a Florida door',
+          'Drums and bearings: the cable drums and the bearings at each end of the spring shaft checked for corrosion and wobble',
+          'Rollers and hinges: each roller turned by hand and each hinge checked for cracks, with worn ones pointed out before they take the door off the track',
+          'Tracks: checked for dents, for plumb and for loose fasteners into the jamb along their full length',
+          'Hardware: hinge bolts, track brackets and strut fasteners tightened, since every cycle shakes them a little looser',
+          'Lubrication: springs, hinges, roller bearings and shaft bearings get a garage door lubricant, and the tracks are wiped clean and left dry',
+          'Bottom seal: checked for tears, flat spots and the gap at the floor that lets the afternoon rain into the garage',
+          'Safety sensors: alignment, height and wiring tested by breaking the beam while the door closes',
+          'Opener tune up: force, travel limits, auto-reverse, chain or belt tension, wall button, keypad and remotes',
+          'Manual release and battery backup: the red cord pulled and the backup run with the power off, so both are known to work before an outage',
+          'A written list at the end: what passed, what to keep an eye on, and the published price of anything worth replacing',
+        ],
+      },
+      {
+        heading: 'Garage door tune up cost',
+        paragraphs: [
+          'A garage door tune up costs $85 to $160 in Florida, and you hear the price before we come out. That figure covers the inspection, adjustment, lubrication and testing listed above. A part that needs replacing is a separate line at its published price, shown to you before anything is touched, and each one is your call.',
+          'Where a door lands between $85 and $160 depends on how many doors there are and how long it has been since anyone serviced them. One door that was looked at last spring is quick work. Two doors in one garage, or a door that has gone several years with dry rollers and loose track bolts, takes longer and sits near the top.',
+        ],
+        table: {
+          head: ['What the visit can include', 'Published price'],
+          rows: [
+            ['Garage door tune-up', '$85 to $160'],
+            ['Cable slipped off the drum, tension reset', '$85 to $140'],
+            ['Frayed cable replaced', '$95 to $300'],
+            ['Worn spring replaced', '$150 to $350 per spring'],
+            ['Second spring at the same visit', 'Adds $120 to $250'],
+            ['Opener gear or board repaired', '$95 to $300'],
+            ['Battery backup added to the opener', '$60 to $150'],
+          ],
+        },
+      },
+      {
+        heading: 'How often: the annual garage door tune up',
+        paragraphs: [
+          'Book an annual garage door tune up for a door in ordinary family use, and move to every six months if the house is near salt water or the door cycles more than about six times a day.',
+          'The month matters as much as the interval. April or May puts the visit ahead of the 1 June start of hurricane season and ahead of the July and August heat that finishes off tired opener boards. It also leaves time to order a bracing kit or a rated door before the first storm, if the visit shows your door has no wind rating at all.',
+          'Some signs mean you should not wait for the yearly date: the door has started to shudder or jerk, one side rises ahead of the other, the opener strains or reverses with nothing in the way, or a cable shows a rusty or broken strand. Any of those is a reason to call now.',
+        ],
+      },
+      {
+        heading: 'Garage door tune-up vs repair',
+        paragraphs: [
+          'A tune-up looks after a door that still works; a repair replaces a part that has already failed. The tune-up is planned, priced at $85 to $160 and booked on a day that suits you. A repair is priced by the part, from $95 for a cable or an opener fault and from $150 for a spring, and it is usually needed because the door has stopped.',
+          'The two meet when the tune-up turns something up. A frayed cable or a spring near the end is shown to you, priced at the published repair rate and left for you to decide. You can have it done the same visit or book it for later, and nothing is replaced without your yes.',
+          'A tune-up cannot fix a snapped spring, a broken cable, a door off its track or a bent section. If the door will not open or hangs crooked, ask for a repair instead of a tune-up, and leave the opener unplugged until someone has looked at it.',
+        ],
+        link: { service: 'garage-door-spring-replacement', text: 'Garage door spring replacement, from $150 per spring' },
+      },
+      {
+        heading: 'Garage door maintenance you can do yourself',
+        paragraphs: [
+          'Most of what keeps a door healthy between tune-ups is ten minutes of homeowner work. Here is what is safe:',
+        ],
+        list: [
+          'Watch and listen while the door runs; a new grinding sound, a jerk or one side lagging is worth a call',
+          'Wipe dirt, sand and leaves out of the tracks with a dry cloth, and never grease the tracks',
+          'Spray garage door lubricant on the hinges, the roller bearings and the spring coils two or three times a year, then wipe off what drips',
+          'Lay a flat piece of two by four in the doorway and close the door onto it; it should touch, stop and go back up',
+          'Pass a broom handle through the sensor beam while the door is closing; it should stop and reopen',
+          'Near the coast, rinse the bottom seal and the bottom brackets with fresh water once a month',
+          'Change the remote and keypad batteries as soon as the range starts to drop',
+        ],
+      },
+      {
+        heading: 'Parts you must never adjust yourself: springs and cables',
+        paragraphs: [
+          'Leave the springs, the lift cables, the cable drums and the bottom brackets alone. Together they carry the whole weight of the door, often 130 to 350 pounds, under constant tension, and loosening the wrong bolt lets that tension go all at once.',
+          'Winding a torsion spring needs proper winding bars and a set procedure; a screwdriver or the wrong rod can spin out of the cone under load. If any of those parts looks rusty, frayed or out of place, stop, keep the opener off, and have a technician look at it.',
+        ],
+        link: { service: 'garage-door-cable-repair', text: 'Garage door cable repair, from $95' },
+      },
+      {
+        heading: 'Garage door opener tune up',
+        paragraphs: [
+          'The opener tune up comes after the door is balanced, never before. An opener turned up to force a heavy door through its travel hides the real problem and grinds through its own drive gear.',
+          'On the opener we set the force so the door reverses on light contact, set the up and down limits so the door seals at the floor without bouncing back, adjust the chain or belt so it does not slap the rail, check the drive gear for the white plastic dust a worn gear leaves on the motor housing, run the battery backup with the power off, and test the wall button, the keypad and every remote.',
+          'If the board or the gear has failed, opener repair is $95 to $300. On a unit old enough that a repair is money thrown after it, we price a new opener at $275 to $600 installed next to the repair so you can compare.',
+        ],
+        link: { service: 'garage-door-opener-repair', text: 'Garage door opener repair, from $95' },
+      },
+    ],
   },
 ];
 

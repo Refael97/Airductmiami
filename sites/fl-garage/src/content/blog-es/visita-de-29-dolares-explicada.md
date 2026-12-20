@@ -119,7 +119,7 @@ mismos que cobramos y publicamos en
 | Reparación del motor | $95 a $300 |
 | Motor nuevo, instalado | $275 a $600 |
 | Puerta fuera del riel | $140 a $600 |
-| Mantenimiento anual | $85 a $160 |
+| [Mantenimiento anual de puerta de garaje](/es/servicios/garage-door-tune-up/) | $85 a $160 |
 
 Si una cotización por dos resortes estándar en una puerta sencilla estándar
 llega a $1,200, eso no es una opinión distinta sobre su puerta. Eso es un

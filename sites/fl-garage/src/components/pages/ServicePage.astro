@@ -13,6 +13,7 @@ import CtaBand from '../CtaBand.astro';
 import RelatedPages from '../RelatedPages.astro';
 import FAQ from '../FAQ.astro';
 import Icon from '../Icon.astro';
+import DepthBlocks from '../DepthBlocks.astro';
 import { getService } from '../../data/services';
 import type { Service } from '../../data/types';
 import { iconFor } from '../../data/serviceIcons';
@@ -105,6 +106,8 @@ const schema = serviceSchema(site, {
         )}
 
         {service.intro.map((para) => <p>{para}</p>)}
+
+        <DepthBlocks blocks={service.depth} lang={lang} />
 
         <h2>{t.whatMovesPrice}</h2>
         <p>{t.whatMovesPriceText}</p>

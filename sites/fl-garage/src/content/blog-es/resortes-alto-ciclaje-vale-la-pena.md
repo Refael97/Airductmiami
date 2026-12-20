@@ -82,7 +82,7 @@ Si la puerta ya está al final de su vida, gaste el dinero en la [puerta nueva](
 
 ## El aire salino cambia el número
 
-Una calificación de ciclos supone acero limpio. La corrosión en las espiras crea puntos de esfuerzo, y un resorte cerca de la costa puede fallar muy por debajo de su calificación. A pocas millas de cualquiera de las dos costas, pida un resorte galvanizado o recubierto en la calificación de ciclos que elija, y lubríquelo tres veces al año. Nuestra guía sobre [cuánto duran los resortes de una puerta de garaje en Florida](/es/blog/cuanto-duran-resortes-puerta-garaje/) repasa todo lo que acorta la cuenta.
+Una calificación de ciclos supone acero limpio. La corrosión en las espiras crea puntos de esfuerzo, y un resorte cerca de la costa puede fallar muy por debajo de su calificación. A pocas millas de cualquiera de las dos costas, pida un resorte galvanizado o recubierto en la calificación de ciclos que elija, y lubríquelo tres veces al año. El [mantenimiento anual de la puerta de garaje](/es/servicios/garage-door-tune-up/) es donde se detecta el óxido en las espiras mientras al resorte todavía le quedan sus ciclos. Nuestra guía sobre [cuánto duran los resortes de una puerta de garaje en Florida](/es/blog/cuanto-duran-resortes-puerta-garaje/) repasa todo lo que acorta la cuenta.
 
 ## Qué pedir
 

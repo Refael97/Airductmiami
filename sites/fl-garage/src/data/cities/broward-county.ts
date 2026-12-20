@@ -139,15 +139,12 @@ export const browardCountyCities: City[] = [
     tier: 1,
     metaTitle: 'Garage Door Repair in Pembroke Pines, FL | From $150',
     metaDescription:
-      'Garage door repair, replacement and tune-ups in Pembroke Pines, FL. Springs from $150, tune-up from $85, NOA-rated doors from $1,800. Same-day service, written estimate first.',
+      'Garage door repair in Pembroke Pines, FL: springs from $150, opener repair from $95, new openers from $275 and NOA-rated door installation from $1,800.',
     answer:
-      'Garage door repair in Pembroke Pines starts at $150 per spring, $95 for cable repair and $275 for a new opener installed. Most of western Pembroke Pines was built in a single 1990s wave, so the doors in Silver Lakes, Chapel Trail and Pembroke Falls are hitting spring and opener failure at the same time. Pembroke Pines is in the HVHZ, so a replacement door needs a Miami-Dade NOA rating and a permit.',
+      'Garage door repair in Pembroke Pines, FL starts at $150 per spring, $95 for a cable or an opener repair, $140 for a door off its track and $85 for a tune-up, and a new opener is installed from $275. Garage door installation in Pembroke Pines means a hurricane-rated door from $1,800, because the city is in Broward County inside the HVHZ: a replacement door needs a Miami-Dade NOA and a city permit, while repairs need neither. Most of western Pembroke Pines was built in a single 1990s wave, so the doors in Silver Lakes, Chapel Trail and Pembroke Falls are hitting spring and opener failure at the same time.',
     intro: [
       'Pembroke Pines has two housing stocks. East of University Drive, the neighborhoods near Hollywood are 1960s and 1970s concrete block ranches with a single door and the low headroom that comes with that era. West of Flamingo Road, Silver Lakes, Chapel Trail, Pembroke Falls and the gated communities out toward I-75 went up in one 1990s boom, almost all with a 16 foot double door on a two car garage, and the three car garages in the later sections have a double and a single. Century Village is a 55 plus condominium community, so the calls from there are for the single family streets around it rather than the buildings themselves.',
       'When thousands of doors are installed in the same five years, they fail in the same five years. A torsion spring is good for about 10,000 cycles, and a family garage in Pembroke Pines that opens four to six times a day burned through that long ago. The calls we get in the western communities are a snapped spring, a chain drive opener from 1996 with a stripped gear, and sections that have bowed from thirty summers of heat. Most of these subdivisions have HOA rules on door color and style, so a replacement has to match the street as well as carry the Miami-Dade NOA rating the permit requires.',
-      'Garage door repair in Pembroke Pines is spring work more than anything else. The 16 foot doubles in the western communities hang on two torsion springs, and when one snaps the other is the same age and not far behind, so we quote the pair. Plenty of those doors have since been swapped for insulated or wind reinforced models with steel struts across the sections, and that kind of door is noticeably heavier than the one the builder hung. If the springs were not resized for it, they wear out years early and the opener ends up lifting weight it was never meant to carry. When a spring breaks, leave the opener off: running it pulls the cables off the drums and can kink the top section, and a spring job of $150 to $350 per spring turns into cable and section work on top.',
-      'Opener repair in Pembroke Pines comes down to heat and load. This far inland the salt does not eat the hardware the way it does in the beach towns, but a shut garage facing west on a July afternoon bakes the logic board and dries the grease on the drive, and the summer thunderstorms push surges down the line. Put a heavy insulated door that is slightly out of balance on top of that and the motor strains on every cycle until the gear strips or the board quits. A door that reverses with nothing in its path, a motor that hums without moving the door, or a door that stops partway is a job for us, and most opener repairs here come in between $95 and $300.',
-      'Before a new door is ordered in Pembroke Pines, three approvals have to line up. Broward is in the HVHZ, so the door needs a Miami-Dade NOA; the city permit has to carry that approval; and in most planned communities the association signs off on the color, the panel design and any windows. The townhouse rows are the strictest, because one door that does not match stands out along the whole row of single car garages. We measure the opening, the headroom and the side room, then give you one written price covering the door, new springs sized to its weight, the permit and hauling the old door away. Rated doors start at $1,800 installed, with a single car townhouse door toward the bottom of the range and an insulated 16 foot double toward the top.',
     ],
     localNotes: [
       '1990s doubles across Silver Lakes, Chapel Trail and Pembroke Falls, aging together',
@@ -158,6 +155,73 @@ export const browardCountyCities: City[] = [
       'Replacement doors need a Miami-Dade NOA rating and a permit; repairs do not',
     ],
     nearby: ['miramar', 'hollywood', 'davie', 'weston'],
+    depth: [
+      {
+        heading: 'Garage door spring repair in Pembroke Pines',
+        paragraphs: [
+          'Garage door repair in Pembroke Pines is spring work more than anything else. The 16 foot doubles in the western communities hang on two torsion springs, and when one snaps the other is the same age and not far behind, so we quote the pair. Plenty of those doors have since been swapped for insulated or wind reinforced models with steel struts across the sections, and that kind of door is noticeably heavier than the one the builder hung. If the springs were not resized for it, they wear out years early and the opener ends up lifting weight it was never meant to carry. When a spring breaks, leave the opener off: running it pulls the cables off the drums and can kink the top section, and a spring job of $150 to $350 per spring turns into cable and section work on top.',
+          'A spring call here starts with the door, not the spring. We check what the door weighs now, after any insulated or reinforced replacement, and size the new pair to that weight rather than to the label on the old ones. Then the balance is set by hand, both cables and drums are checked for the jolt they took when the spring let go, and the opener force is reset to the corrected door. A single car townhouse door on one spring is the short version of the same visit.',
+        ],
+        table: {
+          head: ['Spring work in Pembroke Pines', 'Published price'],
+          rows: [
+            ['One torsion spring replaced', '$150 to $350'],
+            ['Second spring at the same visit', 'Adds $120 to $250'],
+            ['Cable and drum, if the break damaged them', '$225 to $400'],
+            ['Emergency or after-hours call-out', '$150 to $300 on top'],
+          ],
+        },
+        link: { service: 'garage-door-spring-replacement', text: 'Garage door spring replacement, what the visit includes' },
+      },
+      {
+        heading: 'Garage door opener repair in Pembroke Pines',
+        paragraphs: [
+          'Opener repair in Pembroke Pines comes down to heat and load. This far inland the salt does not eat the hardware the way it does in the beach towns, but a shut garage facing west on a July afternoon bakes the logic board and dries the grease on the drive, and the summer thunderstorms push surges down the line. Put a heavy insulated door that is slightly out of balance on top of that and the motor strains on every cycle until the gear strips or the board quits. A door that reverses with nothing in its path, a motor that hums without moving the door, or a door that stops partway is a job for us, and most opener repairs here come in between $95 and $300.',
+          'Before anything on the opener is replaced, the door gets the balance test, because a 16 foot double that has drifted out of balance makes a healthy opener look broken. If the opener really is the fault, the repair is nearly always one of four: a drive gear kit, a logic board, a pair of safety sensors knocked out of line, or travel limits that have crept until the door stops short of the floor.',
+        ],
+        link: { service: 'garage-door-opener-repair', text: 'Garage door opener repair, from $95' },
+      },
+      {
+        heading: 'Garage door opener installation in Pembroke Pines',
+        paragraphs: [
+          'A new opener makes sense in Pembroke Pines when the unit is one of the original 1990s chain drives, when the board and the gear have both gone, or when the door was upgraded to a heavier insulated model and the old motor is too small for it. We install the unit, the rail, the safety sensors and the wall button, set force and limits to your door, and take the old opener away.',
+          'Where the garage is the everyday way in and out of the house, two options are worth the money: a belt drive, which runs far quieter than a chain when a bedroom sits over or beside the garage, and battery backup, which lets you get the car out when a summer storm cuts the power.',
+        ],
+        table: {
+          head: ['Opener installed in Pembroke Pines', 'Published price'],
+          rows: [
+            ['Chain or belt drive opener, standard rail', '$275 to $600'],
+            ['Smart WiFi opener, battery backup and camera options', '$350 to $750'],
+            ['Battery backup added', '$60 to $150'],
+          ],
+        },
+        link: { service: 'garage-door-opener-installation', text: 'Garage door opener installation, from $275' },
+      },
+      {
+        heading: 'Garage door installation and replacement in Pembroke Pines',
+        paragraphs: [
+          'Before a new door is ordered in Pembroke Pines, three approvals have to line up. Broward is in the HVHZ, so the door needs a Miami-Dade NOA; the city permit has to carry that approval; and in most planned communities the association signs off on the color, the panel design and any windows. The townhouse rows are the strictest, because one door that does not match stands out along the whole row of single car garages. We measure the opening, the headroom and the side room, then give you one written price covering the door, new springs sized to its weight, the permit and hauling the old door away. Rated doors start at $1,800 installed, with a single car townhouse door toward the bottom of the range and an insulated 16 foot double toward the top.',
+          'Replacement is not always the answer. If one or two sections are dented and the door is otherwise sound, a section from $250 is usually the cheaper fix, provided the profile is still made and the color has not faded too far to match. When the door is past saving, the price depends on the type of rated door, shown below, and the written quote names the NOA for the exact model. A stock rated steel door usually arrives 2 to 6 weeks after the order, so one ordered in March or April is hung before hurricane season opens on 1 June.',
+        ],
+        table: {
+          head: ['New garage door installed in Pembroke Pines', 'Published price'],
+          rows: [
+            ['Hurricane-rated door with Miami-Dade NOA, permit in the quote', '$1,800 to $6,500'],
+            ['Impact-rated steel door', '$2,400 to $5,000'],
+            ['Door with impact glass', 'From $8,000'],
+            ['One damaged section replaced instead', '$250 to $800 per section'],
+          ],
+        },
+        link: { service: 'hurricane-rated-garage-door-installation', text: 'Hurricane-rated garage door installation, from $1,800' },
+      },
+      {
+        heading: 'Choosing a garage door company in Pembroke Pines',
+        paragraphs: [
+          'Whoever you call in Pembroke Pines, ask three things on the phone: the price of the likely repair, whether there is a call-out fee, and whether a replacement door comes with the NOA and the permit included. Our answers are on this page. Prices are published and the written estimate comes before any work, there is no extra charge for a Saturday or Sunday visit, and parts and labor carry a one year warranty.',
+          'The phone is answered 24 hours a day. Same-day visits in Pembroke Pines run seven days a week inside our hours, and a night call outside them carries the $150 to $300 emergency premium, stated before anyone is sent. We are an independent company: we repair and install doors from Clopay, Amarr, Wayne Dalton and the other brands on the site, and openers from LiftMaster, Chamberlain and Genie, without being a dealer for any of them.',
+        ],
+      },
+    ],
     faq: [
       {
         question: 'Our Silver Lakes door was installed when the house was built in the 1990s. What usually goes first?',
@@ -198,6 +262,26 @@ export const browardCountyCities: City[] = [
         question: 'Can I keep my old opener when you install a new hurricane door in Pembroke Pines?',
         answer:
           'Often, yes. A rated double with its reinforcement struts is heavier, but the new springs we fit are sized to carry that weight, so a sound opener with working safety sensors can be reconnected. We recommend replacing it when the board or gear is near the end of its life, when it has no battery backup and you want one for storm outages, or when the unit is too small for the door. A new opener installed is $275 to $600, and battery backup adds $60 to $150.',
+      },
+      {
+        question: 'Do you install new garage doors in Pembroke Pines?',
+        answer:
+          'Yes. A new garage door installation in Pembroke Pines starts with a measure of the opening, the headroom and the side room, then a written price for a door with a Miami-Dade NOA, springs sized to it, the city permit and removal of the old door. Rated doors start at $1,800 installed. If your community has an HOA, we send you the manufacturer sheet and color for the application and order only once it is approved.',
+      },
+      {
+        question: 'Do I need a permit to repair my garage door in Pembroke Pines?',
+        answer:
+          'No. Work on the springs, cables, rollers and hinges is repair and needs no permit, and swapping the opener alone normally needs none either. Replacing the whole door does: Pembroke Pines issues the permit, and because the city is in the HVHZ the door on it must carry a Miami-Dade NOA. We pull that permit as part of the installation price.',
+      },
+      {
+        question: 'Do you work on Clopay garage doors in Pembroke Pines?',
+        answer:
+          'Yes, on homes. We repair Clopay doors, replace single sections from $250 when the profile is still in production, and install new Clopay doors in the Miami-Dade NOA versions that Broward requires, from $1,800 for a rated door. We are an independent company and not a Clopay dealer, and the quote names the NOA for the exact door you are getting.',
+      },
+      {
+        question: 'Which garage door opener should I install in a Pembroke Pines house?',
+        answer:
+          'For most of the 16 foot doubles in the western communities, a belt drive with battery backup: it is quiet, it handles an insulated door once the springs are right, and it opens the door during a power cut. A standard chain or belt drive installed is $275 to $600, a smart WiFi opener is $350 to $750, and battery backup on its own adds $60 to $150. If the door is out of balance, fix the springs first or the new opener wears out like the old one.',
       },
     ],
   },

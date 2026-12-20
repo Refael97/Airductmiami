@@ -519,9 +519,9 @@ export const serviceEs: Record<string, ServiceEs> = {
   'garage-door-tune-up': {
     name: 'Mantenimiento y Ajuste de Puerta de Garaje',
     shortName: 'Mantenimiento',
-    metaTitle: 'Mantenimiento de Puerta de Garaje | Desde $85',
+    metaTitle: 'Mantenimiento de Puertas de Garaje en Florida | $85 a $160',
     metaDescription:
-      'Mantenimiento de puerta de garaje en Florida: balance, rodillos, cables, revisión de óxido, sensores y sello inferior. De $85 a $160, ideal en abril o mayo.',
+      'Mantenimiento de puertas de garaje en Florida, de $85 a $160: balance, resortes, cables, rodillos, sensores y ajuste del motor. Ideal una vez al año.',
     priceNote: 'servicio anual, ideal en abril o mayo antes de la temporada',
     priceFactors: [
       'Puertas dobles y garajes de tres carros con dos puertas',
@@ -563,6 +563,101 @@ export const serviceEs: Record<string, ServiceEs> = {
       { question: "¿Cuánto cuesta el mantenimiento de una puerta de garaje?", answer: "De $85 a $160 en Florida. Una puerta sencilla en buen estado queda en la parte baja. Las puertas dobles, los garajes de tres carros con dos puertas y las puertas que llevan años sin servicio quedan más arriba. Cualquier pieza gastada u oxidada que encontremos se cotiza aparte antes de cambiarla, así que el precio que usted acepta es el precio del mantenimiento." },
       { question: "¿Es real un mantenimiento de puerta de garaje por $29?", answer: "Casi nunca como se anuncia. Una oferta de $29 o $39 normalmente es la tarifa de visita para entrar al garaje, seguida de una lista de piezas que de pronto hay que cambiar. Un mantenimiento real lleva de 45 a 90 minutos de trabajo y cuesta más que eso. Pida por escrito el precio completo de la visita antes de que alguien vaya." },
       { question: "¿Qué mantenimiento le puedo hacer yo mismo a la puerta?", answer: "Con seguridad: mantener limpios los rieles, lubricar rodillos, bisagras y resortes con lubricante para puertas de garaje un par de veces al año, probar los sensores de seguridad con un objeto en la entrada, y revisar que la puerta se quede a la altura de la cintura cuando está desconectada del motor. Sin seguridad: todo lo que tenga que ver con resortes, cables o soportes inferiores. Esas piezas sostienen el peso de la puerta bajo tensión y son trabajo de un técnico." },
+      { question: '¿Vale la pena el mantenimiento de puertas de garaje?', answer: 'Si la puerta todavía funciona, sí. Un año de mantenimiento, de $85 a $160, sale más barato que cambiar un solo cable deshilachado, de $95 a $300, o un solo resorte, de $150 a $350, y es justamente la visita en la que se descubre cualquiera de los dos cuando todavía se puede programar. Si la puerta ya dejó de funcionar, lo que necesita primero es una reparación y no un mantenimiento.' },
+      { question: '¿Cuánto tarda el mantenimiento de una puerta de garaje?', answer: 'Cuente con 45 a 90 minutos por puerta. Una segunda puerta en el mismo garaje, herrajes muy oxidados o una puerta a la que hay que corregirle desde cero el balance y los ajustes del motor toman más tiempo, y el técnico le avisa al llegar si la visita se va a alargar.' },
+      { question: '¿El mantenimiento incluye el motor de la puerta?', answer: 'Sí. El ajuste del motor va dentro de la misma visita de $85 a $160: fuerza y límites de recorrido, prueba de reversa automática, tensión de la cadena o la banda, sensores de seguridad, botón de pared, teclado, controles y batería de respaldo. Solo una pieza dañada, como un engranaje barrido o una tarjeta quemada, se cotiza aparte como reparación del motor.' },
+      { question: '¿Hacen mantenimiento de puertas de garaje en el condado de Miami-Dade?', answer: 'Sí, al mismo precio de $85 a $160 que en el resto de las zonas donde trabajamos. Miami-Dade y Broward están dentro de la Zona de Huracanes de Alta Velocidad, así que en una puerta certificada le dedicamos más tiempo a los refuerzos, a los tornillos del riel y a la cerradura, que es de lo que depende la certificación. A pocas millas de la bahía de Biscayne o del mar, la sal se come los cables y los soportes inferiores tan rápido que conviene una visita cada seis meses.' },
+    ],
+    depth: [
+      {
+        heading: 'Qué incluye el mantenimiento de puertas de garaje, punto por punto',
+        paragraphs: [
+          'Nuestro mantenimiento de puerta de garaje sigue una lista fija, en el mismo orden en cada puerta, para que nada se quede sin revisar aunque el día venga cargado. Empezamos con el motor desconectado y movemos la puerta a mano, porque una puerta desbalanceada falsea todo lo que el motor marque después.',
+        ],
+        list: [
+          'Prueba de balance: se sube la puerta a mano hasta más o menos la cintura y se suelta, y debe quedarse donde está',
+          'Resortes: se revisan el óxido en las espiras y el desgaste en las puntas, y la vida que les queda se calcula por su edad y por la prueba de balance',
+          'Cables de elevación: se revisan hilo por hilo hasta los soportes inferiores, que es donde la lluvia y la sal empiezan el óxido en Florida',
+          'Tambores y cojinetes: se revisa que los tambores de los cables y los cojinetes en cada punta del eje no tengan corrosión ni juego',
+          'Rodillos y bisagras: cada rodillo se gira a mano y cada bisagra se revisa por grietas, y le señalamos los gastados antes de que saquen la puerta del riel',
+          'Rieles: se revisa que no tengan golpes, que estén a plomo y que no haya tornillos flojos en el marco a todo lo largo',
+          'Tornillería: se aprietan los tornillos de las bisagras, los soportes del riel y los refuerzos, porque cada ciclo los afloja un poco',
+          'Lubricación: resortes, bisagras, rodamientos de los rodillos y cojinetes del eje con lubricante para puertas de garaje; los rieles se limpian y se dejan secos',
+          'Sello inferior: se revisa que no esté roto ni aplastado y que no quede la abertura por donde entra la lluvia de la tarde',
+          'Sensores de seguridad: alineación, altura y cableado, probados cortando el haz mientras la puerta baja',
+          'Ajuste del motor: fuerza, límites de recorrido, reversa automática, tensión de la cadena o la banda, botón de pared, teclado y controles',
+          'Liberación manual y batería de respaldo: se jala la cuerda roja y se prueba el motor sin corriente, para saber que los dos funcionan antes de un apagón',
+          'Una lista por escrito al final: lo que pasó la revisión, lo que hay que vigilar y el precio publicado de lo que convenga cambiar',
+        ],
+      },
+      {
+        heading: '¿Cuánto cuesta el mantenimiento de una puerta de garaje?',
+        paragraphs: [
+          'El mantenimiento de una puerta de garaje cuesta de $85 a $160 en Florida, y usted conoce el precio antes de que lleguemos. Eso cubre la inspección, el ajuste, la lubricación y las pruebas de la lista de arriba. Si alguna pieza hay que cambiarla, va en una línea aparte con su precio publicado, se la mostramos antes de tocar nada y la decisión es suya.',
+          'Dónde cae su puerta entre $85 y $160 depende de cuántas puertas tenga y de cuánto tiempo lleven sin servicio. Una sola puerta que se revisó la primavera pasada es trabajo rápido. Dos puertas en el mismo garaje, o una puerta que lleva varios años con los rodillos secos y los tornillos del riel flojos, toma más tiempo y queda cerca del tope.',
+        ],
+        table: {
+          head: ['Lo que puede incluir la visita', 'Precio publicado'],
+          rows: [
+            ['Mantenimiento de puerta de garaje', '$85 a $160'],
+            ['Cable salido del tambor, tensión ajustada', '$85 a $140'],
+            ['Cable deshilachado cambiado', '$95 a $300'],
+            ['Resorte gastado cambiado', '$150 a $350 por resorte'],
+            ['Segundo resorte en la misma visita', 'Suma $120 a $250'],
+            ['Engranaje o tarjeta del motor reparados', '$95 a $300'],
+            ['Batería de respaldo para el motor', '$60 a $150'],
+          ],
+        },
+      },
+      {
+        heading: 'Cada cuánto: el mantenimiento anual',
+        paragraphs: [
+          'Para una puerta de uso familiar normal, agende el mantenimiento una vez al año, y páselo a cada seis meses si la casa está cerca del agua salada o si la puerta abre y cierra más de unas seis veces al día.',
+          'El mes importa tanto como la frecuencia. Abril o mayo deja la visita antes del 1 de junio, cuando empieza la temporada de huracanes, y antes del calor de julio y agosto que acaba con las tarjetas de motor ya cansadas. También le da tiempo de pedir un kit de refuerzo o una puerta certificada antes de la primera tormenta, si la revisión muestra que su puerta no tiene ninguna carga de viento.',
+          'Hay señales que no deben esperar a la fecha del año: la puerta empezó a temblar o a dar tirones, un lado sube antes que el otro, el motor se esfuerza o se regresa sin nada en el camino, o un cable tiene un hilo oxidado o roto. Cualquiera de esas es motivo para llamar ya.',
+        ],
+      },
+      {
+        heading: 'Mantenimiento o reparación: cuál necesita',
+        paragraphs: [
+          'El mantenimiento cuida una puerta que todavía funciona; la reparación cambia una pieza que ya falló. El mantenimiento se planea, cuesta de $85 a $160 y se agenda el día que a usted le quede bien. La reparación se cobra por pieza, desde $95 por un cable o una falla del motor y desde $150 por un resorte, y casi siempre hace falta porque la puerta ya se detuvo.',
+          'Las dos se juntan cuando el mantenimiento encuentra algo. Un cable deshilachado o un resorte cerca del final se lo enseñamos, se lo cotizamos al precio publicado de la reparación y la decisión queda en sus manos. Puede hacerlo en la misma visita o dejarlo para otro día, y no cambiamos nada sin su visto bueno.',
+          'El mantenimiento no arregla un resorte roto, un cable reventado, una puerta salida del riel ni una sección doblada. Si la puerta no abre o cuelga chueca, pida una reparación en lugar de un mantenimiento y deje el motor desenchufado hasta que alguien la revise.',
+        ],
+        link: { service: 'garage-door-spring-replacement', text: 'Cambio de resortes de puerta de garaje, desde $150 por resorte' },
+      },
+      {
+        heading: 'El mantenimiento que usted mismo puede hacer',
+        paragraphs: [
+          'Casi todo lo que mantiene sana una puerta entre una visita y otra son diez minutos de trabajo que usted puede hacer sin riesgo:',
+        ],
+        list: [
+          'Mire y escuche la puerta mientras corre; un ruido de roce nuevo, un tirón o un lado que se atrasa ameritan una llamada',
+          'Limpie con un trapo seco la tierra, la arena y las hojas de los rieles, y nunca les ponga grasa',
+          'Rocíe lubricante para puertas de garaje en las bisagras, los rodamientos de los rodillos y las espiras de los resortes dos o tres veces al año, y seque lo que gotee',
+          'Ponga un pedazo de madera de dos por cuatro acostado en la entrada y cierre la puerta encima; debe tocarlo, detenerse y volver a subir',
+          'Pase el palo de una escoba por el haz de los sensores mientras la puerta baja; debe detenerse y volver a abrir',
+          'Cerca de la costa, enjuague con agua dulce el sello inferior y los soportes inferiores una vez al mes',
+          'Cambie las pilas de los controles y del teclado en cuanto note que el alcance baja',
+        ],
+      },
+      {
+        heading: 'Lo que nunca debe tocar: resortes y cables',
+        paragraphs: [
+          'No toque los resortes, los cables de elevación, los tambores ni los soportes inferiores. Entre todos cargan el peso completo de la puerta, muchas veces de 130 a 350 libras, bajo tensión constante, y aflojar el tornillo equivocado suelta esa tensión de golpe.',
+          'Para darle vueltas a un resorte de torsión se usan barras de tensión hechas para eso y un procedimiento fijo; un destornillador o una varilla que no es la correcta puede salirse del cono con toda la carga. Si alguna de esas piezas se ve oxidada, deshilachada o fuera de lugar, deténgase, deje el motor apagado y llame a un técnico.',
+        ],
+        link: { service: 'garage-door-cable-repair', text: 'Reparación de cables de puerta de garaje, desde $95' },
+      },
+      {
+        heading: 'El ajuste del motor de la puerta de garaje',
+        paragraphs: [
+          'El motor se ajusta después de balancear la puerta, nunca antes. Un motor al que le suben la fuerza para empujar una puerta pesada esconde el problema de verdad y se come su propio engranaje.',
+          'En el motor ajustamos la fuerza para que la puerta se regrese con un toque leve, ponemos los límites de subida y bajada para que la puerta selle contra el piso sin rebotar, tensamos la cadena o la banda para que no golpee el riel, buscamos el polvo blanco de plástico que deja un engranaje gastado sobre la carcasa, probamos la batería de respaldo sin corriente y revisamos el botón de pared, el teclado y cada control.',
+          'Si la tarjeta o el engranaje ya fallaron, la reparación del motor cuesta de $95 a $300. Si la unidad ya tiene tantos años que repararla es tirar el dinero, le cotizamos al lado un motor nuevo instalado, de $275 a $600, para que usted compare.',
+        ],
+        link: { service: 'garage-door-opener-repair', text: 'Reparación de motor de puerta de garaje, desde $95' },
+      },
     ],
   },
 };

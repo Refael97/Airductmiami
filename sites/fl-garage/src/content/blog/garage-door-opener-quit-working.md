@@ -97,7 +97,7 @@ An opener is not designed to lift a garage door. The springs lift the door. The 
 |---|---|---|
 | Completely dead after a storm | GFCI reset, breaker, power on the street | Nothing, if it is the GFCI |
 | Completely dead, outlet live | Transformer or board taken out by a surge | [Opener repair](/services/garage-door-opener-repair/) $95 to $300, or a [new opener](/services/garage-door-opener-installation/) at $275 to $600 if the board is not worth it |
-| Light on, no motor, door goes up not down | Safety sensors | Realignment in a tune-up, or opener repair from $95 |
+| Light on, no motor, door goes up not down | Safety sensors | Realignment in a [garage door tune-up](/services/garage-door-tune-up/), or opener repair from $95 |
 | Hums, does not move, plastic shavings | Stripped drive gear | Opener repair $95 to $300, gear kit at the low end |
 | Hums, gets hot, does not turn | Failed capacitor | Opener repair, low end of the range |
 | Runs fine, door heavy by hand | Fatiguing spring | [Spring replacement](/services/garage-door-spring-replacement/) $150 to $350 per spring |

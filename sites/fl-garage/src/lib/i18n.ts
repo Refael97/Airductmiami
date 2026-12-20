@@ -30,12 +30,13 @@ import { copyEs } from '../data/copy.es';
 
 export function svc(lang: Locale, s: Service): Service {
   const es = lang === 'es' ? serviceEs[s.slug] : undefined;
-  return es ? { ...s, ...es } : s;
+  /* depth is per language: a Spanish page never shows English sections. */
+  return es ? { ...s, ...es, depth: es.depth } : s;
 }
 
 export function city(lang: Locale, c: City): City {
   const es = lang === 'es' ? cityEs[c.slug] : undefined;
-  return es ? { ...c, ...es, name: es.name ?? c.name } : c;
+  return es ? { ...c, ...es, name: es.name ?? c.name, depth: es.depth } : c;
 }
 
 export function region(lang: Locale, r: Region): Region {

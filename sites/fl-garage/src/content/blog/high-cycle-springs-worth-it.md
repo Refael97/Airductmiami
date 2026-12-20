@@ -81,7 +81,7 @@ If the door is near the end of its life, spend the money on the [new door](/blog
 
 ## Salt air changes the number
 
-A cycle rating assumes clean steel. Corrosion at the coils creates stress points, and a spring near the coast can fail well short of its rating. Within a few miles of either coast, ask for a galvanized or coated spring in whatever cycle rating you choose, and lubricate it three times a year. Our guide on [how long garage door springs last in Florida](/blog/how-long-do-garage-door-springs-last/) goes through everything that shortens the count.
+A cycle rating assumes clean steel. Corrosion at the coils creates stress points, and a spring near the coast can fail well short of its rating. Within a few miles of either coast, ask for a galvanized or coated spring in whatever cycle rating you choose, and lubricate it three times a year. A yearly [garage door tune-up](/services/garage-door-tune-up/) is where rust on the coils gets spotted while the spring still has its cycles left. Our guide on [how long garage door springs last in Florida](/blog/how-long-do-garage-door-springs-last/) goes through everything that shortens the count.
 
 ## What to ask for
 

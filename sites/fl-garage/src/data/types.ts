@@ -11,6 +11,25 @@ export interface FAQ {
   answer: string;
 }
 
+/**
+ * A topic section with its own H2, rendered after a page's intro. Used where
+ * Search Console shows a page ranked for questions its intro never heads up:
+ * the heading carries the searched phrase and the first sentence answers it.
+ * Optional on every type that has it, so pages without depth render as
+ * before. Spanish entries carry their own; English depth is never shown on a
+ * Spanish page.
+ */
+export interface DepthBlock {
+  heading: string;
+  paragraphs: string[];
+  /** Bullet list after the paragraphs, for point by point answers. */
+  list?: string[];
+  /** Two column table after the list, for prices and limits. */
+  table?: { head: [string, string]; rows: [string, string][] };
+  /** A link to one service page, written as natural anchor text. */
+  link?: { service: string; text: string };
+}
+
 /* ---------------------------------------------------------------------- */
 /* Cities and regions                                                      */
 /* ---------------------------------------------------------------------- */
@@ -34,6 +53,8 @@ export interface City {
   /** Slugs of nearby cities, for internal linking. */
   nearby: string[];
   faq: FAQ[];
+  /** Headed sections after the intro, for queries the intro cannot carry. */
+  depth?: DepthBlock[];
 }
 
 /** Spanish content for one city, keyed by the same slug as cities.ts. */
@@ -46,6 +67,7 @@ export interface CityEs {
   intro: string[];
   localNotes: string[];
   faq: FAQ[];
+  depth?: DepthBlock[];
 }
 
 export interface Region {
@@ -110,6 +132,8 @@ export interface Service {
   quickFacts: { label: string; value: string }[];
   faq: FAQ[];
   related: string[];
+  /** Headed sections after the intro, for queries the intro cannot carry. */
+  depth?: DepthBlock[];
 }
 
 export interface ServiceEs {
@@ -125,6 +149,7 @@ export interface ServiceEs {
   process: { title: string; text: string }[];
   quickFacts: { label: string; value: string }[];
   faq: FAQ[];
+  depth?: DepthBlock[];
 }
 
 /* ---------------------------------------------------------------------- */
