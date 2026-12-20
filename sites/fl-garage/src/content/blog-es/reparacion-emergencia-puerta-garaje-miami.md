@@ -9,7 +9,7 @@ tags: ["emergencia", "miami", "mismo día", "miami-dade", "huracán"]
 relatedServices: ["emergency-garage-door-repair", "garage-door-spring-replacement", "garage-door-off-track-repair", "storm-damage-garage-door-repair"]
 faq:
   - question: "¿Atienden las 24 horas en Miami?"
-    answer: "No, y preferimos decirlo claro. El servicio del mismo día funciona los siete días: de lunes a viernes de 7:00 a 20:00, el sábado de 8:00 a 18:00 y el domingo de 9:00 a 17:00. Si la puerta falla de madrugada, llame igual: le explicamos cómo dejar la casa segura y lo ponemos primero en la lista del día siguiente."
+    answer: "El teléfono sí: se atiende las 24 horas, los siete días. Las visitas el mismo día funcionan los siete días: de lunes a viernes de 7:00 a 20:00, el sábado de 8:00 a 18:00 y el domingo de 9:00 a 17:00. Si la puerta falla de madrugada, llame: le explicamos cómo dejar la casa segura, y un envío fuera de ese horario lleva el recargo de emergencia de $150 a $300, dicho antes."
   - question: "¿Cuánto cuesta una emergencia de puerta de garaje en Miami?"
     answer: "El recargo por salir el mismo día o fuera de horario es de $150 a $300. La reparación va aparte y a su precio de siempre: de $150 a $350 por resorte, de $95 a $300 por cables y de $140 a $600 si la puerta se salió del riel. Usted aprueba las dos cifras antes de que salga el técnico."
   - question: "Mi carro quedó atrapado en la cochera. ¿Qué hago mientras llegan?"
@@ -45,7 +45,7 @@ La reparación cuesta lo mismo que un martes a media tarde. Lo urgente cambia el
 
 ## Nuestro horario, sin letra chiquita
 
-No somos una empresa de 24 horas. Atendemos el mismo día, los siete días de la semana, en este horario:
+El teléfono se atiende las 24 horas, los siete días de la semana. Las visitas el mismo día funcionan los siete días, en este horario:
 
 - De lunes a viernes, de 7:00 a 20:00
 - Sábado, de 8:00 a 18:00

@@ -88,6 +88,6 @@ Nosotros estamos asegurados y le damos el precio antes de empezar. Si quiere sab
 
 ## Horarios y cómo agendar
 
-Atendemos de lunes a viernes de 8am a 7pm, los sábados de 9am a 5pm y los domingos de 10am a 4pm, hora del Este. Normalmente damos cita en la misma semana. No ofrecemos servicio de 24 horas.
+Atendemos de lunes a viernes de 8am a 7pm, los sábados de 9am a 5pm y los domingos de 10am a 4pm, hora del Este. Normalmente damos cita en la misma semana. El teléfono se atiende 24/7.
 
 Para pedir su cita o una cotización para su edificio, escríbanos desde la página de [contacto](/es/contacto/). Díganos dónde está la secadora, si la salida es por la pared o por el techo y desde cuándo no se limpia, y le confirmamos el rango antes de ir.

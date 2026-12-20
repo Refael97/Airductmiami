@@ -750,7 +750,7 @@ export const cityBatchA: CityContent[] = [
       {
         question: "¿Qué horario tienen?",
         answer:
-          "Lunes a viernes de 8am a 7pm, sábados de 9am a 5pm y domingos de 10am a 4pm. No trabajamos 24 horas, pero casi siempre hay cita la misma semana.",
+          "Lunes a viernes de 8am a 7pm, sábados de 9am a 5pm y domingos de 10am a 4pm. El teléfono se atiende 24/7, y casi siempre hay cita la misma semana.",
       },
     ],
   },

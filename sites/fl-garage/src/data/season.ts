@@ -19,9 +19,9 @@ export const newYearActive = (now: Date = new Date()) =>
   now < new Date(`${NEW_YEAR.until}T00:00:00-05:00`);
 
 /**
- * Whether the festive copy may say the phone is answered 24/7. Off: this
- * site's own FAQ says it is not open 24 hours, and (813) 300-1379 is not on
- * the always-on booking assistant. Turn on only once the owner confirms the
- * line is picked up at any hour, and update the FAQ answer at the same time.
+ * Whether the festive copy says the phone is answered 24/7. On since
+ * 20 Dec 2026: the owner confirmed (813) 300-1379 is picked up at any hour.
+ * The FAQ answers about hours were updated the same day; technician visit
+ * hours are unchanged and still listed in business.ts.
  */
-export const ANSWERED_24_7 = false;
+export const ANSWERED_24_7 = true;

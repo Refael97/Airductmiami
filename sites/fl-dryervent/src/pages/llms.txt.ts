@@ -25,7 +25,7 @@ export const GET: APIRoute = async ({ site }) => {
   L();
   L(`- Dryer vent cleaning: $${PRICE.cleanLow} to $${PRICE.cleanHigh}. Repair, replacement or new installation: $${PRICE.workLow} to $${PRICE.workHigh}. Condo buildings: quoted per unit.`);
   L('- Airflow is measured at the exterior termination before and after every job.');
-  L('- Hours: Monday to Friday 8am to 7pm, Saturday 9am to 5pm, Sunday 10am to 4pm, Eastern. Not open 24 hours.');
+  L('- Hours: Monday to Friday 8am to 7pm, Saturday 9am to 5pm, Sunday 10am to 4pm, Eastern. Phone answered 24/7.');
   L(`- Contact: ${business.phone}, ${business.email}, form at ${o}/contact/`);
   L();
   L('## Questions this site answers directly');
