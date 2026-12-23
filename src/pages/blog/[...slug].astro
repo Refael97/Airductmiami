@@ -5,6 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import FAQ from '../../components/FAQ.astro';
 import CTABand from '../../components/CTABand.astro';
+import BlogCallBox from '../../components/BlogCallBox.astro';
 import RelatedPages from '../../components/RelatedPages.astro';
 import { articleSchema } from '../../lib/schema';
 
@@ -71,6 +72,8 @@ const brandedTitle =
         <span class="answer-label">Quick answer</span>
         <p>{d.answer}</p>
       </div>
+
+      <BlogCallBox lang="en" category={d.category} slug={post.id} />
 
       <div class="prose post-content">
         <Content />

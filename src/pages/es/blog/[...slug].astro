@@ -8,6 +8,7 @@ import CTABand from '../../../components/CTABand.astro';
 import RelatedPages from '../../../components/RelatedPages.astro';
 import { articleSchema } from '../../../lib/schema';
 import { ui, blogHref } from '../../../data/ui';
+import BlogCallBox from '../../../components/BlogCallBox.astro';
 
 const lang = 'es' as const;
 const t = ui[lang];
@@ -70,6 +71,8 @@ const brandedTitle =
  <span class="answer-label">{t.quickAnswer}</span>
  <p>{d.answer}</p>
  </div>
+
+      <BlogCallBox lang="es" category={d.category} slug={post.id} />
 
  <div class="prose post-content">
  <Content />
