@@ -26,6 +26,7 @@ import { business } from '../data/business';
 import { promoAsideImages, promoAsideImage, hasImage } from '../data/pageImages';
 import LeadMeta from './LeadMeta.astro';
 import { newYearActive } from '../data/season';
+import { getCity } from '../data/cities';
 import SmsConsent from './SmsConsent.astro';
 import type { Locale } from '../data/ui';
 
@@ -206,6 +207,22 @@ const excluded = ['/contact', '/es/contacto', '/thank-you', '/es/gracias', '/pri
 
 const formName = 'popup-special';
 
+/* exp_popup b (Experiments.astro): one line written for the page the
+   visitor is on, above a shorter form. The city comes from the URL of a
+   city page, the angle from the article topic; the numbers are the same
+   offers as above. */
+const citySlug = path.match(/^\/(?:es\/areas-de-servicio|service-areas)\/([^/]+)\//)?.[1];
+const cityName = citySlug ? getCity(citySlug)?.name : undefined;
+const inCity = cityName ? (isEs ? ` en ${cityName}` : ` in ${cityName}`) : '';
+const contextLine = (() => {
+  if (offerKey === 'dryer') return isEs ? `$25 de descuento en la ventila de secadora${inCity}` : `$25 off dryer vent cleaning${inCity}`;
+  if (offerKey === 'mold') return isEs ? `$100 de descuento en moho de ductos${inCity}` : `$100 off duct mold removal${inCity}`;
+  if (offerKey === 'sliding') return isEs ? '$40 de descuento en su puerta corrediza' : '$40 off your sliding door repair';
+  if (/smell|musty|mildew|huele|olor/.test(path)) return isEs ? '¿Olor en el aire acondicionado? $50 de descuento en la limpieza' : 'Smell from the AC? $50 off a full duct cleaning';
+  if (/cost|price|costo|precio/.test(path)) return isEs ? '$300 a $600 por sistema, menos $50 de descuento' : '$300 to $600 per system, minus $50 off';
+  return isEs ? `$50 de descuento en limpieza de ductos${inCity}` : `$50 off air duct cleaning${inCity}`;
+})();
+
 /* Desktop only side image. Renders only when the file is in public/images,
    so a missing file degrades to the gradient panel the popup shipped with
    rather than to a broken image on top of the lead form. */
@@ -228,7 +245,8 @@ const asideSrc = hasImage(aside) ? `/images/${aside.file}` : null;
         {OFFER.headline1} {OFFER.headline2} {OFFER.headline3}
       </h2>
 
-      <ul class="promo-trust">
+      <p class="promo-context xp-b">{contextLine}</p>
+      <ul class="promo-trust xp-a">
         <li>
           <svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"/><path d="M9 12l2 2 4-4.5"/></svg>
           <span>{OFFER.trust[0]}</span>
@@ -268,6 +286,8 @@ const asideSrc = hasImage(aside) ? `/images/${aside.file}` : null;
             here, so whoever calls back is not starting from nothing. Empty
             on every lead that did not come through the chat. */}
         <input type="hidden" name="chat_note" value="" />
+        {/* Which A/B versions this visitor saw, so the lead email says it too. */}
+        <input type="hidden" name="exp" value="" />
         <p class="visually-hidden" aria-hidden="true">
           <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
         </p>
@@ -279,7 +299,7 @@ const asideSrc = hasImage(aside) ? `/images/${aside.file}` : null;
           <svg viewBox="0 0 24 24"><path d="M6 3h4l1.5 4.5L9 9.5c1 2.5 3 4.5 5.5 5.5l2-2.5L21 14v4a2 2 0 0 1-2 2C10.7 19.4 4.6 13.3 4 5a2 2 0 0 1 2-2Z"/></svg>
           <input type="tel" name="phone" placeholder={OFFER.phone} required autocomplete="tel" inputmode="tel" />
         </label>
-        <label class="promo-field">
+        <label class="promo-field xp-a">
           <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
           <input type="text" name="zip" placeholder={OFFER.zip} required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" />
         </label>
@@ -388,6 +408,11 @@ const asideSrc = hasImage(aside) ? `/images/${aside.file}` : null;
   .promo-sub { font-weight: 700; color: var(--c-ink); margin: 0 0 0.35rem; }
   .promo-body { color: var(--c-body); font-size: 0.9rem; line-height: 1.5; margin: 0 0 0.8rem; }
 
+  .promo-context {
+    margin: 0 2rem 0.7rem 0;
+    font-weight: 800; font-size: 1.05rem; line-height: 1.3;
+    color: var(--c-ink, #0b2740);
+  }
   .promo-trust {
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.4rem;
     list-style: none; padding: 0.7rem 0; margin: 0 0 0.9rem;
@@ -638,6 +663,10 @@ const asideSrc = hasImage(aside) ? `/images/${aside.file}` : null;
     };
 
     const zipField = form?.querySelector('input[name="zip"]') as HTMLInputElement | null;
+    /* exp_popup b hides the ZIP field, so it cannot stay required. */
+    const fbExp = (window as any).fbExp || {};
+    if (fbExp.popup === 'b' && zipField) zipField.required = false;
+    setField('exp', `cta_${fbExp.cta || 'a'} popup_${fbExp.popup || 'a'}`);
     const cityField = form?.querySelector('input[name="zip_city"]') as HTMLInputElement | null;
     const countyField = form?.querySelector('input[name="zip_county"]') as HTMLInputElement | null;
 

@@ -10,6 +10,7 @@ import LandingCallBar from '../components/LandingCallBar.astro';
 import StickyQuoteBar from '../components/StickyQuoteBar.astro';
 import HelpChat from '../components/HelpChat.astro';
 import NewYearPromo from '../components/NewYearPromo.astro';
+import Experiments from '../components/Experiments.astro';
 import JsonLd from '../components/JsonLd.astro';
 import { localBusinessSchema, websiteSchema } from '../lib/schema';
 import { business } from '../data/business';
@@ -111,6 +112,8 @@ const siteSchema = [localBusinessSchema(site), websiteSchema(site)];
     <JsonLd schema={siteSchema} />
     {schema && <JsonLd schema={schema} />}
 
+    {/* A/B tests: must sit before the Google tag. See Experiments.astro. */}
+    <Experiments />
     <!-- Google tag (gtag.js) -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-EK5SGJE8MP"></script>
     <script is:inline>

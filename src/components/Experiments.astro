@@ -1,0 +1,61 @@
+---
+/**
+ * Two live A/B tests, assigned once per visitor and kept in localStorage.
+ *
+ *   exp_cta   a: call buttons say "Call (number)"           (control)
+ *             b: call buttons say "Get my price by phone",
+ *                quote buttons say "See my price"           (price framing)
+ *   exp_popup a: the popup as it was: trust row, name, phone, ZIP (control)
+ *             b: one line tailored to the page above the form, and a
+ *                shorter form without the ZIP field
+ *
+ * How it is measured without touching the event code in BaseLayout:
+ * exp_cta and exp_popup are set as GA4 user properties, which ride on every
+ * hit that follows (phone_call, generate_lead, popup_view), so each lead and
+ * each call tap says which version the visitor saw; exp_view counts
+ * exposures. In GA4 they are read through two user-scoped custom dimensions
+ * named exp_cta and exp_popup.
+ *
+ * The variant is written to <html data-x-cta / data-x-popup> before the body
+ * renders, and the CSS below shows only the matching copy, so nothing
+ * flickers. Add ?x_cta=b or ?x_popup=b to a URL to preview a version.
+ *
+ * Renders in <head> before the Google tag so the attribute is set before
+ * the body paints; the gtag calls wait for DOMContentLoaded.
+ */
+---
+<script is:inline>
+  (function () {
+    var TESTS = { cta: ['a', 'b'], popup: ['a', 'b'] };
+    var params = {};
+    try { params = Object.fromEntries(new URLSearchParams(location.search)); } catch (e) {}
+    var out = {};
+    for (var k in TESTS) {
+      var arms = TESTS[k], v = null, key = 'fbx_' + k;
+      if (arms.indexOf(params['x_' + k]) !== -1) v = params['x_' + k];
+      if (!v) { try { v = localStorage.getItem(key); } catch (e) {} }
+      if (arms.indexOf(v) === -1) v = arms[Math.floor(Math.random() * arms.length)];
+      try { localStorage.setItem(key, v); } catch (e) {}
+      out[k] = v;
+      document.documentElement.setAttribute('data-x-' + k, v);
+    }
+    window.fbExp = out;
+    window.dataLayer = window.dataLayer || [];
+    function g() { dataLayer.push(arguments); }
+    var tags = { exp_cta: 'cta_' + out.cta, exp_popup: 'popup_' + out.popup };
+    /* Sent as user properties once the page has parsed (the Google tag's
+       config is queued by then): GA4 attaches user properties to every later
+       hit, where a plain 'set' of event parameters did not reach
+       generate_lead in testing. exp_view counts the exposure. */
+    document.addEventListener('DOMContentLoaded', function () {
+      g('set', 'user_properties', tags);
+      g('event', 'exp_view', tags);
+    });
+  })();
+</script>
+<style is:global>
+  html:not([data-x-cta="b"]) .xc-b,
+  html[data-x-cta="b"] .xc-a,
+  html:not([data-x-popup="b"]) .xp-b,
+  html[data-x-popup="b"] .xp-a { display: none !important; }
+</style>
