@@ -255,6 +255,10 @@ export const cities: City[] = [
     intro: 'Jacksonville’s humid subtropical climate and sprawling neighborhoods make clean, efficient ductwork important year-round.',
     local: 'As Florida’s largest city by area, Jacksonville spans coastal and inland homes that all face the humidity driving duct dust and coil mold.',
     nearby: ['orlando', 'sanford', 'gainesville', 'gainesville'] },
+  { slug: 'gulf-breeze', name: 'Gulf Breeze', county: 'Santa Rosa County', region: 'North Florida',
+    intro: 'Gulf Breeze sits at the western end of the Fairpoint peninsula, between Pensacola Bay and Santa Rosa Sound, so no house in the city is far from salt water.',
+    local: 'Much of the city is single storey slab homes with the air handler and flex duct in the attic, with raised homes and condos across the Bob Sikes Bridge on Pensacola Beach, and every one of them breathes damp, salty air off the bay and the sound.',
+    nearby: [] },
   // ---- Southwest Florida ----
   { slug: 'fort-myers', name: 'Fort Myers', county: 'Lee County', region: 'Southwest Florida',
     intro: 'Fort Myers’ hot Gulf Coast climate and seasonal population make routine duct cleaning and mold prevention a smart investment.',

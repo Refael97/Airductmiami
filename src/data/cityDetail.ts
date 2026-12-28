@@ -4192,6 +4192,82 @@ export const cityDetail: Record<string, CityDetail> = {
     ],
     neighborhoods: ["Downtown Clermont", "Lake Minneola", "Kings Ridge", "Summit Greens", "Hartwood Marsh Road", "Minneola"],
   },
+  /* 28 Dec 2026: "air duct cleaning gulf breeze fl" 342 impressions at 51 and
+     "air duct cleaning gulf breeze" 120 at 26 over 90 days, with no page for
+     the city. Published prices only. */
+  'gulf-breeze': {
+    depth: [
+      {
+        heading: "Air duct cleaning in Gulf Breeze, FL, where the air comes off salt water",
+        body: [
+          "Gulf Breeze takes up the western end of the Fairpoint peninsula, with Pensacola Bay on the north side and Santa Rosa Sound on the south. The Pensacola Bay Bridge links it to Pensacola and the Bob Sikes Bridge to Pensacola Beach. A narrow strip of land between two bodies of salt water means the air reaching an outdoor unit or an attic vent here is damp and carries salt, wherever on the peninsula the house sits.",
+          "Indoors, that shows up first at the evaporator coil. Through a long Panhandle summer the air conditioner runs for hours at a stretch, the coil stays wet, and the fine dust that gets past a filter sticks to it instead of blowing through. A wet, dusty coil in the dark is where a musty smell usually starts, which is why we look at the coil and the drain pan before we say anything about the ducts.",
+          "Outside, salt air works on the metal: condenser fins, cabinet screws, the exterior dryer vent flap. That equipment is not part of a duct cleaning, but if we see corrosion on the way past we mention it, because an outdoor coil that has lost its fins changes how the whole system performs.",
+        ],
+      },
+      {
+        heading: "Attic air handlers, flex duct and sweating vents in Gulf Breeze homes",
+        body: [
+          "Many Gulf Breeze houses put the air handler in the attic or the garage and run flexible duct across the attic to each room. On a summer afternoon that attic is far hotter than the rooms below, and every duct carrying cold air through it depends on insulation that has to stay whole.",
+          "Where the insulation is crushed, a run is kinked or a joint has pulled apart, the cold surface meets humid attic air and sweats. The signs are a brown ring on the ceiling beside a register, a grille that drips on muggy days, or a damp, sour smell in one room only. Cleaning cures none of those. The fix is to find the gap, reseal or rehang the run and check that the return is big enough, and we tell you so before quoting a cleaning you do not need.",
+          "Condensation also explains a lot of musty complaints in waterfront homes. A system that is too big for the house cools the air quickly and shuts off before it has pulled the moisture out, so the rooms feel cool and clammy at the same time. If that describes your house, the ducts may well be clean and the problem is the run time.",
+        ],
+      },
+      {
+        heading: "After Ivan and Sally: what a storm leaves inside the ductwork",
+        body: [
+          "Gulf Breeze knows hurricanes. Ivan in 2004 and Sally in 2020 both hit the Pensacola area, and after any storm the question for the system is the same one: did water get into the attic, the air handler closet or the ducts themselves?",
+          "If it did, the answer is replacement, not cleaning. Duct insulation is sealed inside a vapour barrier, and once it is soaked it has no way to dry, so it keeps feeding a smell however well the inside is cleaned. We show you on camera which runs took water and which did not, so you replace only what needs it.",
+          "The quieter problem is the house that sat shut without power for days in late summer. No cooling means no dehumidifying, and the coil and drain pan sit in warm, wet air the whole time. If the smell that appeared when the power came back never quite went away, a cleaning with the coil checked is the sensible first step.",
+          "Across the Bob Sikes Bridge on Pensacola Beach, many homes stand raised on pilings, and some carry their ductwork in the framing under the floor rather than in an attic. Those runs live in wind and salt spray, so the outer jacket, the straps and the joints get checked as carefully as the inside.",
+        ],
+      },
+      {
+        heading: "Dryer vents and what duct cleaning costs in Gulf Breeze",
+        body: [
+          "Air duct cleaning in Gulf Breeze costs $300 to $600 per system. A single storey house with one system and easy attic access sits toward the bottom of that range; more registers, a tight attic or a second system for an upstairs floor move it up, and each system is priced on its own. You hear the figure before anything is booked.",
+          "Coil cleaning, when the coil turns out to be the source of the smell, is $200 to $450. Growth found inside the ducts is our air duct mold removal service, priced on severity from $500 to $3,000 or more, and growth in walls or framing is work for a mold remediation contractor rather than for us.",
+          "Dryer vent cleaning is $100 to $200. Laundry rooms set in the middle of the house often vent through the attic to the roof, and a run that long collects lint far sooner than a short one through an outside wall. Humid air makes the lint damp and heavy, and salt air stiffens the exterior flap until it no longer opens fully. When towels come out damp after a full cycle, the vent is the place to look before anyone blames the dryer. Repairing or replacing a crushed or disconnected dryer duct runs $200 to $600.",
+        ],
+      },
+    ],
+    depthEs: [
+      {
+        heading: "Gulf Breeze, entre la bahía y el Sound: por qué el serpentín sufre primero",
+        body: [
+          "Vivir en Gulf Breeze es vivir en una franja angosta de tierra con agua salada a los dos lados, la bahía de Pensacola al norte y el Santa Rosa Sound al sur. Para su aire acondicionado eso quiere decir algo muy concreto: el aire que entra a la casa casi siempre llega húmedo y con sal.",
+          "En verano el equipo trabaja horas seguidas y el serpentín pasa mojado buena parte del día. El polvo fino que se escapa del filtro se queda pegado en esa superficie húmeda, y ahí, a oscuras y sin que nadie lo vea, empieza casi siempre el olor a humedad que usted nota al prender el aire. Por eso revisamos primero el serpentín y la bandeja de drenaje, y solo después hablamos de ductos.",
+          "Afuera la sal se ensaña con el metal. Las aletas del condensador, los tornillos del gabinete y la tapa de la ventila de la secadora se corroen más rápido que tierra adentro. La unidad exterior no entra en una limpieza de ductos, pero si vemos algo se lo decimos.",
+        ],
+      },
+      {
+        heading: "Ductos que sudan: manchas en el techo y rejillas que gotean",
+        body: [
+          "En muchas casas de Gulf Breeze la manejadora está en el ático o en el garaje, y el ducto flexible cruza el ático hasta cada cuarto. Una tarde de verano ese ático está muchísimo más caliente que la casa, y el ducto lleva aire frío en medio de ese calor con su aislamiento como única protección.",
+          "Cuando el aislamiento está aplastado, un tramo está doblado o una unión se abrió, el aire húmedo del ático toca la superficie fría y el ducto suda. Usted lo ve como una mancha café en el techo junto a una rejilla, una rejilla que gotea en los días pesados, o un olor agrio en un solo cuarto. Eso no se arregla limpiando. Se arregla encontrando la falla, volviendo a sellar o a colgar el tramo y revisando que el retorno tenga el tamaño correcto, y se lo decimos antes de cotizarle una limpieza que no necesita.",
+          "Hay otra causa que confunde a mucha gente en las casas junto al agua: un equipo demasiado grande para la casa. Enfría rápido, se apaga antes de sacar la humedad, y la casa queda fría y pegajosa a la vez. En ese caso los ductos pueden estar limpios; lo que falla es el tiempo de funcionamiento.",
+        ],
+      },
+      {
+        heading: "Iván, Sally y lo que una tormenta deja dentro del sistema",
+        body: [
+          "En el área de Pensacola los huracanes no son teoría. Iván en 2004 y Sally en 2020 golpearon esta zona, y después de cualquier tormenta la pregunta es la misma: ¿entró agua al ático, al clóset de la manejadora o a los ductos?",
+          "Si entró, el ducto mojado se cambia, no se limpia. El aislamiento va encerrado en una barrera de vapor y, una vez empapado, ya no se seca, así que sigue soltando olor por bien que se limpie por dentro. Con la cámara le mostramos qué tramos se mojaron y cuáles no, para que cambie solo lo necesario.",
+          "El caso menos evidente es la casa que pasó varios días cerrada y sin luz al final del verano. Sin aire acondicionado no hay quien saque la humedad, y el serpentín y la bandeja se quedan en aire caliente y mojado. Si el olor que apareció cuando volvió la luz nunca se fue del todo, lo razonable es empezar por una limpieza con revisión del serpentín.",
+          "En Pensacola Beach, al otro lado del puente Bob Sikes, muchas casas están elevadas sobre pilotes y algunas llevan el ducto por debajo del piso en vez de por el ático. Esos tramos viven expuestos al viento y al rocío salino, así que revisamos la cubierta exterior, las correas y las uniones con el mismo cuidado que el interior.",
+        ],
+      },
+      {
+        heading: "Precios en Gulf Breeze: ductos, serpentín y ventila de secadora",
+        body: [
+          "La limpieza de ductos en Gulf Breeze cuesta de 300 a 600 dólares por sistema. Una casa de una planta con un solo equipo y buen acceso al ático queda en la parte baja; más rejillas, un ático apretado o un segundo equipo para el piso de arriba suben el precio, y cada sistema se cotiza por separado. Usted sabe la cifra antes de agendar.",
+          "Si el olor viene del serpentín, limpiarlo cuesta de 200 a 450 dólares. El moho que la cámara encuentre dentro de los ductos lo atiende nuestro servicio de eliminación de moho en ductos, de 500 a 3,000 dólares o más según la gravedad; el moho en paredes o en la estructura le corresponde a un contratista de remediación, no a nosotros.",
+          "La ventila de la secadora cuesta de 100 a 200 dólares. Cuando el cuarto de lavado está en medio de la casa, el tubo muchas veces sube por el ático hasta el techo, y un recorrido así junta pelusa mucho antes que uno corto por la pared. Con la humedad la pelusa se apelmaza, y la sal endurece la tapa exterior hasta que ya no abre del todo. Si la ropa sale húmeda después de un ciclo completo, revise la ventila antes de culpar a la secadora. Reparar o cambiar un tubo aplastado o desconectado cuesta de 200 a 600 dólares.",
+        ],
+      },
+    ],
+    neighborhoods: ["Gulf Breeze Proper", "Tiger Point", "Midway", "Oriole Beach"],
+  },
 };
 
 /** Detail for a city, or an empty record if none has been written yet. */

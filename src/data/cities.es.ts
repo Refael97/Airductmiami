@@ -297,6 +297,11 @@ export const cityEsContent: Record<string, CityEsContent> = {
  local: 'Como la ciudad más grande de Florida por superficie, Jacksonville abarca casas costeras e interiores que enfrentan la humedad que impulsa el polvo en los ductos y el moho en las serpentinas.',
  region: 'Norte de Florida',
  },
+ 'gulf-breeze': {
+ intro: 'Gulf Breeze ocupa la punta oeste de la península de Fairpoint, entre la bahía de Pensacola y el Santa Rosa Sound, y por eso aquí ninguna casa queda lejos del agua salada.',
+ local: 'Abundan las casas de una planta sobre losa, con la manejadora y el ducto flexible en el ático; al otro lado del puente Bob Sikes, en Pensacola Beach, hay casas elevadas sobre pilotes y condominios, y todas respiran el aire húmedo y salino que llega de la bahía.',
+ region: 'Norte de Florida',
+ },
  // ---- Suroeste de Florida ----
  'fort-myers': {
  intro: 'El clima caluroso de la costa del Golfo en Fort Myers y su población de temporada hacen de la limpieza rutinaria de ductos y de la prevención del moho una inversión inteligente.',
