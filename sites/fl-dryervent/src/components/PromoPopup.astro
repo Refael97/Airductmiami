@@ -7,6 +7,7 @@
  */
 import { business } from '../data/business';
 import LeadMeta from './LeadMeta.astro';
+import { getCity } from '../data/cities';
 import type { Locale } from '../data/ui';
 
 interface Props {
@@ -33,6 +34,7 @@ const ALL_OFFERS = {
       price: '$100 to $200',
       badgeBottom: 'Price given before we book',
       sub: 'Leave your number and ZIP. We call back with the price for your run.',
+      subB: 'Leave your number. We call back with the price for your run.',
       body: 'A slow dryer is usually a restricted vent, a crushed hose or a blocked hood. We clean the whole run, measure airflow at the hood before and after, and tell you plainly if it needs repair instead.',
       cta: 'Call me with a price',
       fine: 'No obligation. Repair or a new run is $200 to $600, also quoted before booking.',
@@ -46,6 +48,7 @@ const ALL_OFFERS = {
       price: '$100 a $200',
       badgeBottom: 'Precio antes de agendar',
       sub: 'Déjenos su teléfono y código postal. Le llamamos con el precio de su ventila.',
+      subB: 'Déjenos su teléfono. Le llamamos con el precio de su ventila.',
       body: 'Una secadora lenta casi siempre es una ventila tapada, una manguera aplastada o una salida bloqueada. Limpiamos todo el tramo, medimos el flujo en la salida antes y después, y le decimos claramente si necesita reparación.',
       cta: 'Llámenme con el precio',
       fine: 'Sin compromiso. Reparación o tramo nuevo $200 a $600, también cotizado antes de agendar.',
@@ -92,6 +95,19 @@ const excluded = ['/contact', '/es/contacto', '/thank-you', '/es/gracias', '/pri
 
 const formName = 'popup-special';
 
+/* exp_popup b (Experiments.astro): one line written for the page the
+   visitor is on, above a shorter form. The city comes from the URL of a
+   city page; repair and installation pages get the repair range the fine
+   print already states. Only prices this popup already gives, no discount. */
+const citySlug = path.match(/^\/(?:es\/areas-de-servicio|service-areas)\/([^/]+)\//)?.[1];
+const cityName = citySlug ? getCity(citySlug)?.name : undefined;
+const contextLine = (() => {
+  if (cityName) return isEs ? `Limpieza de ventila en ${cityName}: $100 a $200` : `Dryer vent cleaning in ${cityName}: $100 to $200`;
+  if (/vent-repair|vent-installation|installation-cost|costo-instalacion/.test(path))
+    return isEs ? 'Reparación o tramo nuevo: $200 a $600, cotizado antes de agendar' : 'Repair or a new run: $200 to $600, quoted before booking';
+  return isEs ? 'Limpieza de ventila: $100 a $200, precio antes de agendar' : 'Dryer vent cleaning: $100 to $200, price given before we book';
+})();
+
 /* Desktop only side image. Renders only when the file is in public/images,
    so a missing file degrades to the gradient panel the popup shipped with
    rather than to a broken image on top of the lead form. */
@@ -122,10 +138,12 @@ const asideSrc: string | null = '/images/technician-cleaning-wall-vent-800.webp'
       <h2 class="promo-headline" id="promo-title">
         {OFFER.headline1}{' '}<span class="hl">{OFFER.headline2}</span>{OFFER.headline3 ? ' ' + OFFER.headline3 : ''}
       </h2>
-      <p class="promo-sub">{OFFER.sub}</p>
-      <p class="promo-price-inline"><strong>{OFFER.price}</strong> {OFFER.badgeTop.toLowerCase()}</p>
+      {/* exp_popup b asks for no ZIP, and its page line already carries the price. */}
+      <p class="promo-sub"><span class="xp-a">{OFFER.sub}</span><span class="xp-b">{OFFER.subB}</span></p>
+      <p class="promo-price-inline xp-a"><strong>{OFFER.price}</strong> {OFFER.badgeTop.toLowerCase()}</p>
 
-      <ul class="promo-trust">
+      <p class="promo-context xp-b">{contextLine}</p>
+      <ul class="promo-trust xp-a">
         {OFFER.trust.map((t) => <li><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>{t}</span></li>)}
       </ul>
 
@@ -150,6 +168,8 @@ const asideSrc: string | null = '/images/technician-cleaning-wall-vent-800.webp'
             here, so whoever calls back is not starting from nothing. Empty
             on every lead that did not come through the chat. */}
         <input type="hidden" name="chat_note" value="" />
+        {/* Which A/B versions this visitor saw, so the lead email says it too. */}
+        <input type="hidden" name="exp" value="" />
         <p class="visually-hidden" aria-hidden="true">
           <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
         </p>
@@ -161,7 +181,7 @@ const asideSrc: string | null = '/images/technician-cleaning-wall-vent-800.webp'
           <svg viewBox="0 0 24 24"><path d="M6 3h4l1.5 4.5L9 9.5c1 2.5 3 4.5 5.5 5.5l2-2.5L21 14v4a2 2 0 0 1-2 2C10.7 19.4 4.6 13.3 4 5a2 2 0 0 1 2-2Z"/></svg>
           <input type="tel" name="phone" placeholder={OFFER.phone} required autocomplete="tel" inputmode="tel" />
         </label>
-        <label class="promo-field">
+        <label class="promo-field xp-a">
           <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
           <input type="text" name="zip" placeholder={OFFER.zip} required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" />
         </label>
@@ -246,6 +266,11 @@ const asideSrc: string | null = '/images/technician-cleaning-wall-vent-800.webp'
   .promo-price-inline { display: none; }
   .promo-body { display: none; }
 
+  .promo-context {
+    margin: 0 2rem 0.8rem 0;
+    font-weight: 800; font-size: 1.05rem; line-height: 1.3;
+    color: var(--c-navy);
+  }
   .promo-trust { list-style: none; padding: 0; margin: 0 0 1.1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem 0.9rem; }
   .promo-trust li { display: flex; align-items: center; gap: 0.4rem; margin: 0; font-size: 0.82rem; font-weight: 600; color: var(--c-ink); }
   .promo-trust svg { flex: 0 0 auto; color: var(--c-orange); }
@@ -388,6 +413,10 @@ const asideSrc: string | null = '/images/technician-cleaning-wall-vent-800.webp'
     };
 
     const zipField = form?.querySelector('input[name="zip"]') as HTMLInputElement | null;
+    /* exp_popup b hides the ZIP field, so it cannot stay required. */
+    const fbExp = (window as any).fbExp || {};
+    if (fbExp.popup === 'b' && zipField) zipField.required = false;
+    setField('exp', `cta_${fbExp.cta || 'a'} popup_${fbExp.popup || 'a'}`);
     const cityField = form?.querySelector('input[name="zip_city"]') as HTMLInputElement | null;
     const countyField = form?.querySelector('input[name="zip_county"]') as HTMLInputElement | null;
 
