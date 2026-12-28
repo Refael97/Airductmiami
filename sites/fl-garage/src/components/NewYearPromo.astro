@@ -37,6 +37,12 @@ const t = isEs
   ? { tag: 'Especial de Año Nuevo', line: ANSWERED_24_7 ? 'Atendemos llamadas 24/7' : 'Servicio el mismo día, 7 días a la semana', call: ANSWERED_24_7 ? 'Llame 24/7' : 'Llame ahora', barSub: ANSWERED_24_7 ? 'Atendemos 24/7' : 'Mismo día, 7 días' }
   : { tag: 'New Year Special', line: ANSWERED_24_7 ? 'Calls answered 24/7' : 'Same-day service, 7 days a week', call: ANSWERED_24_7 ? 'Call 24/7' : 'Call now', barSub: ANSWERED_24_7 ? 'Answered 24/7' : 'Same day, 7 days a week' };
 const barTop = isEs ? 'Llame ahora' : 'Call now';
+/* exp_cta b (Experiments.astro): price framing instead of the number. */
+const callB = isEs ? 'Mi precio por teléfono' : 'Get my price by phone';
+/* The strip's button is narrow on a phone; there the long label would push
+   the strip to twice its height, so it says only the price beside the
+   phone icon. */
+const callBShort = isEs ? 'Mi precio' : 'My price';
 ---
 {active && (
   <>
@@ -51,7 +57,7 @@ const barTop = isEs ? 'Llame ahora' : 'Call now';
           </p>
           <a href={`tel:${business.phoneHref}`} class="ny-btn ny-call" aria-label={`${t.call}: ${business.phone}`}>
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3A19.5 19.5 0 0 1 5.2 13 19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
-            <span>{t.call}</span>
+            <span><span class="xc-a">{t.call}</span><span class="xc-b"><span class="ny-b-long">{callB}</span><span class="ny-b-short">{callBShort}</span></span></span>
           </a>
         </div>
       </div>
@@ -61,7 +67,7 @@ const barTop = isEs ? 'Llame ahora' : 'Call now';
     {!landing && (
       <a href={`tel:${business.phoneHref}`} class="ny-callbar ny-call" id="call-bar" aria-label={`${barTop} ${business.phone}, ${t.barSub}`}>
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3A19.5 19.5 0 0 1 5.2 13 19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
-        <span class="ny-callbar-text"><strong>{barTop} · {business.phone}</strong><small>{t.barSub}</small></span>
+        <span class="ny-callbar-text"><strong><span class="xc-a">{barTop} · {business.phone}</span><span class="xc-b">{callB}</span></strong><small><span class="xc-a">{t.barSub}</span><span class="xc-b">{business.phone} · {t.barSub}</span></small></span>
       </a>
     )}
 
@@ -162,6 +168,7 @@ const barTop = isEs ? 'Llame ahora' : 'Call now';
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
   }
   .ny-btn:hover { color: #fff; filter: brightness(1.08); }
+  .ny-b-short { display: none; }
 
   @media (max-width: 760px) {
     .ny-strip { font-size: 0.8rem; }
@@ -169,6 +176,8 @@ const barTop = isEs ? 'Llame ahora' : 'Call now';
     .ny-spark, .ny-sep { display: none; }
     .ny-line { display: block; font-size: 0.76rem; font-weight: 600; opacity: 0.9; }
     .ny-btn { padding: 0.4rem 0.8rem; font-size: 0.82rem; }
+    .ny-b-long { display: none; }
+    .ny-b-short { display: inline; }
   }
 
   .ny-callbar { display: none; }

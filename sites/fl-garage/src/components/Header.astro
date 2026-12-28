@@ -171,7 +171,8 @@ const orderedRegions = [...regions].sort((a, b) => a.order - b.order);
     {/* Opens the booking modal, so nobody has to travel to a form. The
         href is the fallback: with no script this is still a plain link to
         the contact page, where the same four steps are waiting. */}
-    <a href={p.contact} class="btn btn-accent header-cta" data-open-booking>{t.headerCta}</a>
+    {/* exp_cta b (Experiments.astro): price framing. */}
+    <a href={p.contact} class="btn btn-accent header-cta" data-open-booking><span class="xc-a">{t.headerCta}</span><span class="xc-b">{lang === 'es' ? 'Ver mi precio' : 'See my price'}</span></a>
   </div>
 </header>
 

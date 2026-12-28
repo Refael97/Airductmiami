@@ -277,7 +277,8 @@ const faultBlurb: Record<string, Record<Locale, { title: string; text: string }>
     <div class="container">
       <h2>{t.ctaHeading}</h2>
       <p>{t.ctaText}</p>
-      <a href={p.contact} class="btn btn-accent btn-lg">{t.ctaButton}</a>
+      {/* exp_cta b (Experiments.astro): price framing, as in CtaBand. */}
+      <a href={p.contact} class="btn btn-accent btn-lg"><span class="xc-a">{t.ctaButton}</span><span class="xc-b">{lang === 'es' ? 'Ver mi precio' : 'See my price'}</span></a>
     </div>
   </section>
 </BaseLayout>

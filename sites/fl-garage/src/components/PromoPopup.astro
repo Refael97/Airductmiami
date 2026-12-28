@@ -34,6 +34,8 @@
 import { business } from '../data/business';
 import LeadMeta from './LeadMeta.astro';
 import { newYearActive } from '../data/season';
+import { getCity } from '../data/cities';
+import { cityEs } from '../data/cities.es';
 import { ui, paths, type Locale } from '../data/ui';
 
 interface Props { lang?: Locale }
@@ -207,6 +209,24 @@ const excluded = [p.contact, p.thankYou, p.privacy].some((x) => path.startsWith(
 const formEndpoint = import.meta.env.PUBLIC_FORM_ENDPOINT ?? '';
 const usesNetlifyForms = formEndpoint === '';
 const formName = 'popup-special';
+
+/* exp_popup b (Experiments.astro): one line written for the page the
+   visitor is on, in place of the generic offer sentence, above a shorter
+   form. The city comes from the URL of a city page, the cost angle from a
+   price article; the discount is the page's own offer, the same one the
+   New Year strip states. */
+const citySlug = path.match(/^\/(?:es\/areas-de-servicio|service-areas)\/([^/]+)\//)?.[1];
+const cityName = citySlug ? ((lang === 'es' && cityEs[citySlug]?.name) || getCity(citySlug)?.name) : undefined;
+const inCity = cityName ? (lang === 'es' ? ` en ${cityName}` : ` in ${cityName}`) : '';
+const OFFER_LINE: Record<OfferKey, Record<Locale, string>> = {
+  door: { en: '$250 off a new garage door', es: '$250 de descuento en puerta nueva' },
+  spring: { en: '$30 off spring replacement', es: '$30 de descuento en cambio de resorte' },
+  opener: { en: '$50 off opener installation', es: '$50 de descuento en motor instalado' },
+  repair: { en: '$40 off any garage door repair', es: '$40 de descuento en cualquier reparación' },
+};
+const contextLine = !cityName && /cost|costo|price|precio|quote|cotizacion|29-dollar|29-dolares/.test(path)
+  ? (lang === 'es' ? `Precio antes de empezar, y ${OFFER_LINE[offerKey].es}` : `Price before we start, and ${OFFER_LINE[offerKey].en}`)
+  : OFFER_LINE[offerKey][lang] + inCity;
 ---
 {!excluded && (
 <div class="promo-overlay" id="promo-overlay" role="dialog" aria-modal="true" aria-labelledby="promo-title" hidden>
@@ -223,10 +243,11 @@ const formName = 'popup-special';
       <h2 class="promo-headline" id="promo-title">
         {O.headline1}{' '}<span class="hl">{O.headline2}</span>{' '}{O.headline3}
       </h2>
-      <p class="promo-sub">{O.sub}</p>
+      <p class="promo-sub xp-a">{O.sub}</p>
+      <p class="promo-context xp-b">{contextLine}</p>
       <p class="promo-body">{O.body}</p>
 
-      <ul class="promo-trust">
+      <ul class="promo-trust xp-a">
         {trust.map((label) => (
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z"/><path d="M9 12l2 2 4-4.5"/></svg>
@@ -253,6 +274,8 @@ const formName = 'popup-special';
         </p>
         <LeadMeta lang={lang} source="popup" />
         <input type="hidden" name="offer" value={offerKey} />
+        {/* Which A/B versions this visitor saw, so the lead email says it too. */}
+        <input type="hidden" name="exp" value="" />
 
         <label class="promo-field">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.6"/><path d="M5 20c1.3-3.2 3.7-4.8 7-4.8s5.7 1.6 7 4.8"/></svg>
@@ -262,7 +285,7 @@ const formName = 'popup-special';
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l1.5 4.5L9 9.5c1 2.5 3 4.5 5.5 5.5l2-2.5L21 14v4a2 2 0 0 1-2 2C10.7 19.4 4.6 13.3 4 5a2 2 0 0 1 2-2Z"/></svg>
           <input type="tel" name="phone" placeholder={t.formPhone} required autocomplete="tel" inputmode="tel" />
         </label>
-        <label class="promo-field">
+        <label class="promo-field xp-a">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
           <input type="text" name="zip" placeholder={t.formZip} required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" />
         </label>
@@ -348,6 +371,7 @@ const formName = 'popup-special';
   }
   .promo-headline .hl { color: var(--c-primary); }
   .promo-sub { font-weight: 700; color: var(--c-ink); margin: 0 0 0.35rem; }
+  .promo-context { font-weight: 800; font-size: 1.05rem; line-height: 1.3; color: var(--c-ink); margin: 0 0 0.45rem; }
   .promo-body { color: var(--c-body); font-size: 0.9rem; line-height: 1.5; margin: 0 0 0.85rem; }
 
   .promo-trust {
@@ -456,6 +480,9 @@ const formName = 'popup-special';
     .promo-trust li { font-size: 0.57rem; }
     .promo-trust svg { width: 22px; height: 22px; }
     .promo-headline { font-size: 1.28rem; }
+    /* exp_popup b: a slightly shorter badge panel so the submit button
+       lands on the first screen of a phone. */
+    :global(html[data-x-popup="b"]) .promo-visual { min-height: 0; padding: 0.75rem 0; }
   }
 </style>
 
@@ -501,6 +528,13 @@ const formName = 'popup-special';
     const fieldValue = (name: string) =>
       (form?.querySelector(`[name="${name}"]`) as HTMLInputElement | null)?.value ?? '';
     const zipValue = () => fieldValue('zip');
+
+    /* exp_popup b hides the ZIP field, so it cannot stay required. */
+    const fbExp = (window as any).fbExp || {};
+    const zipField = form?.querySelector('input[name="zip"]') as HTMLInputElement | null;
+    if (fbExp.popup === 'b' && zipField) zipField.required = false;
+    const expField = form?.querySelector('input[name="exp"]') as HTMLInputElement | null;
+    if (expField) expField.value = `cta_${fbExp.cta || 'a'} popup_${fbExp.popup || 'a'}`;
     const localeValue = () => fieldValue('locale') || 'en';
 
     const showPopup = (trigger: string) => {

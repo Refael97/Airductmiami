@@ -10,6 +10,7 @@ import BookingModal from '../components/BookingModal.astro';
 import BookingScript from '../components/BookingScript.astro';
 import HelpChat from '../components/HelpChat.astro';
 import NewYearPromo from '../components/NewYearPromo.astro';
+import Experiments from '../components/Experiments.astro';
 import JsonLd from '../components/JsonLd.astro';
 import Reveal from '../components/Reveal.astro';
 import { localBusinessSchema, websiteSchema } from '../lib/schema';
@@ -102,6 +103,8 @@ const siteSchema = [localBusinessSchema(site, lang), websiteSchema(site, lang)];
     <JsonLd schema={siteSchema} />
     {schema && <JsonLd schema={schema} />}
 
+    {/* A/B tests: must sit before the Google tag. See Experiments.astro. */}
+    <Experiments />
     <!-- GA4. Loaded async so it never blocks rendering, and skipped entirely
          on localhost so development traffic does not pollute the property. -->
     <script async src={`https://www.googletagmanager.com/gtag/js?id=${business.ga4Id}`}></script>

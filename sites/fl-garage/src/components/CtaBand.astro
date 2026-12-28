@@ -18,12 +18,14 @@ const t = ui[lang];
 const heading = Astro.props.heading ?? t.ctaHeading;
 const text = Astro.props.text ?? t.ctaText;
 const cta = Astro.props.cta ?? t.ctaButton;
+/* exp_cta b (Experiments.astro): price framing, only on the default label. */
+const ctaB = Astro.props.cta ? cta : (lang === 'es' ? 'Ver mi precio' : 'See my price');
 ---
 <section class="cta-band">
   <div class="container" data-anim="fade-up">
     <h2>{heading}</h2>
     <p>{text}</p>
-    <a href={paths[lang].contact} class="btn btn-accent btn-lg">{cta}</a>
+    <a href={paths[lang].contact} class="btn btn-accent btn-lg"><span class="xc-a">{cta}</span><span class="xc-b">{ctaB}</span></a>
   </div>
 </section>
 
