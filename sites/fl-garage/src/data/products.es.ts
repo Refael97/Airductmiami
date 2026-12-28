@@ -808,7 +808,7 @@ export const brandEs: Record<string, BrandEs> = {
     ],
   },
   'wayne-dalton': {
-    metaTitle: 'Puertas de Garaje Wayne Dalton en Florida | Reparación',
+    metaTitle: 'Reparación de Puertas Wayne Dalton en Florida | Desde $150',
     metaDescription:
       'Reparación, cambio de sección e instalación de puertas Wayne Dalton en Florida. Puertas nuevas desde $950, secciones desde $250, resortes TorqueMaster.',
     answer:
@@ -899,6 +899,11 @@ export const brandEs: Record<string, BrandEs> = {
         question: '¿Se rompió mi resorte Wayne Dalton y dos empresas no lo quisieron tocar?',
         answer:
           'Casi con seguridad es un sistema TorqueMaster, con los resortes encerrados en el tubo. Las piezas y el procedimiento de tensado son distintos a los de un resorte de torsión estándar, y muchos técnicos no están equipados para eso. Nosotros los reemplazamos dentro del rango de $150 a $350 por resorte, hacia la parte alta por el costo de las piezas, y donde ya no hay piezas convertimos a torsión estándar y lo cotizamos por escrito.',
+      },
+      {
+        question: '¿Me pueden dar un precio por escrito para cambiar los dos resortes TorqueMaster sin ir primero?',
+        answer:
+          'Sí, como un rango que puede exigirnos. Cambiar los dos resortes dentro del tubo TorqueMaster que ya tiene cuesta de $150 a $350 el primero y de $120 a $250 el segundo en la misma visita, o sea de $270 a $600 el par, más cerca de la parte alta en una puerta doble de 16 pies porque sus resortes son más pesados. Mándenos una foto de la etiqueta del tubo o del soporte del extremo, la etiqueta del modelo de la puerta y los dos extremos del tubo, y le contestamos con una sola cifra por escrito, la opción estándar o de alto ciclaje y la garantía de un año en piezas y mano de obra. Mantenemos el sistema cerrado y revisamos los tambores, los soportes y cualquier pieza anticaída antes de cotizar. No agendamos nada hasta que usted lo apruebe por escrito.',
       },
       {
         question: '¿Puedo conseguir una puerta Wayne Dalton certificada para Miami-Dade?',

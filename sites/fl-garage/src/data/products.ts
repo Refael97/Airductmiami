@@ -858,7 +858,7 @@ export const brands: Brand[] = [
     slug: 'wayne-dalton',
     name: 'Wayne Dalton',
     kind: 'door',
-    metaTitle: 'Wayne Dalton Garage Doors in Florida | Repair and Install',
+    metaTitle: 'Wayne Dalton Garage Door Repair in Florida | From $150',
     metaDescription:
       'Wayne Dalton garage door repair, section replacement and installation across Florida. New wind-rated doors from $950, sections from $250, TorqueMaster springs handled, written quotes.',
     answer:
@@ -952,6 +952,11 @@ export const brands: Brand[] = [
         question: 'My Wayne Dalton spring broke and two companies would not touch it. Why?',
         answer:
           'It is almost certainly a TorqueMaster system, with the springs enclosed in the tube. The parts and the winding procedure are different from a standard torsion spring and many technicians are not set up for it. We replace them within the $150 to $350 per spring range, toward the top because of the parts, and where parts are gone we convert to standard torsion and quote that in writing.',
+      },
+      {
+        question: 'Can I get a written price to replace both TorqueMaster springs without a visit first?',
+        answer:
+          'Yes, as a range you can hold us to. Replacing both springs inside the existing TorqueMaster tube is $150 to $350 for the first spring and $120 to $250 for the second at the same visit, so $270 to $600 for the pair, toward the top on a 16 foot double door because the springs are heavier. Send a photo of the label on the tube or end bracket, the door model sticker and both ends of the tube, and we reply with one written figure, a standard or high-cycle option, and the one year parts and labor warranty. We keep the enclosed system and check the drums, end brackets and any anti-drop parts before quoting. Nothing is booked until you approve it in writing.',
       },
       {
         question: 'Can I get a Wayne Dalton door rated for Miami-Dade?',
