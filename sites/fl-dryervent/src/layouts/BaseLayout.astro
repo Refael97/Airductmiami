@@ -184,7 +184,11 @@ const siteSchema = [localBusinessSchema(site), websiteSchema(site)];
       var LEAD_KEY = 'fbLeadPending';
       document.addEventListener('submit', function (e) {
         var f = e.target;
-        if (!f || f.id === 'promo-form' || !f.hasAttribute('data-netlify')) return;
+        /* Netlify strips data-netlify from the published HTML, so on the live
+           site that attribute is never there; the hidden form-name input is.
+           Checking only the attribute meant no form lead was ever counted. */
+        if (!f || f.id === 'promo-form') return;
+        if (!f.hasAttribute('data-netlify') && !f.querySelector('input[name="form-name"]')) return;
         function val(name) {
           var el = f.querySelector('[name="' + name + '"]');
           return el && el.value ? String(el.value).slice(0, 60) : '';
