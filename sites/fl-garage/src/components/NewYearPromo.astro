@@ -49,7 +49,7 @@ const callBShort = isEs ? 'Mi precio' : 'My price';
     {!landing && (
       <div class="ny-strip" id="ny-strip" data-until={NEW_YEAR.until}>
         <div class="container ny-inner">
-          <span class="ny-spark" aria-hidden="true">🎆</span>
+          <span class="ny-spark" aria-hidden="true">🎉</span>
           <p class="ny-text">
             <strong>{t.tag}:</strong>{' '}{offer}
             <span class="ny-sep" aria-hidden="true">·</span>
@@ -86,13 +86,18 @@ const callBShort = isEs ? 'Mi precio' : 'My price';
           var box = document.createElement('span');
           box.className = 'ny-snow';
           box.setAttribute('aria-hidden', 'true');
-          var n = el.offsetWidth > 220 ? 16 : 11;
+          var n = el.offsetWidth > 220 ? 18 : 12;
+          /* Happy New Year confetti: gold, white, pink, aqua and violet. */
+          var COLORS = ['#ffd666', '#ffffff', '#ff6b9a', '#4ee6d2', '#b794ff', '#ffb347'];
           for (var i = 0; i < n; i++) {
             var f = document.createElement('i');
-            var size = 2 + Math.random() * 3.5;
+            var w = 3 + Math.random() * 2.5;
             f.style.left = (Math.random() * 100).toFixed(1) + '%';
-            f.style.width = f.style.height = size.toFixed(1) + 'px';
-            f.style.opacity = (0.55 + Math.random() * 0.45).toFixed(2);
+            f.style.width = w.toFixed(1) + 'px';
+            f.style.height = (w * (1.6 + Math.random() * 0.8)).toFixed(1) + 'px';
+            f.style.background = COLORS[i % COLORS.length];
+            f.style.opacity = (0.75 + Math.random() * 0.25).toFixed(2);
+            f.style.setProperty('--spin', (Math.random() < 0.5 ? -1 : 1) * (360 + Math.random() * 360) + 'deg');
             if (still) {
               f.style.top = (Math.random() * 90).toFixed(1) + '%';
             } else {
@@ -123,15 +128,13 @@ const callBShort = isEs ? 'Mi precio' : 'My price';
   }
   .ny-snow i {
     position: absolute; top: -8px;
-    border-radius: 50%;
-    background: #fff;
-    box-shadow: 0 0 3px rgba(255, 255, 255, 0.9);
+    border-radius: 1px;
     animation: ny-fall linear infinite;
   }
   @keyframes ny-fall {
-    0%   { transform: translate(0, -8px); }
-    50%  { transform: translate(var(--drift, 0px), 30px); }
-    100% { transform: translate(0, 70px); }
+    0%   { transform: translate(0, -8px) rotate(0deg); }
+    50%  { transform: translate(var(--drift, 0px), 30px) rotate(calc(var(--spin, 360deg) / 2)); }
+    100% { transform: translate(0, 70px) rotate(var(--spin, 360deg)); }
   }
   @media (prefers-reduced-motion: reduce) {
     .ny-snow i { animation: none; }
